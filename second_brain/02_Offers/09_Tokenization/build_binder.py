@@ -48,13 +48,13 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     count = 0
     for group in GROUPS:
-        for md in sorted((ROOT / group).glob("*.md")):
+        for md in sorted(p for p in (ROOT / group).glob("*.md") if p.name != "README.md"):
             to_docx(clean(md.read_text(encoding="utf-8")), OUT / (md.stem + ".docx"))
             count += 1
     parts = []
     for spec in BINDER_ORDER:
         path = ROOT / spec
-        files = sorted(path.glob("*.md")) if path.is_dir() else sorted(path.parent.glob(path.name + "*.md"))
+        files = sorted(p for p in path.glob("*.md") if p.name != "README.md") if path.is_dir() else sorted(path.parent.glob(path.name + "*.md"))
         for md in files:
             parts.append(clean(md.read_text(encoding="utf-8")))
     cover = ("# Binder para revisión legal: Programa de Tokenización\n\n"
