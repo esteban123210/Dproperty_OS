@@ -45,6 +45,24 @@ Working name only. "Tokenization Program" is descriptive, not a brand; a commerc
 | [[07 - Economics]] | Fee model hypotheses and cost lines to quote | Hypotheses `[A]` |
 | [[08 - Readiness Checklist and Launch Plan]] | Master tracker, T-minus plan, launch-day checklist | Yes, the working tracker |
 
+## Full package (added 2026-12-07)
+
+**Resume point for any new session:** [[00A - SESSION HANDOFF - Start Here]].
+
+| Folder | Contents | Count |
+|---|---|---|
+| [[10_Legal_Templates_ES/README\|10_Legal_Templates_ES]] | Spanish drafts: trust deed, SPV articles, investors agreement, token terms, offering memorandum, subscription, risk disclosure, eligibility questionnaire, sponsor, property management, privacy, waitlist, instruction forms, marketing rules, conditional purchase | 15 |
+| [[11_Policies/README\|11_Policies]] | AML/KYC, distributions, valuation, exit, conflicts, keys and incidents, investor reporting | 7 |
+| [[12_Counsel_and_Vendors/README\|12_Counsel_and_Vendors]] | Securities counsel brief, tax brief, three RFPs, vendor scorecard | 6 |
+| [[13_Technology/README\|13_Technology]] | Token config, 19-test dry run, reconciliation tool (tested), BlankCRM pipeline, BluePrint evidence rules, portal journeys | 6 + script |
+| [[14_Commercial/README\|14_Commercial]] | Property scorecard, investor FAQ, quarterly report, economics model (xlsx), launch comms | 5 + model |
+| [[15_Regulatory_Ready/README\|15_Regulatory_Ready]] | Law-mapping worksheet, application pack, monthly watch log | 3 |
+| `_exports/` | Word (.docx) versions of all templates, policies and briefs + one counsel binder. Rebuild: `python3 build_binder.py` | 24 |
+
+## Key finding from the economics model `[M]` illustrative
+
+Single apartments do not work as tokenized vehicles: fixed vehicle costs and a percentage-of-value fee consume the yield. Target whole buildings or unit bundles of roughly 2M USD or more, with Dproperty fees on income or exit. See [[14_Commercial/M04 - Economics Model Notes]].
+
 ## What is genuinely missing
 
 1. **A written opinion from Panamanian securities counsel** on whether a pilot can run today under the existing private-placement rules. This is the single highest-value item and it is not waiting on any law. `[R]`
