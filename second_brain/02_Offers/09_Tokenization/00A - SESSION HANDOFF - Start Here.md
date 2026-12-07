@@ -106,9 +106,9 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ M05 Launch communications pack (gated, counsel-cleared before use)
 
 ### G. `15_Regulatory_Ready/`
-- ☐ R01 Law-text mapping worksheet (final law → LAW-DEPENDENT clauses)
-- ☐ R02 Sandbox / licence application pack outline
-- ☐ R03 Monthly regulatory watch log
+- ☑ R01 Law-text mapping worksheet (final law → LAW-DEPENDENT clauses)
+- ☑ R02 Sandbox / licence application pack outline
+- ☑ R03 Monthly regulatory watch log
 
 ### H. Vault integration (do last)
 - ☐ `12_Handoffs/Handoff - Tokenization Program.md` + row in `12_Handoffs/00 - Handoff Index.md`
@@ -130,6 +130,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Counsel briefs and vendor RFPs C01 to C06 in `12_Counsel_and_Vendors/` (C03 to C05 share one file) | "Tokenization: counsel briefs and vendor RFPs" |
 | 2026-12-07 | Technology X01 to X06 in `13_Technology/`; `reconcile_register.py` tested on clean, broken and invalid sample data | "Tokenization: technology specs and reconciliation tool" |
 | 2026-12-07 | Commercial M01 to M05 in `14_Commercial/`; economics model built and recalculated (finding: illustrative inputs fail viability at every size; logged in §4 and Open Questions) | "Tokenization: commercial pack and economics model" |
+| 2026-12-07 | Regulatory readiness R01 to R03 in `15_Regulatory_Ready/` (incl. monthly refresh prompt) | "Tokenization: regulatory readiness tools" |
 
 ## 7. Next action
 
