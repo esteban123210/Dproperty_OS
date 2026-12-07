@@ -64,13 +64,13 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ T06 Acuerdo de Suscripción
 - ☑ T07 Declaración de Riesgos
 - ☑ T08 Cuestionario de Elegibilidad y Perfil del Inversionista
-- ☐ T09 Contrato de Patrocinio y Servicios (Dproperty ↔ vehículo)
-- ☐ T10 Contrato de Administración de Propiedad
-- ☐ T11 Aviso de Privacidad y Consentimiento
-- ☐ T12 Formulario de Manifestación de Interés (lista de espera, sin oferta)
-- ☐ T13 Instrucciones al Fiduciario / Resoluciones (emisión, distribución, transferencia forzosa)
-- ☐ T14 Descargos y Reglas de Mercadeo
-- ☐ T15 Promesa de Compraventa Condicionada al Cierre de la Ronda
+- ☑ T09 Contrato de Patrocinio y Servicios (Dproperty ↔ vehículo)
+- ☑ T10 Contrato de Administración de Propiedad
+- ☑ T11 Aviso de Privacidad y Consentimiento
+- ☑ T12 Formulario de Manifestación de Interés (lista de espera, sin oferta)
+- ☑ T13 Instrucciones al Fiduciario / Resoluciones (emisión, distribución, transferencia forzosa)
+- ☑ T14 Descargos y Reglas de Mercadeo
+- ☑ T15 Promesa de Compraventa Condicionada al Cierre de la Ronda
 
 ### C. `11_Policies/`
 - ☐ P01 Manual AML/KYC para Inversionistas y Billeteras
@@ -124,6 +124,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Research; created notes 00 to 08; cross-links in Open Questions, legal README, contract index, offers README | "Add Panama tokenization readiness program" |
 | 2026-12-07 | Goal set: full package. Created this handoff and plan | "Tokenization: add session handoff, plan and todo map" |
 | 2026-12-07 | Legal templates T01 to T08 drafted in `10_Legal_Templates_ES/` | "Tokenization: legal templates T01-T08" |
+| 2026-12-07 | Legal templates T09 to T15 drafted | "Tokenization: legal templates T09-T15" |
 
 ## 7. Next action
 
