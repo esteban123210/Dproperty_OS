@@ -90,12 +90,12 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ C06 Matriz de evaluación de proveedores
 
 ### E. `13_Technology/`
-- ☐ X01 Token configuration spec (parameters per offering)
-- ☐ X02 Testnet dry-run test plan + acceptance tests
-- ☐ X03 Register reconciliation spec + `reconcile_register.py`
-- ☐ X04 BlankCRM investor pipeline spec
-- ☐ X05 BluePrint evidence rules for tokenized offerings
-- ☐ X06 Investor portal journeys
+- ☑ X01 Token configuration spec (parameters per offering)
+- ☑ X02 Testnet dry-run test plan + acceptance tests
+- ☑ X03 Register reconciliation spec + `reconcile_register.py`
+- ☑ X04 BlankCRM investor pipeline spec
+- ☑ X05 BluePrint evidence rules for tokenized offerings
+- ☑ X06 Investor portal journeys
 
 ### F. `14_Commercial/`
 - ☐ M01 Pilot property scorecard
@@ -127,6 +127,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Legal templates T09 to T15 drafted | "Tokenization: legal templates T09-T15" |
 | 2026-12-07 | Policies P01 to P07 drafted in `11_Policies/` (P02 to P05 share one file) | "Tokenization: policies P01-P07" |
 | 2026-12-07 | Counsel briefs and vendor RFPs C01 to C06 in `12_Counsel_and_Vendors/` (C03 to C05 share one file) | "Tokenization: counsel briefs and vendor RFPs" |
+| 2026-12-07 | Technology X01 to X06 in `13_Technology/`; `reconcile_register.py` tested on clean, broken and invalid sample data | "Tokenization: technology specs and reconciliation tool" |
 
 ## 7. Next action
 
