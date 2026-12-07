@@ -39,6 +39,7 @@ The owner (Dproperty, Panama real-estate company; role: CEO) expects Panama to p
 - [A] Tokenizing real estate is **not prohibited**; it is unregulated, and fractional tokens sold to investors are **probably securities** under the existing Texto Único (Decreto Ley 1 de 1999). So a **counsel-approved pilot under current law** may be possible now. Highest-value open item: securities counsel opinion.
 - [A] The first law likely to pass is AML/VASP (FATF pressure), not a real-estate tokenization enabler.
 - Full sourcing: `02 - Regulatory Watch and Trigger Map.md` §5.
+- [M] **Economics finding (illustrative inputs):** single apartments do not work; fixed vehicle costs and a 1%-of-value asset fee consume the yield. No size passes the strict 'same property bought directly' test with Base inputs; a 5M asset passes only at a 0.25% fee. Target ≥ 2M whole buildings or unit bundles, and fees on income or exit. Details: `14_Commercial/M04 - Economics Model Notes.md`. Benchmark choice is an open owner decision.
 
 ## 5. Plan (package map) and TODO status
 
@@ -98,11 +99,11 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ X06 Investor portal journeys
 
 ### F. `14_Commercial/`
-- ☐ M01 Pilot property scorecard
-- ☐ M02 Investor education FAQ (ES)
-- ☐ M03 Quarterly investor report template
-- ☐ M04 Economics model (`build_model.py` → `Tokenization_Economics_Model.xlsx`) with notes
-- ☐ M05 Launch communications pack (gated, counsel-cleared before use)
+- ☑ M01 Pilot property scorecard
+- ☑ M02 Investor education FAQ (ES)
+- ☑ M03 Quarterly investor report template
+- ☑ M04 Economics model (`build_model.py` → `Tokenization_Economics_Model.xlsx`) with notes
+- ☑ M05 Launch communications pack (gated, counsel-cleared before use)
 
 ### G. `15_Regulatory_Ready/`
 - ☐ R01 Law-text mapping worksheet (final law → LAW-DEPENDENT clauses)
@@ -128,6 +129,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Policies P01 to P07 drafted in `11_Policies/` (P02 to P05 share one file) | "Tokenization: policies P01-P07" |
 | 2026-12-07 | Counsel briefs and vendor RFPs C01 to C06 in `12_Counsel_and_Vendors/` (C03 to C05 share one file) | "Tokenization: counsel briefs and vendor RFPs" |
 | 2026-12-07 | Technology X01 to X06 in `13_Technology/`; `reconcile_register.py` tested on clean, broken and invalid sample data | "Tokenization: technology specs and reconciliation tool" |
+| 2026-12-07 | Commercial M01 to M05 in `14_Commercial/`; economics model built and recalculated (finding: illustrative inputs fail viability at every size; logged in §4 and Open Questions) | "Tokenization: commercial pack and economics model" |
 
 ## 7. Next action
 

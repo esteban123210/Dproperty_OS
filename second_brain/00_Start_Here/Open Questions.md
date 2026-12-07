@@ -95,5 +95,6 @@ tags: [decisions, open]
 - Which tokenization platform, custodian and KYC vendor? RFP pending. `[R]`
 - Register the program as a ninth offer in canon, or keep it as a delivery format of Dproperty Select? Needs Esteban's ratification.
 - Commercial name for the program.
+- Viability benchmark: compare token investor yield with buying the same property directly (strict, current model) or with what a small investor can actually access (deposit, REIT)? Illustrative model fails the strict test at every size. See `02_Offers/09_Tokenization/14_Commercial/M04 - Economics Model Notes.md`.
 
 See [[../02_Offers/09_Tokenization/00 - README]].
