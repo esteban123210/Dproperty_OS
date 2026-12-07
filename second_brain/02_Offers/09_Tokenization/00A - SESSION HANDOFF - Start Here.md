@@ -82,12 +82,12 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ P07 Reportes y Comunicaciones al Inversionista
 
 ### D. `12_Counsel_and_Vendors/`
-- ☐ C01 Brief y carta de encargo: abogado de valores
-- ☐ C02 Brief: asesor tributario
-- ☐ C03 RFP: plataforma de tokenización
-- ☐ C04 RFP: custodia, KYC y analítica on-chain
-- ☐ C05 RFP: fiduciaria
-- ☐ C06 Matriz de evaluación de proveedores
+- ☑ C01 Brief y carta de encargo: abogado de valores
+- ☑ C02 Brief: asesor tributario
+- ☑ C03 RFP: plataforma de tokenización
+- ☑ C04 RFP: custodia, KYC y analítica on-chain
+- ☑ C05 RFP: fiduciaria
+- ☑ C06 Matriz de evaluación de proveedores
 
 ### E. `13_Technology/`
 - ☐ X01 Token configuration spec (parameters per offering)
@@ -126,6 +126,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Legal templates T01 to T08 drafted in `10_Legal_Templates_ES/` | "Tokenization: legal templates T01-T08" |
 | 2026-12-07 | Legal templates T09 to T15 drafted | "Tokenization: legal templates T09-T15" |
 | 2026-12-07 | Policies P01 to P07 drafted in `11_Policies/` (P02 to P05 share one file) | "Tokenization: policies P01-P07" |
+| 2026-12-07 | Counsel briefs and vendor RFPs C01 to C06 in `12_Counsel_and_Vendors/` (C03 to C05 share one file) | "Tokenization: counsel briefs and vendor RFPs" |
 
 ## 7. Next action
 
