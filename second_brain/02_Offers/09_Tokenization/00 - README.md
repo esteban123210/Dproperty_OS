@@ -57,11 +57,12 @@ Working name only. "Tokenization Program" is descriptive, not a brand; a commerc
 | [[13_Technology/README\|13_Technology]] | Token config, 19-test dry run, reconciliation tool (tested), BlankCRM pipeline, BluePrint evidence rules, portal journeys | 6 + script |
 | [[14_Commercial/README\|14_Commercial]] | Property scorecard, investor FAQ, quarterly report, economics model (xlsx), launch comms | 5 + model |
 | [[15_Regulatory_Ready/README\|15_Regulatory_Ready]] | Law-mapping worksheet, application pack, monthly watch log | 3 |
+| [[16_Pilot_Vehicle_Example/README\|16_Pilot_Vehicle_Example]] | Fictitious 2.2M building run through Design E with every template variable filled and a launch-day timeline | 1 |
 | `_exports/` | Word (.docx) versions of all templates, policies and briefs + one counsel binder. Rebuild: `python3 build_binder.py` | 24 |
 
 ## Key finding from the economics model `[M]` illustrative
 
-Single apartments do not work as tokenized vehicles: fixed vehicle costs and a percentage-of-value fee consume the yield. Target whole buildings or unit bundles of roughly 2M USD or more, with Dproperty fees on income or exit. See [[14_Commercial/M04 - Economics Model Notes]].
+Single apartments do not work as tokenized vehicles: fixed vehicle costs and a percentage-of-value fee consume the yield. The recommended **Design E** (umbrella trust with compartments, Dproperty fee 10% of distributable income, 1% structuring, ≥ 2M USD per compartment) passes the viability test. See [[14_Commercial/M04 - Economics Model Notes]] and the worked example [[16_Pilot_Vehicle_Example/W01 - Worked Example Vehicle (FICTICIO)]].
 
 ## What is genuinely missing
 

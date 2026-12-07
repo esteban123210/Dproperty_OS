@@ -54,7 +54,7 @@ Tabla: precio de compra, impuestos de transferencia, notaría y registro, costos
 | Estructuración | Patrocinador | Valor del Inmueble | [[ ]] | Única |
 | Colocación | [[Casa de valores / Patrocinador]] | Capital colocado | [[ ]] | Única |
 | Fiduciario | Fiduciaria | [[ ]] | [[ ]] | Anual |
-| Administración de activo | Patrocinador | NAV | [[ ]] | Anual |
+| Administración de activo | Patrocinador | Ingreso distribuible antes del honorario | [[10 %]] (diseño E) | Anual |
 | Administración de propiedad | Administrador | Renta cobrada | [[ ]] | Mensual |
 | Plataforma y custodia | Proveedores | [[ ]] | [[ ]] | Anual |
 | Disposición | Patrocinador | Precio de venta | [[ ]] | Única |

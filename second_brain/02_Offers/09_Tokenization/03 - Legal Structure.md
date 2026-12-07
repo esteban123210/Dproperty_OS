@@ -30,7 +30,9 @@ tags: [tokenization, legal, spv, trust, securities, aml, tax]
 | Securities exposure | Shares are classic securities | Participations sold to many investors are very likely securities too |
 | Fit for our first pilot | Faster, cheaper | **Preferred** for credibility and segregation `[A]` |
 
-Recommendation for counsel to test: **B (trust) for the pilot, A as fallback.** Decide by the counsel opinion, not by this note.
+**Option C (recommended by the economics model): umbrella trust with compartments.** One trust deed, one licensed trustee, one compartment (sub-fund, segregated estate and beneficiary class) per property. Shares fixed costs; each compartment's investors only have rights over their own property. Viability depends on Panamanian trust law allowing segregated compartments `[R]` (C01 question 11). See [[14_Commercial/M04 - Economics Model Notes]].
+
+Recommendation for counsel to test: **C (umbrella trust with compartments) if permitted; otherwise B (single trust); A as last fallback.** Decide by the counsel opinion, not by this note.
 
 ## 3. Securities posture (the critical question)
 

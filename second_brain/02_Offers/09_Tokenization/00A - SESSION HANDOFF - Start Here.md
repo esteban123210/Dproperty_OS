@@ -40,6 +40,7 @@ The owner (Dproperty, Panama real-estate company; role: CEO) expects Panama to p
 - [A] The first law likely to pass is AML/VASP (FATF pressure), not a real-estate tokenization enabler.
 - Full sourcing: `02 - Regulatory Watch and Trigger Map.md` §5.
 - [M] **Economics finding (illustrative inputs):** single apartments do not work; fixed vehicle costs and a 1%-of-value asset fee consume the yield. No size passes the strict 'same property bought directly' test with Base inputs; a 5M asset passes only at a 0.25% fee. Target ≥ 2M whole buildings or unit bundles, and fees on income or exit. Details: `14_Commercial/M04 - Economics Model Notes.md`. Benchmark choice is an open owner decision.
+- [M] **Recommended Design E passes:** umbrella trust with one compartment per property, Dproperty fee 10% of distributable income (not % of value), 1% structuring, 1.5% placement, ≥ 2M USD per compartment → investor cash yield 3.5% vs 4.5% direct at 2M (passes 1 pp test). Propagated into 03, 07, C01 (question 11), T01 (clause DECIMOQUINTA BIS), T05 fee table, T09 §2 BIS. Worked example: `16_Pilot_Vehicle_Example/W01`.
 
 ## 5. Plan (package map) and TODO status
 
@@ -110,6 +111,11 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ R02 Sandbox / licence application pack outline
 - ☑ R03 Monthly regulatory watch log
 
+### I. Viability and worked example (added after goal check)
+- ☑ Design E sheet in the model (recalculated, passes from 2M)
+- ☑ Design E propagated into notes, C01, T01, T05, T09
+- ☑ `16_Pilot_Vehicle_Example/W01` fictitious 2.2M vehicle, all variables filled, launch-day timeline
+
 ### H. Vault integration
 - ☑ Folder READMEs for 10 to 15 · Word exports + counsel binder (`build_binder.py` → `_exports/`)
 - ☑ `12_Handoffs/Handoff - Tokenization Program.md` + row in `12_Handoffs/00 - Handoff Index.md`
@@ -133,6 +139,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Commercial M01 to M05 in `14_Commercial/`; economics model built and recalculated (finding: illustrative inputs fail viability at every size; logged in §4 and Open Questions) | "Tokenization: commercial pack and economics model" |
 | 2026-12-07 | Regulatory readiness R01 to R03 in `15_Regulatory_Ready/` (incl. monthly refresh prompt) | "Tokenization: regulatory readiness tools" |
 | 2026-12-07 | Vault integration: folder READMEs, Word exports and binder, 12_Handoffs entry, tracker, manifest, priorities, closeout. **Package complete.** | "Tokenization: vault integration and final handoff" |
+| 2026-12-07 | Goal check flagged economics failing: built Design E (passes from 2M), propagated it, added worked example W01 and launch-readiness board (§9) | "Tokenization: viable Design E, worked example, readiness board" |
 
 ## 7. Next action
 
@@ -162,4 +169,28 @@ python3 second_brain/02_Offers/09_Tokenization/13_Technology/reconcile_register.
 - `13_Technology/`: X01 · X02 · X03 + `reconcile_register.py` + `sample_data/` · X04 · X05-X06 (one file)
 - `14_Commercial/`: M01 · M02 · M03 · M04 + `build_model.py` + xlsx · M05
 - `15_Regulatory_Ready/`: R01 · R02 · R03
+- `16_Pilot_Vehicle_Example/`: W01 fictitious Edificio Demo
 - Elsewhere: `12_Handoffs/Handoff - Tokenization Program.md`; entries in Open Questions, Current Priorities, Vault Manifest, Deliverables Tracker, Latest Session Closeout, legal README, Contract Templates Index, `02_Offers/README`.
+
+## 9. Launch-readiness board (what "moment's notice" means in practice)
+
+Everything Dproperty can prepare **internally** is prepared. Launch is gated only by the outside actions in the last column, which no document can replace. Each row names the artifact that makes that action fast.
+
+| Launch requirement | Internal artifact | Ready | Outside action still needed (who) |
+|---|---|---|---|
+| Legal route confirmed | C01 brief, 03 structure, binder .docx | ☑ | Send C01; receive written opinion (owner → securities counsel) |
+| Tax treatment known | C02 | ☑ | Tax opinion (tax adviser) |
+| Vehicle constituted | T01 (+ umbrella clause) / T02 | ☑ draft | Counsel finalises; trustee signs; registry (counsel, fiduciaria) |
+| Offering documents | T03 to T08, T11 | ☑ draft | Counsel finalises (counsel) |
+| Law-specific changes | R01 worksheet, LAW-DEPENDENT markers | ☑ | Apply when law/opinion lands (counsel + Program Lead) |
+| Licence / sandbox, if required | R02 pack | ◐ | File with regulator; or contract a licensed placer (owner) |
+| Platform, custody, KYC | C03 to C06, X01 | ☑ | Send RFPs, select, sign (owner) |
+| Technology proven | X02 dry run, reconcile_register.py | ☑ plan + tool | Run dry run on vendor testnet (team + vendor) |
+| AML programme | P01 | ☑ draft | Compliance review; appoint Compliance Officer (owner) |
+| Economics viable | Model + Design E + W01 | ☑ illustrative | Replace inputs with real quotes; owner adopts Design E |
+| Pilot property | M01, T15 | ☑ | Find a ≥ 2M building; sign T15 (Select curator, owner) |
+| Investors ready | T12 waitlist, M02 FAQ, X04 pipeline | ☑ draft | Counsel clears wording; open waitlist (owner) |
+| Launch comms | M05, T14 | ☑ locked | Counsel + Compliance approve each piece |
+| Operations | 06 runbook, T13 forms, P02 to P07, M03 | ☑ | Assign Program Lead and Compliance Officer roles (owner) |
+
+**Shortest path to "sell on the day the law allows":** send C01 and the RFPs now, run the dry run, sign T15 on a real building, open the counsel-cleared waitlist. Then the day-T timeline in W01 §6 applies (about 30 days from legal go to closing, driven by the subscription window, not by preparation).

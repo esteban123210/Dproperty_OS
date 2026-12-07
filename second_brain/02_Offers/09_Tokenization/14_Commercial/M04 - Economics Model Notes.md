@@ -35,5 +35,27 @@ Same calculation with a lower asset-management fee (on property value): only the
 3. **Negotiate fixed costs** in the RFPs (C03 to C05): a per-vehicle price that falls with volume; one trust or umbrella structure for several properties if counsel allows (series/compartments).
 4. **Decide the benchmark (owner decision):** a small investor cannot buy a 2M building directly. If the honest alternative is a bank deposit or a REIT, the test changes. This is a positioning choice, not a modelling detail. Logged in Open Questions.
 
+## Recommended design E (2026-12-07) `[M]` illustrative
+
+Sheet **"Recommended design"** in the xlsx. Four changes together make the program viable:
+
+| Lever | From | To | Why |
+|---|---|---|---|
+| Structure | One stand-alone trust per property | **One umbrella trust with one compartment (sub-fund) per property** | Shares trustee, platform, audit and legal costs; fixed costs per compartment fall by about half `[A]` |
+| Dproperty recurring fee | 1% of property value per year | **10% of distributable income** | Aligns Dproperty with investor cash; no fee when the property earns nothing |
+| Structuring fee | 2% of price | **1% of price** | Smaller drag on the raise |
+| Placement | 2% | **1.5%** (licensed placer) | Market-rate assumption `[A]` |
+| Size | Any | **≥ 2M USD per compartment** | Below that, fixed costs still dominate |
+
+| Price | 1M | 1.5M | 2M | 3M | 5M |
+|---|---|---|---|---|---|
+| Investor cash yield | 3.0% | 3.3% | 3.5% | 3.6% | 3.7% |
+| Passes (gap ≤ 1 pp vs 4.5% direct) | NO | NO | **YES** | **YES** | **YES** |
+| Dproperty revenue over 5 years | 28k | 45k | 61k | 94k | 160k |
+
+**Open dependency:** counsel must confirm that a Panamanian trust can hold several properties in segregated compartments with separate beneficiary classes `[R]` (added to C01 as question 11). If not, the fallback is several trusts with one trustee under a master fee agreement (C05 asks for volume pricing).
+
+**Owner decision:** adopt Design E as the program's standard terms? Logged in Open Questions.
+
 ## Next step
 Replace inputs with quotes from C01, C03, C05 and a real candidate from M01; rerun; record the result here with date.

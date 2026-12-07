@@ -30,10 +30,11 @@ Somos una empresa inmobiliaria panameña. Queremos ofrecer a inversionistas part
 8. Inversionistas extranjeros: restricciones panameñas; recomendación sobre exclusión de personas estadounidenses y otras jurisdicciones.
 9. Obligaciones de prevención de blanqueo (Ley 23 de 2015 y normativa aplicable): quién es sujeto obligado en esta estructura y ante qué supervisor.
 10. Impacto probable de los proyectos de ley pendientes (247 de 2025, los presentados en agosto y octubre de 2025, Anteproyecto 314 de 2026) y de la reforma de la Ley de Mercado de Valores, y cómo redactar para adaptarnos sin reestructurar.
-11. Revisión de nuestros borradores (15 plantillas y 7 políticas) con comentarios y versión final de los documentos del piloto.
+11. **Fideicomiso paraguas con compartimentos:** ¿permite la ley panameña un solo fideicomiso con compartimentos (patrimonios y clases de beneficiarios segregados) por inmueble, de forma que los acreedores y beneficiarios de un compartimento no tengan derechos sobre otro? Si no, ¿qué alternativa logra compartir costos fijos entre varios inmuebles?
+12. Revisión de nuestros borradores (15 plantillas y 7 políticas) con comentarios y versión final de los documentos del piloto.
 
 ### 3. Entregables solicitados
-(a) Opinión escrita sobre 1 a 10; (b) memorando de ruta recomendada con cronograma; (c) revisión y finalización de documentos del primer vehículo; (d) acompañamiento en el cierre del piloto.
+(a) Opinión escrita sobre 1 a 11; (b) memorando de ruta recomendada con cronograma; (c) revisión y finalización de documentos del primer vehículo; (d) acompañamiento en el cierre del piloto.
 
 ### 4. Propuesta
 Honorarios fijos por (a)+(b), y por (c)+(d) por separado. Equipo, experiencia en fintech, activos digitales y mercado de valores, plazo de entrega, conflictos.

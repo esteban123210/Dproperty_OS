@@ -192,6 +192,65 @@ def build():
     for j in range(len(prices)):
         ss.column_dimensions[get_column_letter(2 + j)].width = 14
 
+    # Recommended design (Design E, 2026-12-07): umbrella trust with compartments shares
+    # fixed costs; Dproperty fee on distributable income, not on property value.
+    rd = wb.create_sheet("Recommended design")
+    rd["A1"] = "Recommended design E: umbrella trust + income-based fee (inputs [A], yellow)"
+    rd["A1"].font = BOLD
+    rd_inputs = [
+        ("Gross rent yield on price", 0.072, "0.0%"),
+        ("Vacancy and bad debt", 0.07, "0.0%"),
+        ("Operating costs (% of rent)", 0.22, "0.0%"),
+        ("Property manager fee (% collected)", 0.08, "0.0%"),
+        ("Transfer tax, notary, registry", 0.025, "0.0%"),
+        ("Structuring fee (% of price)", 0.01, "0.0%"),
+        ("Placement fee (% of raise)", 0.015, "0.0%"),
+        ("One-off costs per compartment (shared legal/setup)", 30000, "#,##0"),
+        ("Annual fixed costs per compartment (shared trustee/platform/audit)", 9250, "#,##0"),
+        ("Dproperty fee (% of distributable income)", 0.10, "0.0%"),
+        ("Max acceptable yield gap vs direct ownership", 0.01, "0.0%"),
+        ("Holding period (years)", 5, "0"),
+    ]
+    for i, (label, val, fmt) in enumerate(rd_inputs, start=3):
+        rd.cell(row=i, column=1, value=label)
+        c = rd.cell(row=i, column=2, value=val)
+        c.fill = YELLOW
+        c.number_format = fmt
+    g = {k: f"$B${3 + i}" for i, k in enumerate(
+        ["gy", "vac", "opex", "pm", "ttax", "struct", "place", "oneoff", "fixed", "fee", "tol", "hold"])}
+    top = 3 + len(rd_inputs) + 1
+    rd.cell(row=top, column=1, value="Property price").font = BOLD
+    rd_prices = [1000000, 1500000, 2000000, 3000000, 5000000]
+    for j, p in enumerate(rd_prices):
+        c = rd.cell(row=top, column=2 + j, value=p)
+        c.fill = YELLOW
+        c.number_format = "#,##0"
+    rd_lines = [
+        ("Gross rent", "={p}*" + g["gy"], "#,##0"),
+        ("Net operating income (direct owner)", "={rent}*(1-" + g["vac"] + ")-{rent}*" + g["opex"] + "-{rent}*(1-" + g["vac"] + ")*" + g["pm"], "#,##0"),
+        ("Total raise", "=({p}*(1+" + g["ttax"] + "+" + g["struct"] + ")+" + g["oneoff"] + ")/(1-" + g["place"] + ")", "#,##0"),
+        ("Distributable before Dproperty fee", "={noi}-" + g["fixed"], "#,##0"),
+        ("Dproperty annual fee", "=MAX(0,{pre})*" + g["fee"], "#,##0"),
+        ("Investor cash yield", "=({pre}-{fee})/{raise}", "0.0%"),
+        ("Direct-ownership net yield", "={noi}/({p}*(1+" + g["ttax"] + "))", "0.0%"),
+        ("Passes?", '=IF({yld}>={dir}-' + g["tol"] + ',"YES","NO")', None),
+        ("Dproperty revenue over holding period", "={p}*" + g["struct"] + "+{fee}*" + g["hold"], "#,##0"),
+    ]
+    for j in range(len(rd_prices)):
+        col = get_column_letter(2 + j)
+        base = top + 1
+        ref = {"p": f"{col}{top}", "rent": f"{col}{base}", "noi": f"{col}{base + 1}",
+               "raise": f"{col}{base + 2}", "pre": f"{col}{base + 3}", "fee": f"{col}{base + 4}",
+               "yld": f"{col}{base + 5}", "dir": f"{col}{base + 6}"}
+        for i, (label, tmpl, fmt) in enumerate(rd_lines):
+            rd.cell(row=base + i, column=1, value=label)
+            c = rd.cell(row=base + i, column=2 + j, value=tmpl.format(**ref))
+            if fmt:
+                c.number_format = fmt
+    rd.column_dimensions["A"].width = 58
+    for j in range(len(rd_prices)):
+        rd.column_dimensions[get_column_letter(2 + j)].width = 14
+
     notes = wb.create_sheet("Read me")
     lines = [
         "How to use",

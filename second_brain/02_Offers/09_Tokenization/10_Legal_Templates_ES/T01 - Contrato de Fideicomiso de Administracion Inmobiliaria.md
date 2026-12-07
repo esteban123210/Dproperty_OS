@@ -108,6 +108,9 @@ Los Beneficiarios tienen derecho a informes trimestrales, estados financieros au
 ### DECIMOQUINTA. Cambio normativo `[LAW-DEPENDENT]`
 Si una ley o reglamentación posterior exigiere modificar la estructura, el registro, la plataforma o los intermediarios, EL FIDUCIARIO podrá adoptar los ajustes necesarios para cumplirla, siempre que no se reduzcan los derechos económicos de los Beneficiarios, notificando con [[N°]] días de anticipación.
 
+### DECIMOQUINTA BIS. Variante paraguas con compartimentos `[R: sujeto a opinión legal, C01 pregunta 11]`
+Si se adopta la estructura paraguas: (a) el Fideicomiso se divide en Compartimentos, uno por inmueble, cada uno con su propio Anexo A, Registro de Beneficiarios, cuenta bancaria, Token y Asamblea; (b) los bienes, ingresos y obligaciones de cada Compartimento son separados y no responden por los de otro; (c) los costos comunes (honorarios del fiduciario, plataforma, auditoría) se asignan a prorrata del valor de avalúo de cada Compartimento; (d) los Beneficiarios de un Compartimento solo votan en asuntos de su Compartimento, salvo reformas a este Contrato que afecten a todos.
+
 ### DECIMOSEXTA. Ley aplicable y solución de controversias
 Este Contrato se rige por las leyes de la República de Panamá. Toda controversia se resolverá mediante arbitraje de derecho administrado por [[CENTRO DE ARBITRAJE, p. ej. CeCAP]], en la ciudad de Panamá, en idioma español.
 

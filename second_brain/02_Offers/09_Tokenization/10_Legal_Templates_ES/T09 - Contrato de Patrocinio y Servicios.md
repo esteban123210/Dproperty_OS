@@ -24,6 +24,9 @@ El Patrocinador prestará: (a) originación y debida diligencia del Inmueble; (b
 ### 2. Honorarios
 Según Anexo B del documento constitutivo y el Memorando. Ningún honorario adicional sin aprobación de la Asamblea. El Patrocinador no cobrará honorario de estructuración y comisión de corretaje por la misma adquisición sin divulgación expresa y tope combinado de [[PORCENTAJE]] %.
 
+### 2 BIS. Base de honorarios recomendada `[A: diseño E, M04]`
+Honorario de estructuración: [[1]] % del precio del Inmueble, pagadero al cierre. Honorario recurrente: [[10]] % del ingreso distribuible antes de este honorario; **cero si dicho ingreso es negativo**. No se cobra honorario sobre el valor del Inmueble.
+
 ### 3. Coinversión
 El Patrocinador suscribirá [[PORCENTAJE]] % de las Participaciones en las mismas condiciones que los inversionistas y no las venderá durante [[N°]] meses.
 

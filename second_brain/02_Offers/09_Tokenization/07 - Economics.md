@@ -30,6 +30,9 @@ tags: [tokenization, economics, fees]
 Per offering: legal (opinion amortised + documents), vehicle formation and registry, trustee setup, notary and registration, transfer taxes, appraisal, smart-contract deployment and audit share, marketing.
 Per year: tokenization platform licence, custody, KYC per investor, on-chain analytics, trustee annual fee, audit of accounts, annual valuation, regulatory fees, insurance.
 
+## Recommended design (2026-12-07)
+Model result: the original fee stack fails; **Design E** (umbrella trust with compartments, Dproperty fee 10% of distributable income, 1% structuring, 1.5% placement, ≥ 2M USD per compartment) passes. See [[14_Commercial/M04 - Economics Model Notes]]. Pending owner adoption and counsel confirmation of compartments.
+
 ## Viability test before launch
 
 Model in `06_Finance/` with three scenarios. The program only proceeds if, at a realistic raise size, **investor net yield after all vehicle costs stays competitive with buying a comparable unit directly**. Fixed costs per offering are the main risk; small properties may not clear the bar. `[A]`
