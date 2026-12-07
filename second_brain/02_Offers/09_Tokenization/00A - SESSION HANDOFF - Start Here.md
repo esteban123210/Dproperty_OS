@@ -56,14 +56,14 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ `08 - Readiness Checklist and Launch Plan.md`
 
 ### B. `10_Legal_Templates_ES/` (full Spanish drafts)
-- ☐ T01 Contrato de Fideicomiso de Administración Inmobiliaria
-- ☐ T02 Pacto Social de Sociedad Vehículo (S.A.) (fallback structure)
-- ☐ T03 Acuerdo de Inversionistas (beneficiarios / accionistas)
-- ☐ T04 Términos y Condiciones del Token
-- ☐ T05 Memorando de Oferta (plantilla)
-- ☐ T06 Acuerdo de Suscripción
-- ☐ T07 Declaración de Riesgos
-- ☐ T08 Cuestionario de Elegibilidad y Perfil del Inversionista
+- ☑ T01 Contrato de Fideicomiso de Administración Inmobiliaria
+- ☑ T02 Pacto Social de Sociedad Vehículo (S.A.) (fallback structure)
+- ☑ T03 Acuerdo de Inversionistas (beneficiarios / accionistas)
+- ☑ T04 Términos y Condiciones del Token
+- ☑ T05 Memorando de Oferta (plantilla)
+- ☑ T06 Acuerdo de Suscripción
+- ☑ T07 Declaración de Riesgos
+- ☑ T08 Cuestionario de Elegibilidad y Perfil del Inversionista
 - ☐ T09 Contrato de Patrocinio y Servicios (Dproperty ↔ vehículo)
 - ☐ T10 Contrato de Administración de Propiedad
 - ☐ T11 Aviso de Privacidad y Consentimiento
@@ -122,7 +122,8 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | Date | What happened | Commit |
 |---|---|---|
 | 2026-12-07 | Research; created notes 00 to 08; cross-links in Open Questions, legal README, contract index, offers README | "Add Panama tokenization readiness program" |
-| 2026-12-07 | Goal set: full package. Created this handoff and plan | (this commit) |
+| 2026-12-07 | Goal set: full package. Created this handoff and plan | "Tokenization: add session handoff, plan and todo map" |
+| 2026-12-07 | Legal templates T01 to T08 drafted in `10_Legal_Templates_ES/` | "Tokenization: legal templates T01-T08" |
 
 ## 7. Next action
 
