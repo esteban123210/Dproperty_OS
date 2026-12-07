@@ -86,3 +86,14 @@ tags: [decisions, open]
 - Is **BlankCRM** the final name?
 - Does bfranchising.com remain the parent domain/name?
 - How quickly should website move from franchise-first to product-first?
+
+## Tokenization Program (added 2026-12-07)
+
+- Do we pursue a **counsel-approved pilot under the current securities law** now, or wait for new legislation? Depends on the securities opinion. `[R]`
+- Trust (fiduciaria) or SPV company as the vehicle for the pilot? `[R]`
+- Does Dproperty act only as sponsor, with a licensed casa de valores placing the offering? `[R]`
+- Which tokenization platform, custodian and KYC vendor? RFP pending. `[R]`
+- Register the program as a ninth offer in canon, or keep it as a delivery format of Dproperty Select? Needs Esteban's ratification.
+- Commercial name for the program.
+
+See [[../02_Offers/09_Tokenization/00 - README]].

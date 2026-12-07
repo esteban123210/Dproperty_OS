@@ -37,6 +37,7 @@ Per-offer agreement notes live with their offer: `02_Offers/0X_…/06 - Legal.md
 - **Dproperty Select** investment-program exposure: suitability, disclaimers, marketing claims. No legal note exists.
 - Trademark ownership and chain of title for software, content, templates and brand — including the name "BlankCRM".
 - Franchise royalty and restricted-fund structure: 6% + 1% vs 4% vs flat 6% + 1.5%.
+- **Tokenization (2026-12-07):** securities status of fractional real-estate tokens under the current Panamanian securities law, private-placement limits, trust vs SPV, indirect-transfer tax. No counsel opinion yet. See [[../02_Offers/09_Tokenization/03 - Legal Structure]].
 
 ## Rule
 

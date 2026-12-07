@@ -29,6 +29,8 @@ An **offer** is anything a customer can buy. Full portfolio view with prices, bo
 | [[07_Developer_Partnerships/00 - README\|07_Developer_Partnerships]] | **Developer Partnerships** | Channel | Developer sales and supply |
 | [[08_Dproperty_Select/00 - README\|08_Dproperty_Select]] | **Dproperty Select** | Strategic asset | Curated deal flow |
 
+**Readiness program, not yet an offer (2026-12-07):** [[09_Tokenization/00 - README|09_Tokenization]] prepares tokenized fractional interests in Dproperty Select properties for when the Panamanian legal route is confirmed. Not registered in canon until ratified.
+
 ## The handoff line
 
 **BlankCRM owns full commercial execution through post-sale. BluePrint owns back-office management, financial verification, governance and intelligence; it observes the CRM without executing sales actions. VAULTED owns network supply and access. Building Blocks owns capability. Accounting remains the ledger.**

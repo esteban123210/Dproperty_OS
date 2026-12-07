@@ -54,3 +54,7 @@ tags: [legal]
 - Client Registration Form.
 - HQ Handoff Form.
 - Commission Split Confirmation.
+
+## Tokenization (added 2026-12-07)
+
+Full inventory of 24 documents, READY-NOW vs LAW-DEPENDENT status and clause skeletons: [[../02_Offers/09_Tokenization/04 - Contract and Document Pack]].
