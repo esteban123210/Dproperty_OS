@@ -110,13 +110,14 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ R02 Sandbox / licence application pack outline
 - ☑ R03 Monthly regulatory watch log
 
-### H. Vault integration (do last)
-- ☐ `12_Handoffs/Handoff - Tokenization Program.md` + row in `12_Handoffs/00 - Handoff Index.md`
-- ☐ `11_Execution/Deliverables Tracker - Compact MD.md` row
-- ☐ `00_Start_Here/Vault Manifest.md` change entry
-- ☐ `00_Start_Here/Current Priorities.md` (add counsel opinion as P-item, labelled proposal)
-- ☐ `00_Start_Here/AI Handoff Pack/07_Latest Session Closeout.md` (closeout of this work)
-- ☐ Update `00 - README.md` index with all new files
+### H. Vault integration
+- ☑ Folder READMEs for 10 to 15 · Word exports + counsel binder (`build_binder.py` → `_exports/`)
+- ☑ `12_Handoffs/Handoff - Tokenization Program.md` + row in `12_Handoffs/00 - Handoff Index.md`
+- ☑ `11_Execution/Deliverables Tracker - Compact MD.md` row
+- ☑ `00_Start_Here/Vault Manifest.md` change entry
+- ☑ `00_Start_Here/Current Priorities.md` (add counsel opinion as P-item, labelled proposal)
+- ☑ `00_Start_Here/AI Handoff Pack/07_Latest Session Closeout.md` (closeout of this work)
+- ☑ Update `00 - README.md` index with all new files
 
 ## 6. Session log
 
@@ -131,7 +132,34 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Technology X01 to X06 in `13_Technology/`; `reconcile_register.py` tested on clean, broken and invalid sample data | "Tokenization: technology specs and reconciliation tool" |
 | 2026-12-07 | Commercial M01 to M05 in `14_Commercial/`; economics model built and recalculated (finding: illustrative inputs fail viability at every size; logged in §4 and Open Questions) | "Tokenization: commercial pack and economics model" |
 | 2026-12-07 | Regulatory readiness R01 to R03 in `15_Regulatory_Ready/` (incl. monthly refresh prompt) | "Tokenization: regulatory readiness tools" |
+| 2026-12-07 | Vault integration: folder READMEs, Word exports and binder, 12_Handoffs entry, tracker, manifest, priorities, closeout. **Package complete.** | "Tokenization: vault integration and final handoff" |
 
 ## 7. Next action
 
-Work the first ☐ item in §5 top to bottom. After each batch: tick boxes here, add a row to §6, commit and push. When everything in §5 is ☑, write the final closeout (section H) and tell the owner, in their style, what is ready and what still needs counsel.
+**The package (§5 A to H) is complete as of 2026-12-07.** What remains cannot be done by an AI alone; it needs the owner and outside parties. A new session should:
+
+1. Ask the owner which of these has happened, then update the matching files and this log:
+   - C01 sent / counsel opinion received → fill `15_Regulatory_Ready/R01`, edit every `LAW-DEPENDENT` clause, bump templates to v1.0, rebuild `_exports/`.
+   - Vendor proposals received → score in C06, log decision in `00_Start_Here/Decision Log.md`, fill X01 with vendor values.
+   - Quotes or a candidate property → update yellow inputs in `14_Commercial/build_model.py` (or the xlsx), rerun, record result in M04.
+   - Dry run executed → record results per X02 test ID.
+2. Monthly: run the refresh prompt in `15_Regulatory_Ready/R03` and update `02 - Regulatory Watch and Trigger Map`.
+3. Owner decisions still open (also in `00_Start_Here/Open Questions.md`): pilot now vs wait · trust vs SPV · licensed placer · canon registration as ninth offer · commercial name · viability benchmark.
+
+**Useful commands**
+```
+grep -rn "LAW-DEPENDENT" second_brain/02_Offers/09_Tokenization/      # open law-dependent clauses
+python3 second_brain/02_Offers/09_Tokenization/build_binder.py           # rebuild Word exports
+python3 second_brain/02_Offers/09_Tokenization/14_Commercial/build_model.py  # rebuild model
+python3 second_brain/02_Offers/09_Tokenization/13_Technology/reconcile_register.py REG.csv LEDGER.csv --supply N
+```
+
+## 8. File inventory (for orientation without opening folders)
+- Root: `00 - README` · `00A` (this file) · `01` definition · `02` regulatory watch · `03` legal structure · `04` document pack · `05` technology · `06` operations runbook · `07` economics · `08` readiness checklist · `build_binder.py` · `_exports/`
+- `10_Legal_Templates_ES/`: T01 fideicomiso · T02 pacto social · T03 acuerdo de inversionistas · T04 términos del token · T05 memorando · T06 suscripción · T07 riesgos · T08 elegibilidad · T09 patrocinio · T10 administración · T11 privacidad · T12 manifestación de interés · T13 instrucciones/resoluciones · T14 mercadeo · T15 promesa condicionada
+- `11_Policies/`: P01 AML/KYC · P02-P05 (one file) · P06 llaves e incidentes · P07 reportes
+- `12_Counsel_and_Vendors/`: C01 abogado de valores · C02 tributario · C03-C05 RFPs (one file) · C06 scorecard
+- `13_Technology/`: X01 · X02 · X03 + `reconcile_register.py` + `sample_data/` · X04 · X05-X06 (one file)
+- `14_Commercial/`: M01 · M02 · M03 · M04 + `build_model.py` + xlsx · M05
+- `15_Regulatory_Ready/`: R01 · R02 · R03
+- Elsewhere: `12_Handoffs/Handoff - Tokenization Program.md`; entries in Open Questions, Current Priorities, Vault Manifest, Deliverables Tracker, Latest Session Closeout, legal README, Contract Templates Index, `02_Offers/README`.

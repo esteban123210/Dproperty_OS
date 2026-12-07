@@ -20,6 +20,20 @@ This is a lightweight Markdown version of the Excel Deliverables Tracker. Use it
 
 Last generated: 2026-07-01
 
+## 2026-12-07 Update: Tokenization Program (readiness)
+
+| ID | Deliverable | Location | Status | Next step |
+|---|---|---|---|---|
+| TOK-00 | Session handoff and plan | `02_Offers/09_Tokenization/00A - SESSION HANDOFF - Start Here.md` | 🟢 v1.0 | Keep updated each session |
+| TOK-01 | Analysis notes 01 to 08 | `02_Offers/09_Tokenization/` | 🟢 v0.9 | Refresh 02 monthly (R03) |
+| TOK-02 | Legal templates T01 to T15 (ES) | `…/10_Legal_Templates_ES/` | 🟡 v0.5 drafts | Counsel review (C01) |
+| TOK-03 | Policies P01 to P07 | `…/11_Policies/` | 🟡 v0.5 drafts | Counsel + compliance review |
+| TOK-04 | Counsel briefs and RFPs C01 to C06 | `…/12_Counsel_and_Vendors/` | 🟢 ready to send | Owner review, then send |
+| TOK-05 | Technology specs X01 to X06 + reconciliation tool | `…/13_Technology/` | 🟢 v0.9 | Vendor selection, then X02 dry run |
+| TOK-06 | Commercial M01 to M05 + economics model | `…/14_Commercial/` | 🟡 illustrative | Replace inputs with quotes |
+| TOK-07 | Regulatory readiness R01 to R03 | `…/15_Regulatory_Ready/` | 🟢 v1.0 | Use on law/opinion arrival |
+| TOK-08 | Word exports + counsel binder | `…/_exports/` | 🟢 generated | Rebuild after edits |
+
 ## How To Use
 
 - Use the Excel file as the editable execution tracker.

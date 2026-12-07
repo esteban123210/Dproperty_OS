@@ -13,6 +13,9 @@ tags: [tokenization, contracts, templates, legal]
 
 # Contract and Document Pack
 
+> [!NOTE] Update 2026-12-07
+> Full Spanish drafts now exist in `10_Legal_Templates_ES/` (T01 to T15) and `11_Policies/` (P01 to P07); counsel and tax briefs in `12_Counsel_and_Vendors/`. Word versions in `_exports/`. Items 1 and 2 (opinions) and the counsel review of every draft remain open `[R]`.
+
 ## How to read this
 
 - `READY-NOW`: can be finalised by counsel today; no pending law changes it.

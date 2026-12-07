@@ -24,6 +24,8 @@ tags: [tokenization, checklist, launch, tracker]
 
 ## Master checklist
 
+> Update 2026-12-07: the **prepared artifacts** for every "N" item now exist (briefs C01 to C05, templates, policies, X01 to X06, M01 to M05, R01 to R03). The boxes below track the **real-world actions** (sending, signing, running), which only the team can do.
+
 Status: ☐ not started · ◐ in progress · ☑ done. Type: **N** = do now (law-independent) · **L** = law-dependent.
 
 ### Legal
@@ -31,7 +33,7 @@ Status: ☐ not started · ◐ in progress · ☑ done. Type: **N** = do now (la
 - ☐ N · Engage tax counsel
 - ☐ N · Choose vehicle (trust vs SPV) after opinion
 - ☐ N · Shortlist fiduciarias; request fee proposals
-- ☐ N · Counsel converts skeletons in [[04 - Contract and Document Pack]] into Spanish drafts
+- ☐ N · Counsel reviews and finalises the Spanish drafts (binder: `_exports/Binder_Abogado_Tokenizacion.docx`)
 - ☐ N · AML/KYC manual extended to token investors and wallets
 - ☐ N · Privacy notice and data processing terms updated
 - ☐ L · Map final law text to every LAW-DEPENDENT clause (target: 10 working days after publication)

@@ -45,6 +45,13 @@ tags: [priorities, investor, product]
 ## P1 — Evidence gaps blocking diligence
 Two independent development proposals · franchisee transaction economics · founder employment/EOR · jurisdiction counsel · vendor quotations · fully-loaded CAC · trademark/IP chain of title. See [[../01_Canon/13 - Status Dashboard]].
 
+## P1 — Tokenization readiness (added 2026-12-07, proposal pending ratification)
+1. **Send C01 to 2 or 3 securities firms** for a written opinion on a pilot under current Panamanian securities law. Highest-value item; depends on no pending law.
+2. Send RFPs C03 to C05; select vendors with C06.
+3. Run the X02 testnet dry run.
+4. Shortlist pilot properties with M01 (target ≥ 2M USD whole building or bundle, per M04 finding).
+See `02_Offers/09_Tokenization/08 - Readiness Checklist and Launch Plan.md`.
+
 ## P2 — Propagation
 1. Regenerate `12_Handoffs/` against reconciled canon before any external use.
 2. Website rewrite — product-led IA per [[../10_Brand_and_Web/Web Presence and Funnel Architecture]].

@@ -10,6 +10,13 @@ tags: [manifest, ai-handoff]
 
 # Vault Manifest
 
+## Latest: 2026-12-07 Tokenization Readiness Program
+
+- **New folder:** `02_Offers/09_Tokenization/` (offer skeleton; **not registered in canon** until the owner ratifies). Resume point: `00A - SESSION HANDOFF - Start Here.md`.
+- Contents: 8 analysis notes, 15 Spanish legal templates, 7 policies, 6 counsel/vendor briefs, 6 technology specs + tested reconciliation script, 5 commercial items + economics model, 3 regulatory-readiness tools, Word exports and counsel binder.
+- **Findings:** no Panamanian tokenization law in force; a counsel-approved pilot under current securities law may be possible now `[A]`; illustrative economics fail viability for single units `[M]`.
+- **Cross-links updated:** Open Questions, `07_Legal_and_Compliance/README`, Contract Templates Index, `02_Offers/README`, Handoff Index, Deliverables Tracker, Current Priorities, Latest Session Closeout.
+
 ## Latest — 2026-09-24 Building Blocks Promoted to Standalone Product
 
 Reverses the 2026-09-23 "Academy" demotion. Driven by a portfolio-packaging argument: several named standalone products make a stronger franchise offer than one monolithic platform.
