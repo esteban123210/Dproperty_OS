@@ -73,13 +73,13 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 - ☑ T15 Promesa de Compraventa Condicionada al Cierre de la Ronda
 
 ### C. `11_Policies/`
-- ☐ P01 Manual AML/KYC para Inversionistas y Billeteras
-- ☐ P02 Política de Distribuciones
-- ☐ P03 Política de Valoración
-- ☐ P04 Política de Redención y Salida
-- ☐ P05 Política de Conflictos de Interés
-- ☐ P06 Gestión de Llaves, Seguridad e Incidentes
-- ☐ P07 Reportes y Comunicaciones al Inversionista
+- ☑ P01 Manual AML/KYC para Inversionistas y Billeteras
+- ☑ P02 Política de Distribuciones
+- ☑ P03 Política de Valoración
+- ☑ P04 Política de Redención y Salida
+- ☑ P05 Política de Conflictos de Interés
+- ☑ P06 Gestión de Llaves, Seguridad e Incidentes
+- ☑ P07 Reportes y Comunicaciones al Inversionista
 
 ### D. `12_Counsel_and_Vendors/`
 - ☐ C01 Brief y carta de encargo: abogado de valores
@@ -125,6 +125,7 @@ Legend: ☑ done · ◐ partial · ☐ to do. Paths relative to `02_Offers/09_To
 | 2026-12-07 | Goal set: full package. Created this handoff and plan | "Tokenization: add session handoff, plan and todo map" |
 | 2026-12-07 | Legal templates T01 to T08 drafted in `10_Legal_Templates_ES/` | "Tokenization: legal templates T01-T08" |
 | 2026-12-07 | Legal templates T09 to T15 drafted | "Tokenization: legal templates T09-T15" |
+| 2026-12-07 | Policies P01 to P07 drafted in `11_Policies/` (P02 to P05 share one file) | "Tokenization: policies P01-P07" |
 
 ## 7. Next action
 
