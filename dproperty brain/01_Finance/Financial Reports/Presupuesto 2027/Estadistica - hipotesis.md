@@ -16,7 +16,7 @@ Volver a [[Presupuesto 2027 - Indice]].
 | H4 | ¿Dependemos de pocos? (HHI) | Constructoras 2,301 → 912; brokers 2,335 → 1,491; internos 3,550 → 2,560 | La concentración bajó en todo |
 | H5 | ¿Bajaron las caídas? | 26.0% (n = 235) → 10.3% (n = 310). Con broker externo 13.2% vs directo 22.4%; χ² entre brokers p = 0.26 | Mejora clara |
 | H6 | ¿Los ingresos son estacionales? | 2025 trimestres 30/46/48/50; 2026 123/31/107/16; dispersión 22.3; T4 p = 4e-16 | Muy irregulares, depende de los cobros |
-| H7 | ¿Qué tan seguro es el 2027? (Monte Carlo) | P5 64,333; mediana 342,890; P95 701,169; pérdida 1.9%; meta 61.2% | Lo que más mueve el resultado son las ventas nuevas (corr. 0.82) |
+| H7 | ¿Qué tan seguro es el 2027? (Monte Carlo) | P5 101,994; mediana 343,187; P95 637,709; pérdida 0.9%; meta 62.8% | Lo que más mueve el resultado son las ventas nuevas (corr. 0.73) |
 
 Pendiente para los documentos: un bloque por hipótesis en el mismo orden
 (Pregunta → Respuesta → gráfico → detalle técnico). Los colores actuales se mantienen.

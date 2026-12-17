@@ -40,8 +40,8 @@ Mismo gasto que 2026 (sin cambios): 816,927. Ahorro: 104,964. Techo de Simón (2
 | Si el gasto sin detalle no existiera | 629,542 | 30.1% |
 
 Comisiones 46% = 962,254. Gestión comercial 28,709. Depreciación 4,916.
-Monte Carlo: P5 65,036; mediana 343,617; P95 701,860; probabilidad de pérdida 1.9%;
-probabilidad de llegar a la meta 61.4%.
+Monte Carlo: P5 101,994; mediana 343,187; P95 637,709; probabilidad de pérdida 0.9%;
+probabilidad de llegar a la meta 62.8%.
 
 ## Bolsas
 | Bolsa | USD |

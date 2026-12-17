@@ -29,8 +29,21 @@ muchas ventas firmadas en 2026 (TR33, CDE) todavía no se facturan ni generan co
 **Ajuste de comisiones (método de correspondencia):**
 - Tasa de contrato 45.5% × facturación neta 2,093,214 = 952,412.
 - Pagado: 782,314 + gestión comercial fuera de comisiones 27,451 = 809,765.
-- Diferencia ≈ $142,647. **Utilidad 2026 ajustada ≈ $408k (19.5%)**, estimación central.
-- Saldo adeudado a vendedores: $143k a $243k, partida de flujo de caja de 2027.
+- Diferencia ≈ $142,647 con vendedores internos.
+- Juan Londoño (broker externo): le corresponden $262,887 por 41 ventas y se le han pagado $1,231. Su parte de lo cobrado en 2026 ($57,240) no está en "Brokers externos".
+- **Utilidad 2026 ajustada: $350,751 (17.2% de la facturación neta corregida de $2,035,974)**.
+
+## Cuentas por pagar (salen de la caja en 2027)
+| Concepto | USD |
+|---|---|
+| Vendedores internos (rango 143k a 243k) | 142,647 |
+| Juan Londoño: su parte de lo cobrado en 2025 | 52,905 |
+| Juan Londoño: su parte de lo cobrado en 2026 | 57,240 |
+| Juan Londoño: pagos sin fecha | 21,238 |
+| **Total por ventas ya hechas** | **274,030** |
+| Caja al 15/12/2026 | 328,734 |
+
+Si el acuerdo con Juan Londoño es cobrar toda su comisión al primer pago, lo exigible sube a $193,880.
 - Promedio de dos años pagado/neto: 46.8%.
 - Se descarta el método viejo (rango bajo de $308k) porque incluía ventas firmadas no facturadas.
 

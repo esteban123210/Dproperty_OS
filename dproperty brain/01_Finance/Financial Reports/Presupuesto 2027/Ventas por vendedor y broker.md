@@ -41,5 +41,6 @@ JEANS DESIGNS = Jean Carlos (supuesto).
 
 - Jaime Jaramillo e Invierte en Inmuebles son la misma empresa.
 - Luz Abril y Diego Apraez son socios.
+- Juan Londoño: comisión que le corresponde $262,887 (41 ventas) y pagado $1,231. Se le deben $131,383 ya exigibles: no aparece en Brokers externos. Ver [[Hechos 2026]].
 - Total externo pagado 2026 = 496,855 (cuadra con Elmer). 2025 suma 393,612 vs 424,504 de Elmer: brecha de $30.9k sin asignar.
 - No usar la columna de comisión externa del archivo de Sandra: Bioma muestra 1,007,225, más que el precio de venta.

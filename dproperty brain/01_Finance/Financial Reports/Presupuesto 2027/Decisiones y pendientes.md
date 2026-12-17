@@ -14,7 +14,9 @@ Volver a [[Presupuesto 2027 - Indice]].
 - Metas de Simón sobre facturación neta: 45 / 10 / 10 / 20 / 15.
 - Los $235k sin detalle **se incluyen** en 2027 bajo LAL con etiqueta obligatoria. Nelly no tiene que justificarlos.
 - 2027 se presenta como cartera ya esperada + lo que falta vender para repetir 2026.
-- Ajuste de comisiones por método de correspondencia: utilidad 2026 ajustada ≈ $408k (19.5%).
+- Ajuste de comisiones por método de correspondencia y por Juan Londoño: utilidad 2026 ajustada $350,751 (17.2%).
+- Juan Londoño: se registra como cuenta por pagar $131,383 (supuesto: se le paga su parte cada vez que la constructora paga). Pendiente confirmar su acuerdo.
+- Mova y Playa Escondida se incluyen en la cartera 2027.
 - Fondos por persona al 5% (no al 15%), sin Sandra Z.: $100,416.
 - Esteban: $3,000 al mes ($36,000 al año) en Equipo.
 - CRM: $600 al mes ($7,200 al año) en lugar de HubSpot.
