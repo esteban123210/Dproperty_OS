@@ -105,12 +105,17 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 .tile p{margin:8px 0 0;color:var(--soft);font-size:15px}
 .tile ul{margin:10px 0 0;padding-left:18px;font-size:15px}
 .note{font-size:15px;color:var(--soft);max-width:90ch}
+img.pc{width:100%;height:auto;display:block}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(18px,2.5vw,32px);align-items:start}
+@media(max-width:860px){.g2{grid-template-columns:minmax(0,1fr)}}
+.g2 p{margin:10px 0 0;font-size:15px}
+.pill{display:inline-block;font:700 12px/1 var(--hd);letter-spacing:.06em;background:#111;color:#fff;padding:4px 7px;margin-right:6px;vertical-align:2px}
 </style>
 </head>
 <body>
 <nav aria-label="Navegación">
 <img src="wordmark.png" alt="Dproperty">
-<span id="pg">1 / 12</span>
+<span id="pg">1 / 16</span>
 <button id="prev" aria-label="Lámina anterior">&#8592;</button>
 <button id="next" aria-label="Lámina siguiente">&#8594;</button>
 <button id="fs">Pantalla completa</button>
@@ -130,14 +135,14 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <p class="k">En un minuto</p>
 <h2>2026 dejó buena ganancia, pero un tercio del gasto no se sabe en qué se fue</h2>
 <div class="stats">
-<div><div class="big" data-n="551" data-f="k">$551k</div><p>Ganancia de 2026 antes de impuestos: 26 de cada 100 dólares que nos quedaron</p></div>
+<div><div class="big" data-n="551" data-f="k">$551k</div><p>Ganancia 2026 en libros (26%). Sin las comisiones que todavía se deben: $308k a $410k</p></div>
 <div><div class="big" data-n="235" data-f="k">$235k</div><p>Pagos de 2026 que la contabilidad no explica: a quién ni para qué</p></div>
 <div><div class="big" data-n="24" data-f="%">24%</div><p>de la plata esperada para 2027 está firmada y con fecha de pago</p></div>
 <div><div class="big" data-n="467" data-f="k">$467k</div><p>Gasto 2027 que pedimos aprobar hoy; $246k quedan en espera</p></div>
 </div>
 <div class="lead fade">
 <p><b>Propuesta:</b> aprobar $467k de gasto que sí sabemos en qué va, dejar $246k en espera hasta que Nelly explique los pagos, y recortar viajes, comidas, agencias y eventos.</p>
-<p>Con eso, 2027 gana <b>$383k (18%)</b>, por encima de la meta de Simón (15%). Si gastamos igual que 2026, gana $278k (13%).</p>
+<p>Con eso, 2027 gana <b>$383k (18%)</b>, por encima de la meta de Simón (15%). Si gastamos igual que 2026, gana $278k (13%). En 20.000 escenarios simulados, 61% llega a la meta y 2% pierde plata.</p>
 </div>
 <p class="src">Fuente: libros de Elmer (ingresos y comisiones), mayor de gastos de Nelly al 15/12/2026 y control de comisiones de Sandra al 17/12/2026. No se usa el presupuesto 2026. Archivo: Presupuesto 2027 Dproperty.xlsx.</p>
 </section>
@@ -153,6 +158,22 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <div class="panel det" id="wf0d"></div>
 </div>
 <p class="src">Fuente: Ingresos 2026 y Comisiones 2026 (Elmer), mayor de Nelly al 15/12/2026. Facturas $2.980.004 menos notas de crédito $389.934.</p>
+</section>
+
+<section class="s" id="comisiones">
+<p class="k">2026: comisiones</p>
+<h2>Vendimos 66% más y las comisiones internas no subieron: no es ahorro, es plata que se debe</h2>
+<div class="g2 fade">
+<div><img class="pc" src="charts/h2_rezago_comisiones.png" alt="Facturación neta y comisiones internas por mes 2025 y 2026, y correlación por meses de rezago"></div>
+<div class="panel">
+<p style="margin:0 0 10px">A los vendedores se les paga cuando la constructora paga. En 2025 se pagaron comisiones de ventas viejas (62% de lo que quedó); en 2026, solo 37%. <b>Juntando los dos años da 47%: lo que dicen los acuerdos.</b></p>
+<div class="scroll"><table><thead><tr><th>Concepto</th><th style="text-align:right">USD</th></tr></thead><tbody>
+<tr><td>Ganancia 2026 en libros</td><td style="text-align:right">$550.638</td></tr>
+<tr><td>Comisiones de 2026 que se deben (estimado)</td><td style="text-align:right">−$141k a −$243k</td></tr>
+<tr><td><b>Ganancia 2026 ajustada</b></td><td style="text-align:right"><b>$308k a $410k</b></td></tr></tbody></table></div>
+<p style="margin:12px 0 0;font-size:15px;color:var(--soft)">Casi todo lo pendiente es de Skyparc (se pagó 11% de lo facturado) y Ébano (8%); lo normal es 26% a 39%. Brokers externos: bajaron de 25% a 19% de los ingresos, aunque ahora son más (37).</p>
+</div></div>
+<p class="src">Fuente: control de Sandra (comisiones por venta) contra pagos en libros de Elmer. Elmer debe confirmar el saldo de comisiones por pagar.</p>
 </section>
 
 <section class="s" id="gasto-2026">
@@ -207,6 +228,26 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <div class="panel det" id="resd"></div>
 </div>
 <p class="src">Resultado del mes = facturación neta − comisiones internas − gastos. Mes de la factura, no del cobro. Fuente: Elmer y Nelly.</p>
+</section>
+
+<section class="s" id="estadistica">
+<p class="k">Estadística: dos preguntas de fondo</p>
+<h2>El gasto no sigue a las ventas, y los pagos sin explicar no parecen inventados</h2>
+<div class="g2 fade">
+<div><img class="pc" src="charts/h1_gasto_vs_ventas.png" alt="Gasto mensual contra facturación neta mensual 2026"><p><span class="pill">H1</span>Correlación 0,02 (p = 0,96). Por cada dólar extra facturado, el gasto no se mueve: es casi todo fijo. Por eso los meses flojos pierden plata.</p></div>
+<div><img class="pc" src="charts/h3_benford.png" alt="Prueba de Benford del primer dígito"><p><span class="pill">H3</span>En pagos reales el 1 es el primer dígito más común. Los pagos sin explicar siguen ese patrón (p = 0,21) y repiten montos menos que el resto (26% contra 48%). No hay señal de fraude, pero sí falta de control.</p></div>
+</div>
+<p class="src">Detalle académico (teoría, hipótesis, método y límites de H1 a H7) en el Informe financiero, páginas 13 a 15. Con 11 meses, la estadística da indicios, no pruebas.</p>
+</section>
+
+<section class="s" id="ventas">
+<p class="k">Estadística: ventas</p>
+<h2>Se caen menos negocios, pero el último trimestre casi no registró ventas</h2>
+<div class="g2 fade">
+<div><img class="pc" src="charts/h5_caidas.png" alt="Porcentaje de negocios caídos por broker externo con intervalo de confianza"><p><span class="pill">H5</span>Se cayó 26% de los negocios de 2025 y 10% de los de 2026 (en parte porque los de 2026 tuvieron menos tiempo). Con broker externo se caen menos (13% contra 22%). Ningún broker es peor que otro.</p></div>
+<div><img class="pc" src="charts/h6_trimestres.png" alt="Ventas firmadas por trimestre 2025 y 2026"><p><span class="pill">H6</span>Las ventas llegan en olas, con los lanzamientos. Pero el último trimestre de 2026 tiene 16 ventas contra unas 74 esperadas: o se vendió menos o faltan cargar. Hay que preguntarle a Sandra.</p></div>
+</div>
+<p class="src">Fuente: control de Sandra, 545 negocios. Jaime Jaramillo e Invierte en Inmuebles se cuentan juntos.</p>
 </section>
 
 <section class="s" id="ingresos-2027">
@@ -271,6 +312,19 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <p class="src">Cómo calcula: de cada dólar que nos queda, 46 centavos van a comisiones de vendedores (lo que dicen los acuerdos de Sandra). Luego se restan los gastos, $28.709 de dirección comercial y $4.916 de depreciación. Cada venta nueva deja $13.401, la mitad cobrada en 2027.</p>
 </section>
 
+<section class="s" id="riesgo">
+<p class="k">2027: qué tan probable es</p>
+<h2>Repetimos 2027 veinte mil veces: 61% llega a la meta y 2% pierde plata</h2>
+<div class="g2 fade">
+<div><img class="pc" src="charts/h7_montecarlo.png" alt="Distribución de la ganancia 2027 en 20.000 escenarios"></div>
+<div class="panel">
+<div class="out"><div><div class="big">$343k</div><p>Escenario central</p></div><div><div class="big">$64k</div><p>Escenario malo (1 de cada 20)</p></div><div><div class="big">$701k</div><p>Escenario bueno (1 de cada 20)</p></div></div>
+<p style="margin:0 0 8px">Lo que más decide el año es <b>vender</b>: las ventas nuevas explican mucho más que cualquier recorte (correlación 0,82 contra 0,18 del gasto). Costa del Este es el segundo factor.</p>
+<p style="margin:0;font-size:15px;color:var(--soft)">Cada escenario cambia al azar cuánto se cobra de lo firmado, de lo que no tiene fecha y de Costa del Este, cuántas ventas nuevas llegan, el gasto y la comisión.</p>
+</div></div>
+<p class="src">Simulación Monte Carlo con el gasto propuesto ($712.670). Los rangos son supuestos nuestros; no incluye la salida de caja por comisiones pendientes de 2026.</p>
+</section>
+
 <section class="s" id="tarjeta">
 <p class="k">Cómo controlar la tarjeta</p>
 <h2>Cada compra con la tarjeta dice para qué fue, desde el 1 de enero</h2>
@@ -300,13 +354,14 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <section class="s" id="decisiones">
 <img class="smile" src="smiley.png" alt="">
 <p class="k">Decisiones</p>
-<h2>Cinco decisiones para cerrar el presupuesto antes del 31 de enero</h2>
+<h2>Seis decisiones para cerrar el presupuesto antes del 31 de enero</h2>
 <ol class="dec fade">
 <li><span class="n">1</span><p>Aprobar $467.142 de gasto 2027 y dejar $245.528 en espera hasta que Nelly explique los pagos<small>Luz y Simón</small></p></li>
 <li><span class="n">2</span><p>Nelly explica antes del 31/01 las 221 transferencias sin nombre de 2026 (ya tiene la lista)<small>Luz a Nelly</small></p></li>
 <li><span class="n">3</span><p>Aprobar los recortes: viajes y comidas −30%, agencias −37%, eventos y ferias −20%, café y gastos menores −30%<small>Luz</small></p></li>
 <li><span class="n">4</span><p>Etiqueta obligatoria en la tarjeta desde el 1 de enero<small>Luz al equipo</small></p></li>
-<li><span class="n">5</span><p>Sandra pone fecha a los $723k firmados sin fecha (Skyparc incluido) y precio a Costa del Este<small>Luz a Sandra</small></p></li>
+<li><span class="n">5</span><p>Sandra pone fecha a los $723k firmados sin fecha (Skyparc incluido) y confirma si faltan ventas del último trimestre<small>Luz a Sandra</small></p></li>
+<li><span class="n">6</span><p>Elmer confirma el saldo de comisiones por pagar de 2026 ($141k a $243k estimado)<small>Luz a Elmer</small></p></li>
 </ol>
 <p class="src">Para confirmar: arriendo ($2.500 o $3.000 al mes) y cómo se paga a Esteban ($3.000 al mes).</p>
 </section>
