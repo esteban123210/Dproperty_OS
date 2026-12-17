@@ -98,12 +98,19 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 .s:not(.in) .fade>*{opacity:0;transform:translateY(10px)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.s:not(.in) .bar i,.s:not(.in) .ch rect.b{transform:none}.s:not(.in) .fade>*{opacity:1;transform:none}#deck{scroll-behavior:auto}}
 @media(max-width:600px){#fs{display:none}nav img{height:20px}.row{grid-template-columns:minmax(0,1fr)}.row .t{font-size:14px}}
+.clar{display:flex;height:30px;margin:8px 0 6px;font-size:13px}
+.clar div{font-size:12px;display:flex;align-items:center;padding-left:8px;white-space:nowrap;overflow:hidden}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:clamp(20px,3vw,40px)}
+.tile{background:var(--beige);padding:22px}
+.tile p{margin:8px 0 0;color:var(--soft);font-size:15px}
+.tile ul{margin:10px 0 0;padding-left:18px;font-size:15px}
+.note{font-size:15px;color:var(--soft);max-width:90ch}
 </style>
 </head>
 <body>
 <nav aria-label="Navegación">
 <img src="wordmark.png" alt="Dproperty">
-<span id="pg">1 / 9</span>
+<span id="pg">1 / 12</span>
 <button id="prev" aria-label="Lámina anterior">&#8592;</button>
 <button id="next" aria-label="Lámina siguiente">&#8594;</button>
 <button id="fs">Pantalla completa</button>
@@ -114,90 +121,133 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <div class="tag">DIC<br>2026</div>
 <img class="logo" src="logo.png" alt="Dproperty, premier real estate investment">
 <h1>Presupuesto 2027</h1>
-<p style="margin:0;font-size:18px">Lo que dicen los libros y lo que decidimos hoy</p>
+<p style="margin:0;font-size:18px">Qué pasó con la plata en 2026 y qué proponemos para 2027</p>
 <p style="color:var(--soft);margin:0">Reunión con Luz Adriana Lopera · 17 de diciembre de 2026 · Preparado por Esteban Olivero Lopera</p>
 <img class="smile" src="smiley.png" alt="">
 </section>
 
 <section class="s" id="resumen">
-<p class="k">Resumen</p>
-<h2>2027 deja utilidad solo si cobramos Costa del Este y TR33 y ponemos orden en la tarjeta corporativa</h2>
+<p class="k">En un minuto</p>
+<h2>2026 dejó buena ganancia, pero un tercio del gasto no se sabe en qué se fue</h2>
 <div class="stats">
-<div><div class="big" data-n="1.98" data-f="M">$1,98M</div><p>Facturación neta 2027 en el escenario Conservador; 5% menos que los $2,09M de 2026</p></div>
-<div><div class="big" data-n="25" data-f="%">25%</div><p>de ese neto está firmado con fecha de cobro; el resto depende de supuestos</p></div>
-<div><div class="big" data-n="818" data-f="k">$818k</div><p>Gasto operativo si 2027 gasta como 2026: 41% del neto, con techo de 20%</p></div>
-<div><div class="big" data-n="220" data-f="k">$220k</div><p>Utilidad antes de impuestos (11%); el objetivo de Simón es 15%</p></div>
+<div><div class="big" data-n="551" data-f="k">$551k</div><p>Ganancia de 2026 antes de impuestos: 26 de cada 100 dólares que nos quedaron</p></div>
+<div><div class="big" data-n="235" data-f="k">$235k</div><p>Pagos de 2026 que la contabilidad no explica: a quién ni para qué</p></div>
+<div><div class="big" data-n="25" data-f="%">25%</div><p>de la plata esperada para 2027 está firmada y con fecha de pago</p></div>
+<div><div class="big" data-n="467" data-f="k">$467k</div><p>Gasto 2027 que pedimos aprobar hoy; $246k quedan en espera</p></div>
 </div>
 <div class="lead fade">
-<p><b>Sin Costa del Este ni TR33, 2027 pierde $108k.</b></p>
-<p>El gasto real de 2026 fue $728k, no los $411k que presupuestábamos: la tarjeta y $232k de pagos sin proveedor no estaban en el presupuesto.</p>
-<p>Proponemos aprobar $476k de gasto identificado y congelar $243k hasta que Nelly los soporte.</p>
+<p><b>Propuesta:</b> aprobar $467k de gasto que sí sabemos en qué va, dejar $246k en espera hasta que Nelly explique los pagos, y recortar viajes, comidas, agencias y eventos.</p>
+<p>Con eso, 2027 gana <b>$325k (16%)</b>, por encima de la meta de Simón (15%). Si gastamos igual que 2026, gana solo $220k (11%).</p>
 </div>
-<p class="src">Fuente: libros de Elmer, mayor analítico de Nelly al 15/12/2026, control de comisiones de Sandra al 17/12/2026. Budgetting 2027 Dproperty.xlsx.</p>
+<p class="src">Fuente: libros de Elmer (ingresos y comisiones), mayor de gastos de Nelly al 15/12/2026 y control de comisiones de Sandra al 17/12/2026. No se usa el presupuesto 2026. Archivo: Presupuesto 2027 Dproperty.xlsx.</p>
 </section>
 
-<section class="s" id="ingresos-2026">
-<p class="k">Punto de partida</p>
-<h2>2026 fue récord con $2,09M netos, pero el cuarto trimestre trajo solo 9 negocios</h2>
+<section class="s" id="plata-2026">
+<p class="k">2026: de dónde vino y a dónde fue la plata</p>
+<h2>De cada $100 que cobramos a las constructoras, nos quedaron $21 de ganancia</h2>
 <div class="grid">
 <div>
-<svg class="ch" id="hist" role="img" aria-label="Facturación neta por año 2017 a 2026 y por trimestre 2025 y 2026"></svg>
-<div class="legend"><span><i style="background:var(--firm)"></i>Facturación neta del año</span><span><i style="background:var(--mid)"></i>2026 hasta el 17/12</span></div>
+<svg class="ch" id="wf0" role="img" aria-label="Cascada 2026: ingresos, brokers, vendedores, gastos y ganancia"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Total</span><span><i style="background:var(--asm)"></i>Sale</span><span>Toque cada barra para ver el detalle</span></div>
 </div>
-<div class="panel det" id="histd"></div>
+<div class="panel det" id="wf0d"></div>
 </div>
-<p class="src">Fuente: DPROPERTY_VENTAS_OFICIAL 2017-2026 (solo agregados) y libros de Elmer: facturación neta contable 2026 $2.093.215. Hoja Historico del Budgetting 2027.</p>
-</section>
-
-<section class="s" id="ingresos-2027">
-<p class="k">Ingresos 2027</p>
-<h2>Solo $505k de los $1,98M de 2027 están firmados con fecha; el resto son reservas y ventas por hacer</h2>
-<div class="grid">
-<div>
-<svg class="ch" id="wf1" role="img" aria-label="Cascada de la facturación neta 2027 por fuente"></svg>
-<div class="legend"><span><i style="background:var(--firm)"></i>Firmado con fecha: 25%</span><span><i style="background:var(--mid)"></i>Firmado o reservado, con supuesto de fecha o precio: 43%</span><span><i style="background:var(--asm)"></i>Por vender: 31%</span></div>
-</div>
-<div class="panel det" id="wf1d"></div>
-</div>
-<p class="src">Fuente: control de comisiones de Sandra (17/12/2026). CDE: 98 reservas − 20 caídas, precio supuesto $304k; TR33: 24 − 10. Ventas nuevas: $330k × 5,76% × 70,5%, la mitad cobrada en 2027.</p>
+<p class="src">Fuente: Ingresos 2026 y Comisiones 2026 (Elmer), mayor de Nelly al 15/12/2026. Facturas $2.980.004 menos notas de crédito $389.934.</p>
 </section>
 
 <section class="s" id="gasto-2026">
-<p class="k">Gasto real 2026</p>
-<h2>En 2026 gastamos $728k, casi el doble de lo que creíamos; un tercio no tiene proveedor</h2>
+<p class="k">2026: en qué gastamos</p>
+<h2>Gastamos $728k sin contar comisiones; el renglón más grande es el que nadie puede explicar</h2>
 <div class="grid">
+<div>
 <div id="g26" role="list"></div>
+</div>
+<div>
+<p class="sl" style="margin:0 0 4px">¿Qué tan claro está cada dólar?</p>
+<div class="clar" id="clar"></div>
+<p class="note" style="font-size:13px;margin:0 0 18px">Claro: sabemos qué fue y a quién se pagó. A medias: sabemos a quién, no para qué. Sin explicar: sin nombre ni comentario.</p>
 <div class="panel det" id="g26d"></div>
 </div>
-<p class="src">Fuente: MAYOR_ANALITICO_DPROPERTY_AL_15.12.2026 (Nelly), 1.732 movimientos reclasificados en 19 líneas; sin comisiones ni depreciación. Eventos frente a comidas: regla de $1.000 (supuesto).</p>
+</div>
+<p class="src">Fuente: mayor de Nelly, 1.732 movimientos leídos uno por uno (columna Comentarios = qué es; Nombre de la cuenta = a quién; Cargo/Abono = cuánto). Sin comisiones ni depreciación.</p>
+</section>
+
+<section class="s" id="pasajes-comida">
+<p class="k">2026: pasajes y comida</p>
+<h2>En pasajes se fueron $65k y en restaurantes y clubes $70k</h2>
+<div class="tiles fade">
+<div class="tile"><div class="big">$65.010</div><p>Pasajes de avión</p><ul><li>Directo a aerolíneas (casi todo Copa): $49.986</li><li>Agencia de viajes Aventura 2000: $15.024</li><li>Además, hoteles fuera de Panamá: $30.068</li></ul></div>
+<div class="tile"><div class="big">$70.312</div><p>Restaurantes, clubes y comidas con clientes</p><ul><li>Restaurantes en Panamá de $1.000 o más (probablemente cenas con inversionistas): $17.266</li><li>Comidas más pequeñas en Panamá: $17.714</li><li>Restaurantes en viajes: $19.805</li><li>Clubes en Bogotá y Pereira: $7.832</li><li>Comidas con clientes sin nombre del lugar: $7.696</li></ul></div>
+<div class="tile"><div class="big">$15.293</div><p>Café y comida de la oficina</p><ul><li>Café, agua y supermercado: $9.741</li><li>Celebraciones y atenciones al equipo: $5.552</li></ul></div>
+</div>
+<p class="src">Fuente: mayor de Nelly, comentario de cada cargo de la tarjeta. Los clubes son casi todos en Colombia (Country Club de Bogotá, Club Bogotá, Los Lagartos, Campestre de Pereira): probablemente reuniones con inversionistas en viajes, sin confirmar.</p>
+</section>
+
+<section class="s" id="meses">
+<p class="k">2026: mes a mes</p>
+<h2>Julio, septiembre y marzo fueron los meses más caros</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="mes" role="img" aria-label="Gasto por mes en 2026"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Mes por encima del promedio</span><span><i style="background:var(--sand)"></i>Mes por debajo del promedio</span><span><i style="background:var(--asm)"></i>Parte sin explicar</span><span>Línea punteada: promedio $63k al mes</span></div>
+</div>
+<div class="panel det" id="mesd"></div>
+</div>
+<p class="src">Mes en que se registró en la contabilidad. La tarjeta se registra al pagar el estado de cuenta, así que el mes puede no ser el del consumo. Diciembre solo llega al 15.</p>
+</section>
+
+<section class="s" id="mes-resultado">
+<p class="k">2026: lo que entra y lo que sale cada mes</p>
+<h2>Cinco meses perdimos plata; abril, mayo, noviembre y diciembre salvaron el año</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="res" role="img" aria-label="Resultado por mes en 2026"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Mes con ganancia</span><span><i style="background:#9A4A3C"></i>Mes con pérdida</span></div>
+</div>
+<div class="panel det" id="resd"></div>
+</div>
+<p class="src">Resultado del mes = facturación neta − comisiones internas − gastos. Mes de la factura, no del cobro. Fuente: Elmer y Nelly.</p>
+</section>
+
+<section class="s" id="ingresos-2027">
+<p class="k">2027: de dónde vendría la plata</p>
+<h2>Esperamos $1,98M para 2027, pero solo $505k están firmados y con fecha</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="wf1" role="img" aria-label="Cascada de la plata esperada en 2027 por fuente"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Seguro: 25%</span><span><i style="background:var(--mid)"></i>Firmado o reservado, sin fecha segura: 43%</span><span><i style="background:var(--asm)"></i>Por vender: 31%</span></div>
+</div>
+<div class="panel det" id="wf1d"></div>
+</div>
+<p class="src">Fuente: control de comisiones de Sandra (17/12/2026). Cifras después de pagar brokers de afuera. En 2026 nos quedaron $2,09M: 2027 sería 5% menos.</p>
 </section>
 
 <section class="s" id="gasto-2027">
-<p class="k">Gasto 2027</p>
-<h2>De $818k a $476k: cuatro ajustes y congelar lo que nadie ha soportado</h2>
+<p class="k">2027: cuánto gastar</p>
+<h2>Si gastamos como 2026 serían $818k; proponemos aprobar $467k y dejar $246k en espera</h2>
 <div class="grid">
 <div>
-<svg class="ch" id="wf2" role="img" aria-label="Puente del gasto 2026 al gasto 2027 a aprobar"></svg>
-<div class="legend"><span><i style="background:var(--firm)"></i>Total</span><span><i style="background:var(--mid)"></i>Sube</span><span><i style="background:var(--asm)"></i>Baja</span><span>Línea punteada: techo de Simón, 20% del neto ($397k)</span></div>
+<svg class="ch" id="wf2" role="img" aria-label="Del gasto 2026 al gasto 2027 a aprobar"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Total</span><span><i style="background:var(--mid)"></i>Sube</span><span><i style="background:var(--asm)"></i>Baja</span><span>Línea punteada: techo de Simón, 20% ($397k)</span></div>
 </div>
 <div class="panel det" id="wf2d"></div>
 </div>
-<p class="src">Fuente: Budgetting 2027, hoja Resumen (puente G5:I15) y hoja Presupuesto gastos 2027, columna O. Porcentajes sobre la facturación neta Conservador.</p>
+<p class="src">Fuente: Presupuesto 2027 Dproperty.xlsx, hoja Gastos 2027. Düsseldorf, Esteban y el arriendo nuevo no se recortan.</p>
 </section>
 
 <section class="s" id="simulador">
 <p class="k">Simulador</p>
-<h2>Cada palanca mueve la utilidad; Costa del Este pesa más que cualquier recorte</h2>
+<h2>Mueva las palancas: Costa del Este pesa más que cualquier recorte</h2>
 <div class="grid">
 <div>
 <div class="out">
-<div><div class="big" id="o-uai">$220k</div><p id="o-uaip">11,1% del neto · objetivo 15%</p></div>
-<div><div class="big" id="o-net">$1,98M</div><p>Facturación neta 2027</p></div>
-<div><div class="big" id="o-gas">$818k</div><p id="o-gasp">41,2% del neto · techo 20%</p></div>
+<div><div class="big" id="o-uai">$325k</div><p id="o-uaip">16,4% · meta 15%</p></div>
+<div><div class="big" id="o-net">$1,98M</div><p>Plata que nos queda en 2027 (después de brokers)</p></div>
+<div><div class="big" id="o-gas">$713k</div><p id="o-gasp">Gastos · techo 20%</p></div>
 </div>
-<p class="sl">Dónde va cada dólar de facturación neta</p>
+<p class="sl">A dónde va cada $100 que nos quedan</p>
 <div class="stack" id="st1"></div>
-<p class="sl">Estructura objetivo de Simón</p>
+<p class="sl">Lo que pide Simón</p>
 <div class="stack" id="st2"></div>
 <div class="legend" id="stl"></div>
 <p class="verdict" id="verd"></p>
@@ -205,60 +255,60 @@ ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
 <div class="panel ctl">
 <div>
 <p class="k" style="margin-bottom:8px">Escenario</p>
-<div class="pre" id="pres"><button data-v="90">Conservador</button><button data-v="118">Base</button><button data-v="155">Optimista</button></div>
+<div class="pre" id="pres"><button data-v="90">Conservador</button><button data-v="118">Medio</button><button data-v="155">Optimista</button></div>
 </div>
 <div>
-<label for="n" style="display:flex;justify-content:space-between"><span>Ventas nuevas firmadas en 2027</span><b id="nv">90</b></label>
+<label for="n" style="display:flex;justify-content:space-between"><span>Ventas nuevas en 2027</span><b id="nv">90</b></label>
 <input type="range" id="n" min="0" max="200" step="1" value="90">
 </div>
-<label class="sw"><input type="checkbox" id="cde" checked>Costa del Este se cobra en 2027 ($492k)</label>
-<label class="sw"><input type="checkbox" id="tr" checked>TR33 se cobra en 2027 ($115k)</label>
-<label class="sw"><input type="checkbox" id="adj">Aplicar los cuatro ajustes (−$99k)</label>
-<label class="sw"><input type="checkbox" id="dbl">Los $243k sin proveedor son doble conteo</label>
+<label class="sw"><input type="checkbox" id="cde" checked>Costa del Este paga en 2027 ($492k)</label>
+<label class="sw"><input type="checkbox" id="tr" checked>TR33 paga en 2027 ($115k)</label>
+<label class="sw"><input type="checkbox" id="adj" checked>Hacer los recortes propuestos (−$105k)</label>
+<label class="sw"><input type="checkbox" id="sx">Nelly demuestra que los pagos sin explicar no se repiten (−$246k)</label>
 <p style="margin:0;font-size:14px;color:var(--soft)" id="be"></p>
 </div>
 </div>
-<p class="src">Modelo: utilidad = neto × 54% − gestión comercial $28.709 − gasto − depreciación $4.916. Cada venta nueva deja $13.401 netos, la mitad cobrada en 2027. Mismas fórmulas que el Excel (Supuestos C5, C33 y C35).</p>
+<p class="src">Cómo calcula: de cada dólar que nos queda, 46 centavos van a comisiones de vendedores (lo que dicen los acuerdos de Sandra). Luego se restan los gastos, $28.709 de dirección comercial y $4.916 de depreciación. Cada venta nueva deja $13.401, la mitad cobrada en 2027.</p>
 </section>
 
 <section class="s" id="tarjeta">
-<p class="k">Propuesta</p>
-<h2>Cada cargo de la tarjeta lleva la etiqueta de su evento, feria o viaje desde enero</h2>
+<p class="k">Cómo controlar la tarjeta</p>
+<h2>Cada compra con la tarjeta dice para qué fue, desde el 1 de enero</h2>
 <div class="grid fade">
 <div class="scroll"><table>
-<thead><tr><th>Gasto</th><th>Línea del presupuesto</th><th>Etiqueta</th></tr></thead>
+<thead><tr><th>Compra</th><th>Dónde se anota</th><th>Etiqueta</th></tr></thead>
 <tbody>
-<tr><td>Cena para 40 inversionistas en un hotel</td><td>Eventos con inversionistas</td><td><b>EVT-PTY-2027-NN</b></td></tr>
-<tr><td>Düsseldorf: fee, vuelo, hotel y viáticos</td><td>Ferias fuera de Panamá</td><td><b>FER-DUS-27</b></td></tr>
-<tr><td>Vuelo a Bogotá sin feria</td><td>Viajes comerciales</td><td><b>VIA-motivo</b></td></tr>
-<tr><td>Almuerzo con un cliente</td><td>Comidas de representación</td><td><b>Cliente en el CRM</b></td></tr>
-<tr><td>Abono mensual a la tarjeta</td><td>No es gasto: cuenta por pagar</td><td>Sin etiqueta</td></tr>
+<tr><td>Cena para 40 inversionistas en un hotel</td><td>Eventos con inversionistas</td><td><b>EVT-PTY-mes</b></td></tr>
+<tr><td>Düsseldorf: inscripción, vuelo, hotel y viáticos</td><td>Ferias fuera de Panamá</td><td><b>FER-DUS-27</b></td></tr>
+<tr><td>Vuelo a Bogotá sin feria</td><td>Viajes de trabajo</td><td><b>VIA-motivo</b></td></tr>
+<tr><td>Almuerzo con un cliente</td><td>Comidas con clientes</td><td><b>Nombre del cliente</b></td></tr>
+<tr><td>Pago mensual de la tarjeta</td><td>No es gasto, es pagar la deuda</td><td>Sin etiqueta</td></tr>
 </tbody></table></div>
 <div class="panel">
 <p class="k">Tres reglas</p>
 <ol class="r">
-<li>Etiqueta y factura en 5 días hábiles; sin etiqueta, se carga al titular.</li>
-<li>Una feria es un centro de costo: fee, stand, vuelos, hotel y cenas juntos.</li>
-<li>Nelly entrega el mayor por estas 19 líneas el día 10 de cada mes.</li>
+<li>Etiqueta y factura en 5 días hábiles. Sin etiqueta, lo paga quien hizo la compra.</li>
+<li>Todo lo de una feria va junto: inscripción, stand, vuelos, hotel y cenas.</li>
+<li>Toda transferencia lleva a quién y para qué. Nelly entrega el reporte el día 10 de cada mes.</li>
 </ol>
-<p style="margin:16px 0 0;color:var(--soft);font-size:15px">El objetivo es medir el retorno de cada evento, no controlar a nadie: hoy no sabemos cuántas ventas dejó ninguna cena.</p>
+<p style="margin:16px 0 0;color:var(--soft);font-size:15px">No es para controlar a nadie: es para saber cuántas ventas deja cada evento. Hoy no lo sabemos de ninguno.</p>
 </div>
 </div>
-<p class="src">Fuente: hoja Plan de cuentas y reglas del Budgetting 2027. Las cuentas nuevas (611020, 611021, 611022) son propuesta: Elmer y Nelly deben confirmarlas.</p>
+<p class="src">Las etiquetas son una propuesta: Elmer y Nelly deben confirmar cómo las registran.</p>
 </section>
 
 <section class="s" id="decisiones">
 <img class="smile" src="smiley.png" alt="">
 <p class="k">Decisiones</p>
-<h2>Necesitamos cinco decisiones hoy para cerrar el presupuesto antes del 31 de enero</h2>
+<h2>Cinco decisiones para cerrar el presupuesto antes del 31 de enero</h2>
 <ol class="dec fade">
-<li><span class="n">1</span><p>Aprobar $475.782 de gasto identificado y congelar $243.022 hasta que Nelly los soporte<small>Luz y Simón</small></p></li>
-<li><span class="n">2</span><p>Pedir a Nelly el soporte de los pagos sin proveedor antes del 31/01<small>Luz a Nelly</small></p></li>
-<li><span class="n">3</span><p>Etiqueta obligatoria en la tarjeta desde el 1 de enero<small>Luz al equipo</small></p></li>
-<li><span class="n">4</span><p>Confirmar arriendo ($2.500 o $3.000) y cómo se paga a Esteban<small>Luz</small></p></li>
-<li><span class="n">5</span><p>Sandra pone fecha a los $508k sin fecha y precio a Costa del Este<small>Luz a Sandra</small></p></li>
+<li><span class="n">1</span><p>Aprobar $467.142 de gasto 2027 y dejar $245.528 en espera hasta que Nelly explique los pagos<small>Luz y Simón</small></p></li>
+<li><span class="n">2</span><p>Nelly explica antes del 31/01 las 221 transferencias sin nombre de 2026 (ya tiene la lista)<small>Luz a Nelly</small></p></li>
+<li><span class="n">3</span><p>Aprobar los recortes: viajes y comidas −30%, agencias −37%, eventos y ferias −20%, café y gastos menores −30%<small>Luz</small></p></li>
+<li><span class="n">4</span><p>Etiqueta obligatoria en la tarjeta desde el 1 de enero<small>Luz al equipo</small></p></li>
+<li><span class="n">5</span><p>Sandra pone fecha a los $508k firmados sin fecha y precio a Costa del Este<small>Luz a Sandra</small></p></li>
 </ol>
-<p class="src">Pendiente sin urgencia: Munich (no ir, o visitantes por $8.100 si el primer semestre supera 45 ventas nuevas).</p>
+<p class="src">Para confirmar: arriendo ($2.500 o $3.000 al mes) y cómo se paga a Esteban ($3.000 al mes).</p>
 </section>
 
 </main>
@@ -271,7 +321,6 @@ const kk=n=>Math.abs(n)>=995000?(n<0?'−':'')+'$'+(Math.abs(n)/1e6).toFixed(2).
 const pct=x=>(x*100).toFixed(1).replace('.',',')+'%';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 
-/* ---------- deck navigation ---------- */
 const deck=$('deck'),S=[...document.querySelectorAll('.s')];
 let cur=0;
 const go=i=>{i=Math.max(0,Math.min(S.length-1,i));S[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'start',block:'nearest'})};
@@ -285,117 +334,134 @@ const i=S.indexOf(e.target);cur=i;$('pg').textContent=(i+1)+' / '+S.length;e.tar
 if(location.hash!=='#'+e.target.id)history.replaceState(null,'','#'+e.target.id);
 if(e.target.id==='resumen')count()}},{root:deck,threshold:[.55]});
 S.forEach(s=>io.observe(s));
+$('pg').textContent='1 / '+S.length;
 const h=location.hash.slice(1),hi=S.findIndex(s=>s.id===h);
 if(hi>0)requestAnimationFrame(()=>S[hi].scrollIntoView({inline:'start',block:'nearest'}));
 addEventListener('hashchange',()=>{const j=S.findIndex(s=>s.id===location.hash.slice(1));if(j>=0&&j!==cur)go(j)});
 
-/* count-up on summary */
 let counted=false;
 function count(){if(counted||matchMedia('(prefers-reduced-motion: reduce)').matches)return;counted=true;
 document.querySelectorAll('#resumen .big').forEach(el=>{const n=+el.dataset.n,f=el.dataset.f,t0=performance.now();
 const step=t=>{const p=Math.min(1,(t-t0)/1100),v=n*(1-(1-p)**3);
-el.textContent=f==='M'?'$'+v.toFixed(2).replace('.',',')+'M':f==='%'?Math.round(v)+'%':'$'+Math.round(v)+'k';if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+el.textContent=f==='%'?Math.round(v)+'%':'$'+Math.round(v)+'k';if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
 
-/* ---------- generic detail panel ---------- */
 const det=(id,o)=>{$(id).innerHTML='<p class="k" style="margin-bottom:6px">'+esc(o.k||'Detalle')+'</p><h3>'+esc(o.t)+'</h3><div class="big">'+esc(o.v)+'</div>'+(o.p||[]).map(x=>'<p>'+esc(x)+'</p>').join('')};
 
-/* ---------- SVG bar/waterfall ---------- */
-const NS='http://www.w3.org/2000/svg';
 function chart(svg,items,opt){
 const draw=()=>{const W=svg.clientWidth||600,H=opt.h||Math.max(300,Math.min(420,W*.55));svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('height',H);
 const top=34,bot=opt.lab2?58:44,ph=H-top-bot,n=items.length,gw=W/n,bw=Math.max(10,Math.min(70,gw*.62));
-const max=opt.max,y=v=>top+ph-(v/max)*ph;let run=0,out='';
-out+='<line x1="0" x2="'+W+'" y1="'+(top+ph)+'" y2="'+(top+ph)+'" stroke="var(--line)"/>';
+const max=opt.max,min=opt.min||0,y=v=>top+ph-((v-min)/(max-min))*ph;let run=0,out='';
+out+='<line x1="0" x2="'+W+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="var(--line)"/>';
 if(opt.cap){out+='<line x1="0" x2="'+W+'" y1="'+y(opt.cap)+'" y2="'+y(opt.cap)+'" stroke="var(--ink)" stroke-dasharray="4 5" stroke-width="1"/>'}
 items.forEach((d,i)=>{let a,b;
-if(d.tot){a=0;b=d.v;run=d.v}else if(opt.wf){if(d.v>=0){a=run;b=run+d.v}else{a=run+d.v;b=run}run+=d.v}else{a=0;b=d.v}
+if(d.tot){a=0;b=d.v;run=d.v}else if(opt.wf){if(d.v>=0){a=run;b=run+d.v}else{a=run+d.v;b=run}run+=d.v}else{a=Math.min(0,d.v);b=Math.max(0,d.v)}
 const x=i*gw+(gw-bw)/2,yt=y(b),hh=Math.max(2,y(a)-y(b));
-out+='<rect class="b" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(d.l+' '+d.lab)+'" x="'+x+'" y="'+yt+'" width="'+bw+'" height="'+hh+'" fill="'+d.c+'" style="transition-delay:'+(i*90)+'ms"/>';
-if(gw>34||i%2===0)out+='<text x="'+(x+bw/2)+'" y="'+(yt-8)+'" text-anchor="middle">'+esc(d.lab)+'</text>';
+out+='<rect class="b" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(d.l.replace('|',' ')+' '+d.lab)+'" x="'+x+'" y="'+yt+'" width="'+bw+'" height="'+hh+'" fill="'+d.c+'" style="transition-delay:'+(i*70)+'ms"/>';
+if(d.p){const yp=y(d.p);out+='<rect class="b" pointer-events="none" x="'+x+'" y="'+yp+'" width="'+bw+'" height="'+(y(0)-yp)+'" fill="var(--asm)" style="transition-delay:'+(i*70)+'ms"/>'}
+const ly=d.v<0&&!opt.wf?y(a)+16:yt-8;
+if(gw>34||i%2===0)out+='<text x="'+(x+bw/2)+'" y="'+ly+'" text-anchor="middle">'+esc(d.lab)+'</text>';
 const ws=(gw<70&&d.s?d.s:d.l).split('|');
 ws.forEach((w,j)=>{out+='<text class="m" x="'+(x+bw/2)+'" y="'+(top+ph+18+j*16)+'" text-anchor="middle">'+esc(w)+'</text>'})});
 svg.innerHTML=out;
-svg.querySelectorAll('rect.b').forEach(r=>{const f=()=>{svg.querySelectorAll('rect.on').forEach(z=>z.classList.remove('on'));r.classList.add('on');opt.pick(+r.dataset.i)};
+svg.querySelectorAll('rect.b[data-i]').forEach(r=>{const f=()=>{svg.querySelectorAll('rect.on').forEach(z=>z.classList.remove('on'));r.classList.add('on');opt.pick(+r.dataset.i)};
 r.addEventListener('mouseenter',f);r.addEventListener('focus',f);r.addEventListener('click',f)})};
 const ro=new ResizeObserver(draw);ro.observe(svg);draw();opt.pick(opt.start||0);
 }
 
-/* ---------- history ---------- */
-const HY=[[2017,9,83800],[2018,31,284935],[2019,82,487016],[2020,19,124732,'Pandemia.'],[2021,33,506889],[2022,91,1224006],[2023,69,711061],[2024,64,629167],[2025,128,1660271,'69% de las ventas con broker externo.'],[2026,166,2089407,'Récord. 77% con broker externo; sin Costa del Este ni TR33. Contable: $2.093.215.']];
-const HQ={'2025':[[25,416042],[26,329640],[41,484727],[35,426862]],'2026':[[64,751831],[17,312575],[76,907826],[9,117176]]};
-chart($('hist'),HY.map(r=>({l:String(r[0]),s:"'"+String(r[0]).slice(2),v:r[2],lab:kk(r[2]),c:r[0]===2026?'var(--mid)':'var(--firm)'})),{max:2300000,start:9,pick:i=>{const r=HY[i];
-const q=HQ[r[0]];const p=[r[1]+' negocios con comisión; '+usd(r[2]/r[1])+' netos por negocio.'];
-if(i>0)p.push('Variación frente a '+(r[0]-1)+': '+(r[2]>=HY[i-1][2]?'+':'')+pct(r[2]/HY[i-1][2]-1).replace('-','−')+'.');
-if(r[3])p.push(r[3]);
-if(q)p.push('Por trimestre: '+q.map((x,j)=>'T'+(j+1)+' '+x[0]+' negocios, '+kk(x[1])).join(' · ')+'.');
-if(r[0]===2026)p.push('Ritmo abril a diciembre anualizado: $1,89M. Si el cuarto trimestre es la nueva normal, 90 ventas en 2027 no son un escenario conservador.');
-det('histd',{k:String(r[0]),t:'Facturación neta '+r[0],v:usd(r[2]),p})}});
+/* 2026 cascada */
+const W0=[
+['Lo que|nos pagaron','Ingr.',2590070,1,'Lo que nos pagaron las constructoras','Facturas por $2.980.004 menos $389.934 de facturas corregidas o anuladas (ventas compartidas 50/50, ajustes y un patrocinio del evento Misión Panamá de $10.682).'],
+['Brokers|de afuera','Brok.',-496855,0,'Comisión a brokers externos','Agentes que no son de Dproperty. Lo que queda después de pagarles es nuestra plata: $2.093.214.'],
+['Vendedores|internos','Vend.',-782314,0,'Comisiones a nuestros vendedores','37 de cada 100 dólares que nos quedaron. Por acuerdo deberían ser cerca de 46: parte de las comisiones de 2026 se pagará en 2027.'],
+['Dirección|comercial','Dir.',-27451,0,'Pagos fuera de comisiones','Pagos a Luz Adriana ($12.000) y Ernesto ($5.451), más reclasificaciones, que no pasaron por la cuenta de comisiones.'],
+['Gastos','Gast.',-727895,0,'Gastos de la empresa','Viajes, eventos, oficina, equipo de apoyo, mercadeo. De esto, $234.765 no tiene explicación. Ver la lámina siguiente.'],
+['Carro','Carro',-4916,0,'Depreciación del carro','El desgaste del carro de la empresa. Es un costo en los libros, no sale plata.'],
+['Ganancia','Gan.',550638,1,'Ganancia antes de impuestos','26,3% de lo que nos quedó después de brokers. Simón pide 15%: 2026 la superó.']];
+chart($('wf0'),W0.map(r=>({l:r[0],s:r[1],v:r[2],tot:r[3],lab:kk(r[2]),c:r[3]?'var(--firm)':'var(--asm)'})),{wf:1,max:2700000,lab2:1,start:6,pick:i=>{const r=W0[i];det('wf0d',{k:i===0?'2026':pct(Math.abs(r[2])/2590070)+' de lo que nos pagaron',t:r[4],v:usd(r[2]),p:[r[5]]})}});
 
-/* ---------- revenue 2027 ---------- */
-const R=[
-['Firmado con fecha',463922,'firm','Saldos de negocios firmados con fecha de cobro en 2027. Se cobra el 100%. Nayamara y Boreal van al 75%.','Firmado|con fecha','Fecha'],
-['Vencido',41016,'firm','Debían entrar en 2026 y no han entrado: Gesti, Cavarosa y X Tower. Hay que cobrarlos ya.','Vencido','Venc.'],
-['Sin fecha',254238,'mid','$508.476 firmados sin fecha de cobro; suponemos que entra la mitad en 2027. Skyparc 2 y 4 son $172k. Sandra debe ponerles fecha.','Sin fecha|(50%)','S/f'],
-['TR33',115404,'mid','24 reservas menos 10 caídas. Suponemos que la mitad se factura en 2027.','TR33|(50%)','TR33'],
-['Costa del Este',492024,'mid','98 reservas menos 20 caídas, a un precio supuesto de $304k. La mitad se factura en 2027. Es la pieza más grande y la que define si 2027 gana o pierde.','Costa del|Este (50%)','CDE'],
-['Ventas nuevas',603029,'asm','90 ventas nuevas × $330k × 5,76% de comisión × 70,5% que queda en Dproperty; la mitad se cobra en 2027. Es supuesto puro: en 2026 se firmaron 166, pero solo 9 en el cuarto trimestre.','90 ventas|nuevas','Nuevas'],
-['Alquileres',15000,'asm','Alquileres y otros ingresos netos.','Alquileres','Alq.']];
-const RT=1984633,col={firm:'var(--firm)',mid:'var(--mid)',asm:'var(--asm)'},tier={firm:'Firmado con fecha',mid:'Firmado o reservado, con supuesto',asm:'Por vender'};
-const wfi=R.map(r=>({l:r[4],s:r[5],v:r[1],lab:kk(r[1]),c:col[r[2]]})).concat([{l:'Neto|2027',s:'Neto',v:RT,tot:1,lab:'$1,98M',c:'var(--sand)'}]);
-chart($('wf1'),wfi,{wf:1,max:2150000,lab2:1,start:7,pick:i=>{if(i===7){det('wf1d',{k:'Total',t:'Facturación neta 2027, Conservador',v:usd(RT),p:['Firmado con fecha: $504.938 (25%).','Firmado o reservado con supuesto de fecha o precio: $861.666 (43%).','Por vender: $618.029 (31%).','Frente a 2026 ($2.093.215 contable): −5,2%.']});return}
-const r=R[i];det('wf1d',{k:tier[r[2]],t:r[0],v:usd(r[1]),p:[r[3],pct(r[1]/RT)+' del neto 2027.']})}});
-
-/* ---------- spending 2026 ---------- */
+/* 2026 gasto por línea */
 const G=[
-['Pagos bancarios sin detalle',232369,1,['Pagos de Banco General sin proveedor en el mayor (cuenta 611001).','Si son abonos a la tarjeta corporativa, el gasto está contado dos veces. Solo Nelly lo puede aclarar.']],
-['Viajes y comidas',104109,0,['Vuelos y alojamiento: $73.673.','Comidas de representación: $30.436.']],
-['Mercadeo',91980,0,['Agencia, branding e impresos: $79.174 (Istmo Branding $29,6k parece proyecto único).','Pauta digital y portales: $12.806.']],
-['Ferias fuera de Panamá',73378,0,['Fees, stands y gastos de ferias internacionales.','Düsseldorf 2027 se paga con la tarjeta y va aquí, con su etiqueta.']],
-['Personas',72689,0,['Asistentes y apoyo por servicios: $56.258.','Gestión comercial fuera de comisiones: $27.451 (se reporta aparte en el P&L).','Nómina con cargas: $16.431.']],
-['Oficina',72235,0,['Arriendo: $22.500. Servicios, aseo y mantenimiento: $19.762.','Caja menuda: $18.606. Cafetería: $9.561. Vehículo: $6.723.']],
-['Eventos en Panamá',54225,0,['Cenas y eventos con inversionistas.','Cargos de $1.000 o más en hoteles y restaurantes se cuentan como evento (supuesto).']],
-['Administración',26909,0,['Tecnología y software: $12.395. Servicios profesionales: $6.683.','Impuestos y tasas: $5.059. Comisiones bancarias: $2.772.']]];
+['Pagos sin explicar',234765,1,['221 transferencias del Banco General sin nombre de quién recibió ni para qué.','Se repiten montos: $4.166 seis veces (febrero a julio), $400 ocho veces, $2.719 tres veces. Pueden ser pagos reales a proveedores fijos.','Solo Nelly lo puede aclarar. Ya tiene la lista.']],
+['Viajes de trabajo',98441,0,['Vuelos directo a aerolíneas: $49.986 (casi todo Copa).','Agencia de viajes Aventura 2000: $15.024. Hoteles fuera de Panamá: $30.068 (Hilton Bogotá $7.025).','Viáticos y carro de alquiler: $3.363.']],
+['Agencias, diseño e impresos',79453,0,['Punto Marcas: $33.900. Istmo Branding: $29.559, en un solo pago de septiembre (¿proyecto de una vez?).','Imprenta y material: $7.587.']],
+['Equipo de apoyo',72689,0,['Asistentes por servicios: $56.258 (dos personas fijas y dos de apoyo).','Nómina y seguro social: $16.431.']],
+['Ferias fuera de Panamá',50271,0,['Inscripciones y stands: $23.568 (Fedelonjas $11.517, MFV $2.889).','Pagos en Colombia por pasarelas de pago sin nombre del comercio: $15.496.','Clubes en Bogotá y Pereira: $7.832. Factura de Luciano Pardo mal registrada: $3.375.']],
+['Comidas con clientes',45214,0,['Restaurantes en viajes: $19.805.','Comidas con clientes en Panamá: $17.714.','Reembolsos de comidas sin nombre del lugar: $7.696.']],
+['Eventos con inversionistas en Panamá',44168,0,['Cenas de $1.000 o más en restaurantes de Panamá: $17.266.','Salones, catering y producción: $15.399. Hoteles en Panamá: $10.952.','No sabemos cuántas ventas dejó cada evento.']],
+['Oficina',36710,0,['Arriendo: $22.500 ($1.000 al mes hasta mayo, $2.500 desde junio).','Aseo, mantenimiento y útiles: $9.292. Luz y teléfono: $4.918.']],
+['Contador, abogados, banco y programas',23806,0,['Programas (HubSpot y otros): $9.834. Contabilidad y CFO: $5.330.','Multas: $4.098 en 40 pagos. Comisiones del banco: $2.780.']],
+['Café y comida de oficina',15293,0,['Café, agua y supermercado: $9.741.','Celebraciones y atenciones al equipo: $5.552.']],
+['Gastos menores',14643,0,['Reembolsos a empleados sin detalle de qué se compró: $7.937.','Compras con tarjeta sin comercio claro: $3.707. Gasolina, taxis y peajes: $2.999.']],
+['Publicidad digital y portales',12442,0,['Facebook e Instagram, portales (Encuentra 24) y revistas.','Es poco frente a lo que se paga a agencias.']]];
 const GT=727895;
-$('g26').innerHTML=G.map((g,i)=>'<div class="row" role="listitem" tabindex="0" data-i="'+i+'"><span class="t">'+esc(g[0])+'</span><span class="bar"><i class="'+(g[2]?'q':'')+'" style="width:'+(g[1]/G[0][1]*82)+'%;transition-delay:'+(i*80)+'ms"></i><em>'+kk(g[1])+'</em></span></div>').join('');
+$('g26').innerHTML=G.map((g,i)=>'<div class="row" role="listitem" tabindex="0" data-i="'+i+'"><span class="t">'+esc(g[0])+'</span><span class="bar"><i class="'+(g[2]?'q':'')+'" style="width:'+(g[1]/G[0][1]*80)+'%;transition-delay:'+(i*60)+'ms"></i><em>'+kk(g[1])+'</em></span></div>').join('');
 const g26=i=>{document.querySelectorAll('#g26 .row').forEach(r=>r.classList.toggle('on',+r.dataset.i===i));const g=G[i];det('g26d',{k:pct(g[1]/GT)+' del gasto 2026',t:g[0],v:usd(g[1]),p:g[3]})};
 document.querySelectorAll('#g26 .row').forEach(r=>{const f=()=>g26(+r.dataset.i);r.addEventListener('mouseenter',f);r.addEventListener('focus',f);r.addEventListener('click',f)});
 g26(0);
+$('clar').innerHTML=[['Claro',320282,'var(--firm)','#fff'],['A medias',169473,'var(--mid)','#fff'],['Sin explicar',238140,'var(--asm)','var(--ink)']].map(c=>'<div style="flex:0 0 '+(c[1]/GT*100)+'%;background:'+c[2]+';color:'+c[3]+'">'+c[0]+' '+Math.round(c[1]/GT*100)+'%</div>').join('');
 
-/* ---------- spending bridge ---------- */
+/* meses */
+const MN=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const MT=[40849,45484,80974,62598,43842,49027,110091,73024,95634,35363,57730,33278];
+const MS=[18694,12585,17576,18688,11009,27612,39400,21977,15505,11686,16429,23603];
+const MX=['Publicidad en Facebook $7,1k y ferias $5,2k.','Viajes $8,6k y agencias $5,5k.','Vuelos $20,7k (Copa $17,6k) y eventos con inversionistas $19,5k.','Viajes $10,7k y ferias $8,3k.','Viajes $7,7k y contador, banco y programas $7,2k.','Equipo de apoyo $8,7k y oficina $4,8k. Es el mes con más pagos sin explicar en proporción.','El mes más caro. Viajes $22,8k y comidas con clientes $11,6k.','Viajes $15,4k y comidas $7,5k.','Agencias $34,4k: Istmo Branding cobró $29,6k de una vez. Eventos $9,2k.','El mes más barato del año. Equipo de apoyo $8,1k y eventos $4,4k.','Ferias $11,9k y equipo de apoyo $9,0k.','Solo hasta el 15 de diciembre.'];
+const AVG=727895/11.5;
+chart($('mes'),MT.map((v,i)=>({l:MN[i],v,p:MS[i],lab:kk(v),c:v>AVG?'var(--firm)':'var(--sand)'})),{max:120000,cap:AVG,start:6,pick:i=>det('mesd',{k:MT[i]>AVG?'Por encima del promedio':'Por debajo del promedio',t:MN[i]+' 2026',v:usd(MT[i]),p:['Sin explicar: '+usd(MS[i])+' ('+Math.round(MS[i]/MT[i]*100)+'% del mes).',MX[i]]})});
+
+/* resultado por mes */
+const NM=[80185,117085,180722,353274,253945,46988,76418,115893,179128,87268,252128,350180];
+const CM=[99794,60747,153134,221718,155551,102253,142172,124501,169443,119541,103014,58340];
+chart($('res'),NM.map((v,i)=>{const r=v-CM[i];return{l:MN[i],v:r,lab:(r<0?'−':'+')+kk(Math.abs(r)),c:r<0?'#9A4A3C':'var(--firm)'}}),{max:320000,min:-80000,start:6,pick:i=>{const r=NM[i]-CM[i];det('resd',{k:r<0?'Mes con pérdida':'Mes con ganancia',t:MN[i]+' 2026',v:usd(r),p:['Nos quedó (después de brokers): '+usd(NM[i])+'.','Salió en comisiones internas y gastos: '+usd(CM[i])+'.'].concat(i===5||i===6?['Pocas facturas y gasto alto: el gasto no baja cuando bajan las ventas.']:[])})}});
+
+/* ingresos 2027 */
+const R=[
+['Firmado con fecha',463922,'firm','Negocios firmados con fecha de cobro en 2027. Nayamara y Boreal al 75%, por si algo se cae.','Firmado|con fecha','Fecha'],
+['Atrasado de 2026',41016,'firm','Gesti, Cavarosa y X Tower debían pagar en 2026 y no han pagado. Hay que cobrarlos ya.','Atrasado','Atr.'],
+['Firmado sin fecha',254238,'mid','Hay $508.476 firmados sin fecha de cobro. Suponemos que entra la mitad en 2027. Skyparc 2 y 4 son $172k. Sandra debe ponerles fecha.','Sin fecha|(la mitad)','S/f'],
+['TR33',115404,'mid','24 reservas menos 10 que se cayeron. Suponemos que la mitad se cobra en 2027.','TR33|(la mitad)','TR33'],
+['Costa del Este',492024,'mid','98 reservas menos 20 que se cayeron, a un precio supuesto de $304.000 por unidad. La mitad se cobra en 2027. Es la pieza que decide si 2027 gana o pierde.','Costa del|Este','CDE'],
+['Ventas nuevas',603029,'asm','90 ventas nuevas en el año. En 2026 se firmaron 166, pero solo 9 entre octubre y diciembre. La mitad de lo que dejan se cobra en 2027.','90 ventas|nuevas','Nuevas'],
+['Alquileres',15000,'asm','Administración de alquileres y otros.','Alquileres','Alq.']];
+const RT=1984633,col={firm:'var(--firm)',mid:'var(--mid)',asm:'var(--asm)'},tier={firm:'Seguro',mid:'Firmado o reservado, sin fecha segura',asm:'Por vender'};
+const wfi=R.map(r=>({l:r[4],s:r[5],v:r[1],lab:kk(r[1]),c:col[r[2]]})).concat([{l:'Total|2027',s:'Total',v:RT,tot:1,lab:'$1,98M',c:'var(--sand)'}]);
+chart($('wf1'),wfi,{wf:1,max:2150000,lab2:1,start:7,pick:i=>{if(i===7){det('wf1d',{k:'Total',t:'Plata esperada 2027 (después de brokers)',v:usd(RT),p:['Seguro: $504.938 (25%).','Firmado o reservado, sin fecha segura: $861.666 (43%).','Por vender: $618.029 (31%).','En 2026 nos quedaron $2.093.214: sería 5% menos.']});return}
+const r=R[i];det('wf1d',{k:tier[r[2]],t:r[0],v:usd(r[1]),p:[r[3],pct(r[1]/RT)+' del total 2027.']})}});
+
+/* gasto 2027 */
 const NET=1984633;
 const B=[
-['2026|real',727895,1,'Gasto operativo real 2026','Mayor de Nelly al 15/12: 19 líneas, sin comisiones ni depreciación. El presupuesto 2026 decía $411k.','2026'],
-['Año|completo',33371,0,'Anualizar a 12 meses','El mayor cubre 349 días: se multiplica por 365 ÷ 349.','+12m'],
-['Cambios|conocidos',56368,0,'Cambios conocidos','Arriendo de $2.500 al mes todo el año, Esteban y Düsseldorf.','+camb.'],
-['Como|2026',817634,1,'Gasto 2027 si gastamos como 2026','41,2% del neto. Es la cifra que hoy muestra el P&L con Supuestos C35 en 0.','=2026'],
-['Cuatro|ajustes',-98830,0,'Cuatro ajustes','Viajes y comidas −30%: $32.665. Agencia y branding −37%: $30.637. Eventos y ferias −20%: $26.691. Caja menuda y cafetería −30%: $8.837.','−aj.'],
-['Con|ajustes',718804,1,'Gasto con los cuatro ajustes','36,2% del neto. Utilidad antes de impuestos $319.272 (16,1%).','=aj.'],
-['Congelado',-243022,0,'Congelado hasta que Nelly lo soporte','Pagos de Banco General sin proveedor, anualizados. Se liberan solo con soporte. Si son abonos a la tarjeta, sobran.','−cong.'],
-['A|aprobar',475782,1,'Gasto identificado a aprobar','24,0% del neto. Todavía $78.855 por encima del techo de Simón ($396.927, 20%).','Aprobar']];
-chart($('wf2'),B.map(b=>({l:b[0],s:b[5],v:b[1],tot:b[2],lab:(b[2]?'':(b[1]>0?'+':''))+kk(b[1]),c:b[2]?'var(--firm)':b[1]>0?'var(--mid)':'var(--asm)'})),{wf:1,max:900000,cap:396927,lab2:1,start:7,pick:i=>{const b=B[i];det('wf2d',{k:b[2]?pct(b[1]/NET)+' del neto 2027':'Paso del puente',t:b[3],v:usd(b[1]),p:[b[4]]})}});
+['2026|real',727895,1,'Lo que gastamos en 2026','Del 1 de enero al 15 de diciembre, sin comisiones.','2026'],
+['12|meses',33371,0,'Completar el año','Faltan 16 días de diciembre: se multiplica por 365 ÷ 349.','+12m'],
+['Cosas|nuevas',56368,0,'Lo que ya sabemos que cambia','Esteban $36.000 ($3.000 al mes). Düsseldorf $13.900 (inscripción, vuelo, hotel). Arriendo de $2.500 todo el año: +$6.468.','+nuevo'],
+['Igual que|2026',817634,1,'Si gastamos igual que 2026','41 de cada 100 dólares que nos quedan. Ganancia: $220.443 (11%).','=igual'],
+['Recortes',-104964,0,'Recortes propuestos','Viajes −30% ($30.886). Agencias −37% ($30.745). Comidas con clientes −30% ($14.186). Eventos y ferias −20% ($19.754). Café y gastos menores −30% ($9.392).','−rec.'],
+['Propuesto',712670,1,'Gasto 2027 propuesto','36 de cada 100 dólares que nos quedan. Ganancia: $325.407 (16,4%), arriba de la meta de 15%.','=prop.'],
+['En espera',-245528,0,'En espera','Los pagos sin explicar, llevados a 12 meses. Se liberan solo cuando Nelly diga a quién y para qué.','−esp.'],
+['Aprobar|hoy',467142,1,'Gasto a aprobar hoy','Todo lo que sí sabemos en qué va, con recortes. Aun así está $70.215 por encima del techo de Simón ($396.927).','Aprobar']];
+chart($('wf2'),B.map(b=>({l:b[0],s:b[5],v:b[1],tot:b[2],lab:(b[2]?'':(b[1]>0?'+':''))+kk(b[1]),c:b[2]?'var(--firm)':b[1]>0?'var(--mid)':'var(--asm)'})),{wf:1,max:900000,cap:396927,lab2:1,start:7,pick:i=>{const b=B[i];det('wf2d',{k:b[2]?pct(b[1]/NET)+' de lo que nos queda en 2027':'Paso',t:b[3],v:usd(b[1]),p:[b[4]]})}});
 
-/* ---------- simulator ---------- */
-const BASE=1381604,PER=6700.32,CDE=492024,TR=115404,CM=28709,DEP=4916,SP=817634,ADJ=98830,DBL=243022,M=.54;
-const ins=['n','cde','tr','adj','dbl'].map($);
-function sim(){const n=+$('n').value,net=BASE-( $('cde').checked?0:CDE)-($('tr').checked?0:TR)+n*PER,
-sp=SP-($('adj').checked?ADJ:0)-($('dbl').checked?DBL:0),com=net*.46,uai=net*M-CM-sp-DEP;
+/* simulador */
+const BASE=1381604,PER=6700.32,CDE=492024,TR=115404,GC=28709,DEP=4916,SP=817634,ADJ=104964,SX=245528,M=.54;
+const ins=['n','cde','tr','adj','sx'].map($);
+function sim(){const n=+$('n').value,net=BASE-($('cde').checked?0:CDE)-($('tr').checked?0:TR)+n*PER,
+sp=SP-($('adj').checked?ADJ:0)-($('sx').checked?SX:0),com=net*.46,uai=net*M-GC-sp-DEP;
 $('nv').textContent=n;
 document.querySelectorAll('#pres button').forEach(b=>b.classList.toggle('on',+b.dataset.v===n));
-$('o-uai').textContent=kk(uai);$('o-uaip').textContent=pct(uai/net)+' del neto · objetivo 15%';
-$('o-net').textContent=kk(net);$('o-gas').textContent=kk(sp);$('o-gasp').textContent=pct(sp/net)+' del neto · techo 20%';
-const parts=[['Comisiones',com,'var(--sand)','var(--ink)'],['Gestión',CM+DEP,'var(--line)','var(--ink)'],['Gasto',sp,'var(--mid)','#fff'],[uai>=0?'Utilidad':'Pérdida',Math.abs(uai),uai>=0?'var(--firm)':'#7a3b30',uai>=0?'var(--bg)':'#fff']];
+$('o-uai').textContent=kk(uai);$('o-uaip').textContent=(uai>=0?'Ganancia ':'Pérdida ')+pct(uai/net)+' · meta 15%';
+$('o-net').textContent=kk(net);$('o-gas').textContent=kk(sp);$('o-gasp').textContent='Gastos: '+pct(sp/net)+' · techo 20%';
+const parts=[['Comisiones',com,'var(--sand)','var(--ink)'],['Dirección',GC+DEP,'var(--line)','var(--ink)'],['Gastos',sp,'var(--mid)','#fff'],[uai>=0?'Ganancia':'Pérdida',Math.abs(uai),uai>=0?'var(--firm)':'#9A4A3C','#fff']];
 const tot=parts.reduce((a,p)=>a+p[1],0);
 $('st1').innerHTML=parts.map(p=>'<div style="flex:0 0 '+(p[1]/tot*100)+'%;background:'+p[2]+';color:'+p[3]+'">'+(p[1]/tot>.06?Math.round(p[1]/net*100)+'%':'')+'</div>').join('');
-$('st2').innerHTML=[['Comisiones',45,'var(--sand)','var(--ink)'],['Gerencias',20,'var(--line)','var(--ink)'],['Gasto',20,'var(--mid)','#fff'],['Utilidad',15,'var(--firm)','var(--bg)']].map(p=>'<div style="flex:0 0 '+p[1]+'%;background:'+p[2]+';color:'+p[3]+'">'+p[1]+'%</div>').join('');
-const fixed=CM+sp+DEP,bn=BASE-($('cde').checked?0:CDE)-($('tr').checked?0:TR),be=Math.max(0,Math.ceil((fixed/M-bn)/PER)),cap=Math.ceil(((sp/.2)-bn)/PER);
-$('be').textContent='Punto de equilibrio: '+be+' ventas nuevas. Para que el gasto sea 20% del neto harían falta '+Math.max(0,cap)+'.';
-$('verd').textContent=uai<0?'Con estas palancas 2027 pierde '+kk(-uai)+'.':uai/net>=.15?'Con estas palancas se cumple el objetivo de 15% de Simón.':'Faltan '+kk(net*.15-uai)+' para el 15% de Simón.';
-try{window.claude?.hot?.snapshot(()=>({n,c:$('cde').checked,t:$('tr').checked,a:$('adj').checked,d:$('dbl').checked}))}catch(e){}}
+$('st2').innerHTML=[['Comisiones',45,'var(--sand)','var(--ink)'],['Gerencias',20,'var(--line)','var(--ink)'],['Gastos',20,'var(--mid)','#fff'],['Ganancia',15,'var(--firm)','#fff']].map(p=>'<div style="flex:0 0 '+p[1]+'%;background:'+p[2]+';color:'+p[3]+'">'+p[1]+'%</div>').join('');
+const fixed=GC+sp+DEP,bn=BASE-($('cde').checked?0:CDE)-($('tr').checked?0:TR),be=Math.max(0,Math.ceil((fixed/M-bn)/PER));
+$('be').textContent='Para no perder plata hace'+(be===1?' falta 1 venta nueva.':'n falta '+be+' ventas nuevas.');
+$('verd').textContent=uai<0?'Con estas palancas 2027 pierde '+kk(-uai)+'.':uai/net>=.15?'Con estas palancas se cumple la meta de 15% de Simón.':'Faltan '+kk(net*.15-uai)+' para la meta de 15% de Simón.';
+try{window.claude?.hot?.snapshot(()=>({n,c:$('cde').checked,t:$('tr').checked,a:$('adj').checked,x:$('sx').checked}))}catch(e){}}
 ins.forEach(e=>e.addEventListener('input',sim));
 document.querySelectorAll('#pres button').forEach(b=>b.onclick=()=>{$('n').value=b.dataset.v;sim()});
-const lg=[['Comisiones internas','var(--sand)'],['Gestión comercial, gerencias y depreciación','var(--line)'],['Gasto operativo','var(--mid)'],['Utilidad antes de impuestos','var(--firm)']];
+const lg=[['Comisiones de vendedores','var(--sand)'],['Dirección comercial y gerencias','var(--line)'],['Gastos','var(--mid)'],['Ganancia antes de impuestos','var(--firm)']];
 $('stl').innerHTML=lg.map(l=>'<span><i style="background:'+l[1]+'"></i>'+esc(l[0])+'</span>').join('');
-const start=d=>{if(d&&typeof d.n==='number'){$('n').value=d.n;$('cde').checked=!!d.c;$('tr').checked=!!d.t;$('adj').checked=!!d.a;$('dbl').checked=!!d.d}sim()};
+const start=d=>{if(d&&typeof d.n==='number'){$('n').value=d.n;$('cde').checked=!!d.c;$('tr').checked=!!d.t;$('adj').checked=!!d.a;$('sx').checked=!!d.x}sim()};
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
