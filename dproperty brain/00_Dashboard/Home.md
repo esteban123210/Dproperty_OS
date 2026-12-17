@@ -17,7 +17,7 @@ updated: 2026-07-16
 
 | Area | Go to |
 |------|-------|
-| 💰 Money | [[01_Finance]] · [[Commission Tracker]] · [[Expense Log]] · [[P&L]] |
+| 💰 Money | [[01_Finance]] · [[Commission Tracker]] · [[Expense Log]] · [[P&L]] · [[Presupuesto 2027 - Indice]] |
 | 🏢 Deals / Projects | [[02_Projects]] — [[02_Projects/Resale/Active]] · [[02_Projects/Developments/Active]] · [[02_Projects/Rentals/Available]] · [[02_Projects/Private Collection/Active]] |
 | 📄 Templates | [[03_Templates]] |
 | 🎨 Branding | [[Brand Guidelines]] |
