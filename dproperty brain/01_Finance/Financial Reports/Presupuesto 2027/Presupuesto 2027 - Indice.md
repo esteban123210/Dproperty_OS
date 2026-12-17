@@ -10,6 +10,7 @@ status: en revisión
 Todo en USD. Europa queda fuera, salvo el evento de Düsseldorf.
 
 ## Notas
+- [[Respuesta a Simon]]: 2026 medido con la estructura 45/10/10/20/15, fallas de datos y propuestas.
 - [[Hechos 2026]]: lo que realmente pasó en 2026 según contabilidad.
 - [[Cartera y meta 2027]]: el dinero que ya esperamos para 2027 y lo que falta vender para repetir 2026.
 - [[Gasto 2027 propuesto]]: presupuesto por línea, bolsas, fondos por persona y reglas.
