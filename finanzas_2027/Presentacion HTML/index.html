@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presupuesto 2027 Dproperty</title>
+<meta name="claude:search" content="Presentación interactiva del presupuesto 2027 de una asesoría inmobiliaria: ingresos históricos, de dónde sale la facturación 2027, gasto real 2026, puente del gasto a aprobar y un simulador de utilidad por escenario. Se navega como un deck con flechas; los gráficos responden al pasar el cursor o tocar. Estilo sobrio en negro, blanco y beige.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FBFAF7,#141413);--ink:light-dark(#141414,#EDEAE3);--soft:light-dark(#5F5B55,#B3ADA3);
+--beige:light-dark(#E9E6DF,#26241F);--sand:light-dark(#B8B2A7,#7D776D);--line:light-dark(#D9D4CA,#3A3731);
+--firm:light-dark(#141414,#EDEAE3);--mid:light-dark(#8C8579,#A39C90);--asm:light-dark(#CFC9BE,#5A554D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+h1,h2{font-family:Jost,Arial,sans-serif;font-weight:300;line-height:1.1;margin:0}
+h2{font-size:clamp(24px,2.9vw,40px);max-width:30ch}
+.k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-weight:500;margin:0 0 14px}
+.src{font-size:13px;color:var(--soft);margin-top:auto;padding-top:20px;max-width:120ch}
+nav{display:flex;align-items:center;gap:10px;padding:10px max(3vw,16px);border-bottom:1px solid var(--line);flex:none}
+nav b{font-family:Jost,Arial,sans-serif;font-weight:400;letter-spacing:.22em;font-size:14px}
+nav span{margin-left:auto;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:2px;min-height:44px;min-width:44px;padding:0 14px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button:focus-visible,input:focus-visible,.row:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#deck{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;display:flex;flex-direction:column;padding:clamp(24px,4vw,64px) max(5vw,16px)}
+.dk{--bg:#111110;--ink:#EDEAE3;--soft:#A9A39A;--line:#3A3731;--beige:#22201C;--firm:#EDEAE3;background:#111110;color:#EDEAE3}
+.bg{background:var(--beige)}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);margin-top:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--beige);padding:clamp(18px,2vw,28px)}
+.bg .panel{background:var(--bg)}
+.big{font-family:Jost,Arial,sans-serif;font-weight:300;font-size:clamp(34px,4.2vw,60px);line-height:1;font-variant-numeric:tabular-nums}
+/* cover */
+#portada{position:relative;justify-content:flex-end}
+#portada img{position:absolute;right:0;top:4%;width:min(62vw,900px);max-height:78%;object-fit:contain;opacity:.95}
+#portada .w{position:relative}
+#portada h1{font-size:clamp(40px,6vw,84px);letter-spacing:.12em;text-transform:uppercase}
+.art-d{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .art-l{display:none}:root:not([data-theme=light]) .art-d{display:block}}
+:root[data-theme=dark] .art-l{display:none}:root[data-theme=dark] .art-d{display:block}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px;margin:clamp(24px,4vw,56px) 0 28px}
+.stats p{margin:10px 0 0;color:var(--soft);max-width:30ch}
+.lead{border-top:1px solid var(--line);padding-top:24px;font-size:clamp(16px,1.5vw,20px);max-width:80ch}
+.lead p{margin:0 0 10px}
+/* bars */
+.row{display:grid;grid-template-columns:minmax(120px,15em) minmax(0,1fr);gap:14px;align-items:center;padding:7px 4px;cursor:pointer;border-radius:2px}
+.row:hover,.row.on{background:var(--beige)}
+.bg .row:hover,.bg .row.on{background:var(--bg)}
+.row .t{font-size:15px}
+.bar{display:flex;align-items:center;gap:10px}
+.bar i{display:block;height:22px;background:var(--firm);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.bar i.q{background:var(--mid)}
+.bar em{font-style:normal;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s:not(.in) .bar i{transform:scaleX(0)}
+.det h3{font-family:Jost,Arial,sans-serif;font-weight:400;font-size:22px;margin:0 0 6px}
+.det .big{margin:6px 0 12px}
+.det p{margin:0 0 10px}
+/* svg charts */
+.ch{width:100%;display:block;overflow:visible}
+.ch text{font:13px Inter,Arial,sans-serif;fill:var(--ink)}
+.ch text.m{fill:var(--soft)}
+.ch rect.b{cursor:pointer;transform-box:fill-box;transform-origin:bottom;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.s:not(.in) .ch rect.b{transform:scaleY(0)}
+.ch rect.b:hover,.ch rect.b.on{opacity:.75}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--soft);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-1px}
+/* simulator */
+.ctl{display:grid;gap:16px}
+.pre{display:flex;flex-wrap:wrap;gap:8px}
+.pre button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+label.sw{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}
+label.sw input{width:22px;height:22px;accent-color:#141414;flex:none}
+input[type=range]{width:100%;accent-color:#8C8579;height:44px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-bottom:22px}
+.out p{margin:6px 0 0;color:var(--soft);font-size:14px}
+.stack{display:flex;height:46px;margin:6px 0 4px}
+.stack div{transition:flex-basis .6s cubic-bezier(.2,.7,.2,1);display:flex;align-items:center;justify-content:center;font-size:13px;overflow:hidden;white-space:nowrap}
+.sl{font-size:14px;color:var(--soft);margin-top:14px}
+.verdict{font-size:17px;border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+/* tables */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--soft);border-bottom:1px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:11px 10px 11px 0;vertical-align:top}
+td b{font-weight:600}
+ol.r{margin:0;padding-left:22px}ol.r li{margin-bottom:12px}
+/* decisions */
+.dec{list-style:none;margin:clamp(20px,3vw,40px) 0 0;padding:0;max-width:900px}
+.dec li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dec .n{font-family:Jost,Arial,sans-serif;font-weight:300;font-size:30px;color:var(--soft);line-height:1}
+.dec p{margin:0;font-size:clamp(16px,1.5vw,19px)}
+.dec small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+#decisiones img{position:absolute;right:2vw;bottom:8%;width:min(38vw,560px);opacity:.35;pointer-events:none}
+#decisiones{position:relative}
+.fade>*{transition:opacity .6s,transform .6s}
+.s:not(.in) .fade>*{opacity:0;transform:translateY(10px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.s:not(.in) .bar i,.s:not(.in) .ch rect.b{transform:none}.s:not(.in) .fade>*{opacity:1;transform:none}#deck{scroll-behavior:auto}}
+@media(max-width:600px){#fs{display:none}nav b{font-size:12px;letter-spacing:.12em}.row{grid-template-columns:minmax(0,1fr)}.row .t{font-size:14px}}
+</style>
+</head>
+<body>
+<nav aria-label="Navegación">
+<b>DPROPERTY</b>
+<span id="pg">1 / 9</span>
+<button id="prev" aria-label="Lámina anterior">&#8592;</button>
+<button id="next" aria-label="Lámina siguiente">&#8594;</button>
+<button id="fs">Pantalla completa</button>
+</nav>
+<main id="deck">
+
+<section class="s" id="portada">
+<img class="art-l" src="art_black.png" alt="">
+<img class="art-d" src="art_white.png" alt="">
+<div class="w">
+<h1>Presupuesto 2027</h1>
+<p class="k" style="margin-top:14px">Lo que dicen los libros y lo que decidimos hoy</p>
+<p style="color:var(--soft);margin:28px 0 0">Reunión con Luz Adriana Lopera · 17 de diciembre de 2026 · Preparado por Esteban Olivero Lopera</p>
+</div>
+</section>
+
+<section class="s dk" id="resumen">
+<p class="k">Resumen</p>
+<h2>2027 deja utilidad solo si cobramos Costa del Este y TR33 y ponemos orden en la tarjeta corporativa</h2>
+<div class="stats">
+<div><div class="big" data-n="1.98" data-f="M">$1,98M</div><p>Facturación neta 2027 en el escenario Conservador; 5% menos que los $2,09M de 2026</p></div>
+<div><div class="big" data-n="25" data-f="%">25%</div><p>de ese neto está firmado con fecha de cobro; el resto depende de supuestos</p></div>
+<div><div class="big" data-n="818" data-f="k">$818k</div><p>Gasto operativo si 2027 gasta como 2026: 41% del neto, con techo de 20%</p></div>
+<div><div class="big" data-n="220" data-f="k">$220k</div><p>Utilidad antes de impuestos (11%); el objetivo de Simón es 15%</p></div>
+</div>
+<div class="lead fade">
+<p><b>Sin Costa del Este ni TR33, 2027 pierde $108k.</b></p>
+<p>El gasto real de 2026 fue $728k, no los $411k que presupuestábamos: la tarjeta y $232k de pagos sin proveedor no estaban en el presupuesto.</p>
+<p>Proponemos aprobar $476k de gasto identificado y congelar $243k hasta que Nelly los soporte.</p>
+</div>
+<p class="src">Fuente: libros de Elmer, mayor analítico de Nelly al 15/12/2026, control de comisiones de Sandra al 17/12/2026. Budgetting 2027 Dproperty.xlsx.</p>
+</section>
+
+<section class="s" id="ingresos-2026">
+<p class="k">Punto de partida</p>
+<h2>2026 fue récord con $2,09M netos, pero el cuarto trimestre trajo solo 9 negocios</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="hist" role="img" aria-label="Facturación neta por año 2017 a 2026 y por trimestre 2025 y 2026"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Facturación neta del año</span><span><i style="background:var(--mid)"></i>2026 hasta el 17/12</span></div>
+</div>
+<div class="panel det" id="histd"></div>
+</div>
+<p class="src">Fuente: DPROPERTY_VENTAS_OFICIAL 2017-2026 (solo agregados) y libros de Elmer: facturación neta contable 2026 $2.093.215. Hoja Historico del Budgetting 2027.</p>
+</section>
+
+<section class="s" id="ingresos-2027">
+<p class="k">Ingresos 2027</p>
+<h2>Solo $505k de los $1,98M de 2027 están firmados con fecha; el resto son reservas y ventas por hacer</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="wf1" role="img" aria-label="Cascada de la facturación neta 2027 por fuente"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Firmado con fecha: 25%</span><span><i style="background:var(--mid)"></i>Firmado o reservado, con supuesto de fecha o precio: 43%</span><span><i style="background:var(--asm)"></i>Por vender: 31%</span></div>
+</div>
+<div class="panel det" id="wf1d"></div>
+</div>
+<p class="src">Fuente: control de comisiones de Sandra (17/12/2026). CDE: 98 reservas − 20 caídas, precio supuesto $304k; TR33: 24 − 10. Ventas nuevas: $330k × 5,76% × 70,5%, la mitad cobrada en 2027.</p>
+</section>
+
+<section class="s" id="gasto-2026">
+<p class="k">Gasto real 2026</p>
+<h2>En 2026 gastamos $728k, casi el doble de lo que creíamos; un tercio no tiene proveedor</h2>
+<div class="grid">
+<div id="g26" role="list"></div>
+<div class="panel det" id="g26d"></div>
+</div>
+<p class="src">Fuente: MAYOR_ANALITICO_DPROPERTY_AL_15.12.2026 (Nelly), 1.732 movimientos reclasificados en 19 líneas; sin comisiones ni depreciación. Eventos frente a comidas: regla de $1.000 (supuesto).</p>
+</section>
+
+<section class="s bg" id="gasto-2027">
+<p class="k">Gasto 2027</p>
+<h2>De $818k a $476k: cuatro ajustes y congelar lo que nadie ha soportado</h2>
+<div class="grid">
+<div>
+<svg class="ch" id="wf2" role="img" aria-label="Puente del gasto 2026 al gasto 2027 a aprobar"></svg>
+<div class="legend"><span><i style="background:var(--firm)"></i>Total</span><span><i style="background:var(--mid)"></i>Sube</span><span><i style="background:var(--asm)"></i>Baja</span><span>Línea punteada: techo de Simón, 20% del neto ($397k)</span></div>
+</div>
+<div class="panel det" id="wf2d"></div>
+</div>
+<p class="src">Fuente: Budgetting 2027, hoja Resumen (puente G5:I15) y hoja Presupuesto gastos 2027, columna O. Porcentajes sobre la facturación neta Conservador.</p>
+</section>
+
+<section class="s" id="simulador">
+<p class="k">Simulador</p>
+<h2>Cada palanca mueve la utilidad; Costa del Este pesa más que cualquier recorte</h2>
+<div class="grid">
+<div>
+<div class="out">
+<div><div class="big" id="o-uai">$220k</div><p id="o-uaip">11,1% del neto · objetivo 15%</p></div>
+<div><div class="big" id="o-net">$1,98M</div><p>Facturación neta 2027</p></div>
+<div><div class="big" id="o-gas">$818k</div><p id="o-gasp">41,2% del neto · techo 20%</p></div>
+</div>
+<p class="sl">Dónde va cada dólar de facturación neta</p>
+<div class="stack" id="st1"></div>
+<p class="sl">Estructura objetivo de Simón</p>
+<div class="stack" id="st2"></div>
+<div class="legend" id="stl"></div>
+<p class="verdict" id="verd"></p>
+</div>
+<div class="panel ctl">
+<div>
+<p class="k" style="margin-bottom:8px">Escenario</p>
+<div class="pre" id="pres"><button data-v="90">Conservador</button><button data-v="118">Base</button><button data-v="155">Optimista</button></div>
+</div>
+<div>
+<label for="n" style="display:flex;justify-content:space-between"><span>Ventas nuevas firmadas en 2027</span><b id="nv">90</b></label>
+<input type="range" id="n" min="0" max="200" step="1" value="90">
+</div>
+<label class="sw"><input type="checkbox" id="cde" checked>Costa del Este se cobra en 2027 ($492k)</label>
+<label class="sw"><input type="checkbox" id="tr" checked>TR33 se cobra en 2027 ($115k)</label>
+<label class="sw"><input type="checkbox" id="adj">Aplicar los cuatro ajustes (−$99k)</label>
+<label class="sw"><input type="checkbox" id="dbl">Los $243k sin proveedor son doble conteo</label>
+<p style="margin:0;font-size:14px;color:var(--soft)" id="be"></p>
+</div>
+</div>
+<p class="src">Modelo: utilidad = neto × 54% − gestión comercial $28.709 − gasto − depreciación $4.916. Cada venta nueva deja $13.401 netos, la mitad cobrada en 2027. Mismas fórmulas que el Excel (Supuestos C5, C33 y C35).</p>
+</section>
+
+<section class="s" id="tarjeta">
+<p class="k">Propuesta</p>
+<h2>Cada cargo de la tarjeta lleva la etiqueta de su evento, feria o viaje desde enero</h2>
+<div class="grid fade">
+<div class="scroll"><table>
+<thead><tr><th>Gasto</th><th>Línea del presupuesto</th><th>Etiqueta</th></tr></thead>
+<tbody>
+<tr><td>Cena para 40 inversionistas en un hotel</td><td>Eventos con inversionistas</td><td><b>EVT-PTY-2027-NN</b></td></tr>
+<tr><td>Düsseldorf: fee, vuelo, hotel y viáticos</td><td>Ferias fuera de Panamá</td><td><b>FER-DUS-27</b></td></tr>
+<tr><td>Vuelo a Bogotá sin feria</td><td>Viajes comerciales</td><td><b>VIA-motivo</b></td></tr>
+<tr><td>Almuerzo con un cliente</td><td>Comidas de representación</td><td><b>Cliente en el CRM</b></td></tr>
+<tr><td>Abono mensual a la tarjeta</td><td>No es gasto: cuenta por pagar</td><td>Sin etiqueta</td></tr>
+</tbody></table></div>
+<div class="panel">
+<p class="k">Tres reglas</p>
+<ol class="r">
+<li>Etiqueta y factura en 5 días hábiles; sin etiqueta, se carga al titular.</li>
+<li>Una feria es un centro de costo: fee, stand, vuelos, hotel y cenas juntos.</li>
+<li>Nelly entrega el mayor por estas 19 líneas el día 10 de cada mes.</li>
+</ol>
+<p style="margin:16px 0 0;color:var(--soft);font-size:15px">El objetivo es medir el retorno de cada evento, no controlar a nadie: hoy no sabemos cuántas ventas dejó ninguna cena.</p>
+</div>
+</div>
+<p class="src">Fuente: hoja Plan de cuentas y reglas del Budgetting 2027. Las cuentas nuevas (611020, 611021, 611022) son propuesta: Elmer y Nelly deben confirmarlas.</p>
+</section>
+
+<section class="s dk" id="decisiones">
+<img src="art_white.png" alt="">
+<p class="k">Decisiones</p>
+<h2>Necesitamos cinco decisiones hoy para cerrar el presupuesto antes del 31 de enero</h2>
+<ol class="dec fade">
+<li><span class="n">1</span><p>Aprobar $475.782 de gasto identificado y congelar $243.022 hasta que Nelly los soporte<small>Luz y Simón</small></p></li>
+<li><span class="n">2</span><p>Pedir a Nelly el soporte de los pagos sin proveedor antes del 31/01<small>Luz a Nelly</small></p></li>
+<li><span class="n">3</span><p>Etiqueta obligatoria en la tarjeta desde el 1 de enero<small>Luz al equipo</small></p></li>
+<li><span class="n">4</span><p>Confirmar arriendo ($2.500 o $3.000) y cómo se paga a Esteban<small>Luz</small></p></li>
+<li><span class="n">5</span><p>Sandra pone fecha a los $508k sin fecha y precio a Costa del Este<small>Luz a Sandra</small></p></li>
+</ol>
+<p class="src">Pendiente sin urgencia: Munich (no ir, o visitantes por $8.100 si el primer semestre supera 45 ventas nuevas).</p>
+</section>
+
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const de=n=>Math.round(n).toLocaleString('de-DE');
+const usd=n=>(n<0?'−$':'$')+de(Math.abs(n));
+const kk=n=>Math.abs(n)>=995000?(n<0?'−':'')+'$'+(Math.abs(n)/1e6).toFixed(2).replace('.',',')+'M':(n<0?'−$':'$')+Math.round(Math.abs(n)/1000)+'k';
+const pct=x=>(x*100).toFixed(1).replace('.',',')+'%';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+/* ---------- deck navigation ---------- */
+const deck=$('deck'),S=[...document.querySelectorAll('.s')];
+let cur=0;
+const go=i=>{i=Math.max(0,Math.min(S.length-1,i));S[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'start',block:'nearest'})};
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+$('fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+if(['ArrowRight','PageDown'].includes(e.key)){e.preventDefault();go(cur+1)}
+if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}});
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting&&e.intersectionRatio>.55){
+const i=S.indexOf(e.target);cur=i;$('pg').textContent=(i+1)+' / '+S.length;e.target.classList.add('in');
+if(location.hash!=='#'+e.target.id)history.replaceState(null,'','#'+e.target.id);
+if(e.target.id==='resumen')count()}},{root:deck,threshold:[.55]});
+S.forEach(s=>io.observe(s));
+const h=location.hash.slice(1),hi=S.findIndex(s=>s.id===h);
+if(hi>0)requestAnimationFrame(()=>S[hi].scrollIntoView({inline:'start',block:'nearest'}));
+addEventListener('hashchange',()=>{const j=S.findIndex(s=>s.id===location.hash.slice(1));if(j>=0&&j!==cur)go(j)});
+
+/* count-up on summary */
+let counted=false;
+function count(){if(counted||matchMedia('(prefers-reduced-motion: reduce)').matches)return;counted=true;
+document.querySelectorAll('#resumen .big').forEach(el=>{const n=+el.dataset.n,f=el.dataset.f,t0=performance.now();
+const step=t=>{const p=Math.min(1,(t-t0)/1100),v=n*(1-(1-p)**3);
+el.textContent=f==='M'?'$'+v.toFixed(2).replace('.',',')+'M':f==='%'?Math.round(v)+'%':'$'+Math.round(v)+'k';if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+
+/* ---------- generic detail panel ---------- */
+const det=(id,o)=>{$(id).innerHTML='<p class="k" style="margin-bottom:6px">'+esc(o.k||'Detalle')+'</p><h3>'+esc(o.t)+'</h3><div class="big">'+esc(o.v)+'</div>'+(o.p||[]).map(x=>'<p>'+esc(x)+'</p>').join('')};
+
+/* ---------- SVG bar/waterfall ---------- */
+const NS='http://www.w3.org/2000/svg';
+function chart(svg,items,opt){
+const draw=()=>{const W=svg.clientWidth||600,H=opt.h||Math.max(300,Math.min(420,W*.55));svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('height',H);
+const top=34,bot=opt.lab2?58:44,ph=H-top-bot,n=items.length,gw=W/n,bw=Math.max(10,Math.min(70,gw*.62));
+const max=opt.max,y=v=>top+ph-(v/max)*ph;let run=0,out='';
+out+='<line x1="0" x2="'+W+'" y1="'+(top+ph)+'" y2="'+(top+ph)+'" stroke="var(--line)"/>';
+if(opt.cap){out+='<line x1="0" x2="'+W+'" y1="'+y(opt.cap)+'" y2="'+y(opt.cap)+'" stroke="var(--ink)" stroke-dasharray="4 5" stroke-width="1"/>'}
+items.forEach((d,i)=>{let a,b;
+if(d.tot){a=0;b=d.v;run=d.v}else if(opt.wf){if(d.v>=0){a=run;b=run+d.v}else{a=run+d.v;b=run}run+=d.v}else{a=0;b=d.v}
+const x=i*gw+(gw-bw)/2,yt=y(b),hh=Math.max(2,y(a)-y(b));
+out+='<rect class="b" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(d.l+' '+d.lab)+'" x="'+x+'" y="'+yt+'" width="'+bw+'" height="'+hh+'" fill="'+d.c+'" style="transition-delay:'+(i*90)+'ms"/>';
+if(gw>34||i%2===0)out+='<text x="'+(x+bw/2)+'" y="'+(yt-8)+'" text-anchor="middle">'+esc(d.lab)+'</text>';
+const ws=(gw<70&&d.s?d.s:d.l).split('|');
+ws.forEach((w,j)=>{out+='<text class="m" x="'+(x+bw/2)+'" y="'+(top+ph+18+j*16)+'" text-anchor="middle">'+esc(w)+'</text>'})});
+svg.innerHTML=out;
+svg.querySelectorAll('rect.b').forEach(r=>{const f=()=>{svg.querySelectorAll('rect.on').forEach(z=>z.classList.remove('on'));r.classList.add('on');opt.pick(+r.dataset.i)};
+r.addEventListener('mouseenter',f);r.addEventListener('focus',f);r.addEventListener('click',f)})};
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();opt.pick(opt.start||0);
+}
+
+/* ---------- history ---------- */
+const HY=[[2017,9,83800],[2018,31,284935],[2019,82,487016],[2020,19,124732,'Pandemia.'],[2021,33,506889],[2022,91,1224006],[2023,69,711061],[2024,64,629167],[2025,128,1660271,'69% de las ventas con broker externo.'],[2026,166,2089407,'Récord. 77% con broker externo; sin Costa del Este ni TR33. Contable: $2.093.215.']];
+const HQ={'2025':[[25,416042],[26,329640],[41,484727],[35,426862]],'2026':[[64,751831],[17,312575],[76,907826],[9,117176]]};
+chart($('hist'),HY.map(r=>({l:String(r[0]),s:"'"+String(r[0]).slice(2),v:r[2],lab:kk(r[2]),c:r[0]===2026?'var(--mid)':'var(--firm)'})),{max:2300000,start:9,pick:i=>{const r=HY[i];
+const q=HQ[r[0]];const p=[r[1]+' negocios con comisión; '+usd(r[2]/r[1])+' netos por negocio.'];
+if(i>0)p.push('Variación frente a '+(r[0]-1)+': '+(r[2]>=HY[i-1][2]?'+':'')+pct(r[2]/HY[i-1][2]-1).replace('-','−')+'.');
+if(r[3])p.push(r[3]);
+if(q)p.push('Por trimestre: '+q.map((x,j)=>'T'+(j+1)+' '+x[0]+' negocios, '+kk(x[1])).join(' · ')+'.');
+if(r[0]===2026)p.push('Ritmo abril a diciembre anualizado: $1,89M. Si el cuarto trimestre es la nueva normal, 90 ventas en 2027 no son un escenario conservador.');
+det('histd',{k:String(r[0]),t:'Facturación neta '+r[0],v:usd(r[2]),p})}});
+
+/* ---------- revenue 2027 ---------- */
+const R=[
+['Firmado con fecha',463922,'firm','Saldos de negocios firmados con fecha de cobro en 2027. Se cobra el 100%. Nayamara y Boreal van al 75%.','Firmado|con fecha','Fecha'],
+['Vencido',41016,'firm','Debían entrar en 2026 y no han entrado: Gesti, Cavarosa y X Tower. Hay que cobrarlos ya.','Vencido','Venc.'],
+['Sin fecha',254238,'mid','$508.476 firmados sin fecha de cobro; suponemos que entra la mitad en 2027. Skyparc 2 y 4 son $172k. Sandra debe ponerles fecha.','Sin fecha|(50%)','S/f'],
+['TR33',115404,'mid','24 reservas menos 10 caídas. Suponemos que la mitad se factura en 2027.','TR33|(50%)','TR33'],
+['Costa del Este',492024,'mid','98 reservas menos 20 caídas, a un precio supuesto de $304k. La mitad se factura en 2027. Es la pieza más grande y la que define si 2027 gana o pierde.','Costa del|Este (50%)','CDE'],
+['Ventas nuevas',603029,'asm','90 ventas nuevas × $330k × 5,76% de comisión × 70,5% que queda en Dproperty; la mitad se cobra en 2027. Es supuesto puro: en 2026 se firmaron 166, pero solo 9 en el cuarto trimestre.','90 ventas|nuevas','Nuevas'],
+['Alquileres',15000,'asm','Alquileres y otros ingresos netos.','Alquileres','Alq.']];
+const RT=1984633,col={firm:'var(--firm)',mid:'var(--mid)',asm:'var(--asm)'},tier={firm:'Firmado con fecha',mid:'Firmado o reservado, con supuesto',asm:'Por vender'};
+const wfi=R.map(r=>({l:r[4],s:r[5],v:r[1],lab:kk(r[1]),c:col[r[2]]})).concat([{l:'Neto|2027',s:'Neto',v:RT,tot:1,lab:'$1,98M',c:'var(--sand)'}]);
+chart($('wf1'),wfi,{wf:1,max:2150000,lab2:1,start:7,pick:i=>{if(i===7){det('wf1d',{k:'Total',t:'Facturación neta 2027, Conservador',v:usd(RT),p:['Firmado con fecha: $504.938 (25%).','Firmado o reservado con supuesto de fecha o precio: $861.666 (43%).','Por vender: $618.029 (31%).','Frente a 2026 ($2.093.215 contable): −5,2%.']});return}
+const r=R[i];det('wf1d',{k:tier[r[2]],t:r[0],v:usd(r[1]),p:[r[3],pct(r[1]/RT)+' del neto 2027.']})}});
+
+/* ---------- spending 2026 ---------- */
+const G=[
+['Pagos bancarios sin detalle',232369,1,['Pagos de Banco General sin proveedor en el mayor (cuenta 611001).','Si son abonos a la tarjeta corporativa, el gasto está contado dos veces. Solo Nelly lo puede aclarar.']],
+['Viajes y comidas',104109,0,['Vuelos y alojamiento: $73.673.','Comidas de representación: $30.436.']],
+['Mercadeo',91980,0,['Agencia, branding e impresos: $79.174 (Istmo Branding $29,6k parece proyecto único).','Pauta digital y portales: $12.806.']],
+['Ferias fuera de Panamá',73378,0,['Fees, stands y gastos de ferias internacionales.','Düsseldorf 2027 se paga con la tarjeta y va aquí, con su etiqueta.']],
+['Personas',72689,0,['Asistentes y apoyo por servicios: $56.258.','Gestión comercial fuera de comisiones: $27.451 (se reporta aparte en el P&L).','Nómina con cargas: $16.431.']],
+['Oficina',72235,0,['Arriendo: $22.500. Servicios, aseo y mantenimiento: $19.762.','Caja menuda: $18.606. Cafetería: $9.561. Vehículo: $6.723.']],
+['Eventos en Panamá',54225,0,['Cenas y eventos con inversionistas.','Cargos de $1.000 o más en hoteles y restaurantes se cuentan como evento (supuesto).']],
+['Administración',26909,0,['Tecnología y software: $12.395. Servicios profesionales: $6.683.','Impuestos y tasas: $5.059. Comisiones bancarias: $2.772.']]];
+const GT=727895;
+$('g26').innerHTML=G.map((g,i)=>'<div class="row" role="listitem" tabindex="0" data-i="'+i+'"><span class="t">'+esc(g[0])+'</span><span class="bar"><i class="'+(g[2]?'q':'')+'" style="width:'+(g[1]/G[0][1]*82)+'%;transition-delay:'+(i*80)+'ms"></i><em>'+kk(g[1])+'</em></span></div>').join('');
+const g26=i=>{document.querySelectorAll('#g26 .row').forEach(r=>r.classList.toggle('on',+r.dataset.i===i));const g=G[i];det('g26d',{k:pct(g[1]/GT)+' del gasto 2026',t:g[0],v:usd(g[1]),p:g[3]})};
+document.querySelectorAll('#g26 .row').forEach(r=>{const f=()=>g26(+r.dataset.i);r.addEventListener('mouseenter',f);r.addEventListener('focus',f);r.addEventListener('click',f)});
+g26(0);
+
+/* ---------- spending bridge ---------- */
+const NET=1984633;
+const B=[
+['2026|real',727895,1,'Gasto operativo real 2026','Mayor de Nelly al 15/12: 19 líneas, sin comisiones ni depreciación. El presupuesto 2026 decía $411k.','2026'],
+['Año|completo',33371,0,'Anualizar a 12 meses','El mayor cubre 349 días: se multiplica por 365 ÷ 349.','+12m'],
+['Cambios|conocidos',56368,0,'Cambios conocidos','Arriendo de $2.500 al mes todo el año, Esteban y Düsseldorf.','+camb.'],
+['Como|2026',817634,1,'Gasto 2027 si gastamos como 2026','41,2% del neto. Es la cifra que hoy muestra el P&L con Supuestos C35 en 0.','=2026'],
+['Cuatro|ajustes',-98830,0,'Cuatro ajustes','Viajes y comidas −30%: $32.665. Agencia y branding −37%: $30.637. Eventos y ferias −20%: $26.691. Caja menuda y cafetería −30%: $8.837.','−aj.'],
+['Con|ajustes',718804,1,'Gasto con los cuatro ajustes','36,2% del neto. Utilidad antes de impuestos $319.272 (16,1%).','=aj.'],
+['Congelado',-243022,0,'Congelado hasta que Nelly lo soporte','Pagos de Banco General sin proveedor, anualizados. Se liberan solo con soporte. Si son abonos a la tarjeta, sobran.','−cong.'],
+['A|aprobar',475782,1,'Gasto identificado a aprobar','24,0% del neto. Todavía $78.855 por encima del techo de Simón ($396.927, 20%).','Aprobar']];
+chart($('wf2'),B.map(b=>({l:b[0],s:b[5],v:b[1],tot:b[2],lab:(b[2]?'':(b[1]>0?'+':''))+kk(b[1]),c:b[2]?'var(--firm)':b[1]>0?'var(--mid)':'var(--asm)'})),{wf:1,max:900000,cap:396927,lab2:1,start:7,pick:i=>{const b=B[i];det('wf2d',{k:b[2]?pct(b[1]/NET)+' del neto 2027':'Paso del puente',t:b[3],v:usd(b[1]),p:[b[4]]})}});
+
+/* ---------- simulator ---------- */
+const BASE=1381604,PER=6700.32,CDE=492024,TR=115404,CM=28709,DEP=4916,SP=817634,ADJ=98830,DBL=243022,M=.54;
+const ins=['n','cde','tr','adj','dbl'].map($);
+function sim(){const n=+$('n').value,net=BASE-( $('cde').checked?0:CDE)-($('tr').checked?0:TR)+n*PER,
+sp=SP-($('adj').checked?ADJ:0)-($('dbl').checked?DBL:0),com=net*.46,uai=net*M-CM-sp-DEP;
+$('nv').textContent=n;
+document.querySelectorAll('#pres button').forEach(b=>b.classList.toggle('on',+b.dataset.v===n));
+$('o-uai').textContent=kk(uai);$('o-uaip').textContent=pct(uai/net)+' del neto · objetivo 15%';
+$('o-net').textContent=kk(net);$('o-gas').textContent=kk(sp);$('o-gasp').textContent=pct(sp/net)+' del neto · techo 20%';
+const parts=[['Comisiones',com,'var(--sand)','var(--ink)'],['Gestión',CM+DEP,'var(--line)','var(--ink)'],['Gasto',sp,'var(--mid)','#fff'],[uai>=0?'Utilidad':'Pérdida',Math.abs(uai),uai>=0?'var(--firm)':'#9a4a3c',uai>=0?'var(--bg)':'#fff']];
+const tot=parts.reduce((a,p)=>a+p[1],0);
+$('st1').innerHTML=parts.map(p=>'<div style="flex:0 0 '+(p[1]/tot*100)+'%;background:'+p[2]+';color:'+p[3]+'">'+(p[1]/tot>.06?Math.round(p[1]/net*100)+'%':'')+'</div>').join('');
+$('st2').innerHTML=[['Comisiones',45,'var(--sand)','var(--ink)'],['Gerencias',20,'var(--line)','var(--ink)'],['Gasto',20,'var(--mid)','#fff'],['Utilidad',15,'var(--firm)','var(--bg)']].map(p=>'<div style="flex:0 0 '+p[1]+'%;background:'+p[2]+';color:'+p[3]+'">'+p[1]+'%</div>').join('');
+const fixed=CM+sp+DEP,bn=BASE-($('cde').checked?0:CDE)-($('tr').checked?0:TR),be=Math.max(0,Math.ceil((fixed/M-bn)/PER)),cap=Math.ceil(((sp/.2)-bn)/PER);
+$('be').textContent='Punto de equilibrio: '+be+' ventas nuevas. Para que el gasto sea 20% del neto harían falta '+Math.max(0,cap)+'.';
+$('verd').textContent=uai<0?'Con estas palancas 2027 pierde '+kk(-uai)+'.':uai/net>=.15?'Con estas palancas se cumple el objetivo de 15% de Simón.':'Faltan '+kk(net*.15-uai)+' para el 15% de Simón.';
+try{window.claude?.hot?.snapshot(()=>({n,c:$('cde').checked,t:$('tr').checked,a:$('adj').checked,d:$('dbl').checked}))}catch(e){}}
+ins.forEach(e=>e.addEventListener('input',sim));
+document.querySelectorAll('#pres button').forEach(b=>b.onclick=()=>{$('n').value=b.dataset.v;sim()});
+const lg=[['Comisiones internas','var(--sand)'],['Gestión comercial, gerencias y depreciación','var(--line)'],['Gasto operativo','var(--mid)'],['Utilidad antes de impuestos','var(--firm)']];
+$('stl').innerHTML=lg.map(l=>'<span><i style="background:'+l[1]+'"></i>'+esc(l[0])+'</span>').join('');
+const start=d=>{if(d&&typeof d.n==='number'){$('n').value=d.n;$('cde').checked=!!d.c;$('tr').checked=!!d.t;$('adj').checked=!!d.a;$('dbl').checked=!!d.d}sim()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
