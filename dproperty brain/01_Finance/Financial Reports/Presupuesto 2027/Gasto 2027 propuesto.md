@@ -9,7 +9,7 @@ updated: 2026-12-17
 Volver a [[Presupuesto 2027 - Indice]].
 
 Factor de anualización 365/349. Cambios conocidos: Esteban +36,000; Düsseldorf +13,900;
-alquiler a 30,000 al año. Recortes: viajes −30%, ferias −20%, eventos −20%, comidas −30%,
+alquiler a 30,000 al año; CRM a $600 al mes (7,200 al año) en lugar de HubSpot ($2,520 por trimestre). Recortes: viajes −30%, ferias −20%, eventos −20%, comidas −30%,
 café −30%, agencias −37%, menores −30%.
 
 | Línea | 2027 propuesto |
@@ -22,24 +22,26 @@ café −30%, agencias −37%, menores −30%.
 | Oficina | 44,861 |
 | Eventos | 36,954 |
 | Comidas | 33,101 |
-| Administración | 24,897 |
+| Administración (incluye CRM 7,200) | 24,191 |
 | Digital | 13,013 |
 | Café | 11,196 |
 | Menores | 10,720 |
-| **Total** | **712,670** |
+| **Total** | **711,963** (59,330 al mes) |
 
-Mismo gasto que 2026 (sin cambios): 817,634. Ahorro: 104,964. Techo de Simón (20%): 418,371.
+Desglose por partida (43 renglones, anual y mensual): hoja "Desglose 2027" del Excel.
+
+Mismo gasto que 2026 (sin cambios): 816,927. Ahorro: 104,964. Techo de Simón (20%): 418,371.
 
 ## Resultado 2027 (facturación neta 2,091,857)
 | Escenario | Utilidad antes de impuestos | % |
 |---|---|---|
-| Gastar igual que 2026 | 278,344 | 13.3% |
-| **Propuesto (todo aprobado)** | **383,307** | **18.3%** |
-| Si el gasto sin detalle no existiera | 628,835 | 30.1% |
+| Gastar igual que 2026 | 279,051 | 13.3% |
+| **Propuesto (todo aprobado)** | **384,014** | **18.4%** |
+| Si el gasto sin detalle no existiera | 629,542 | 30.1% |
 
 Comisiones 46% = 962,254. Gestión comercial 28,709. Depreciación 4,916.
-Monte Carlo: P5 64,333; mediana 342,890; P95 701,169; probabilidad de pérdida 1.9%;
-probabilidad de llegar a la meta 61.2%.
+Monte Carlo: P5 65,036; mediana 343,617; P95 701,860; probabilidad de pérdida 1.9%;
+probabilidad de llegar a la meta 61.4%.
 
 ## Bolsas
 | Bolsa | USD |
@@ -47,25 +49,25 @@ probabilidad de llegar a la meta 61.2%.
 | Empresa (comercial) | 160,217 |
 | Gasto comercial de dirección, a cargo de LAL, etiquetado | 245,528 |
 | Fondos personales | 103,229 |
-| Estructura (Nelly) | 203,696 |
+| Estructura (Nelly) | 202,990 |
 
-Ya no hay bolsa "en espera" ni "aprobar $467k": los $712,670 están aprobados.
+Ya no hay bolsa "en espera" ni "aprobar $467k": los $711,963 están aprobados.
 Ver [[Gasto comercial sin detalle 2026]].
 
 ## Fondos por persona
-Base: promedio de dos años de comisión Dproperty firmada, 4.85%, piso 3,000, techo 30,000.
-Sandra Z. queda fuera (no vende activamente), así que el total es $97,403 dentro de un
-espacio de $103,229.
+Base: promedio de dos años de comisión Dproperty firmada, 5%, piso 3,000, techo 30,000.
+Sandra Z. queda fuera (no vende activamente), así que el total es $100,416 dentro de un
+espacio de $103,229 (reserva $2,813).
 
 | Persona | Fondo 2027 |
 |---|---|
-| Luz Adriana | 28,390 |
-| Fernando | 20,005 |
-| Ernesto | 12,926 |
-| Juan Diego | 11,026 |
-| Jean Carlos | 10,119 |
-| Martín | 8,436 |
-| Julián | 6,501 |
+| Luz Adriana | 29,268 |
+| Fernando | 20,624 |
+| Ernesto | 13,326 |
+| Juan Diego | 11,367 |
+| Jean Carlos | 10,432 |
+| Martín | 8,697 |
+| Julián | 6,702 |
 
 La idea del 15% de lo facturado en 2026 costaría **$362,903**, 3.5 veces el espacio disponible.
 

@@ -51,7 +51,7 @@ T4 2027 no tiene cobros con fecha. El momento exacto del flujo de caja es impred
 
 ## Lo que falta vender
 - Meta "repetir 2026": facturación neta $2,093,214.
-- Faltan **$619,386**.
+- Faltan **$618,029**.
 - Cada venta nueva deja unos $6,700 cobrados dentro del año
   (precio medio 330k × 5.76% × 70.5% neto, la mitad cobrada en el año).
 - Más alquileres ≈ $15,000.
