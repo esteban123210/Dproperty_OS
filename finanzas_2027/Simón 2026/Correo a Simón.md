@@ -24,6 +24,8 @@ Sobre la calidad de los datos: los formatos de Nelly, Elmer, Sandra y Silvia no 
 
 Ya se hicieron las reuniones con Sandra y con Silvia, el proceso y la herramienta para 2027 están estructurados y el CRM en GoHighLevel está listo: desde enero cada negocio queda registrado ahí. En enero, cuando abra la oficina, está prevista la reunión con Elmer y con Nelly para cerrar 2026 con el balance al 31 de diciembre. Con esto los números se podrán revisar cada trimestre.
 
+En paralelo estoy desarrollando skills personalizadas de Claude que Sandra y Silvia van a instalar, para que lleven la contabilidad en un formato similar al que maneja el equipo contable de los desarrolladores. Así la comunicación es más clara y los números se entienden mejor, sin que ellas tengan que aprender mucha más contabilidad. También estoy montando una base de datos propia para que toda la información quede en un solo lugar y sea mucho más fácil de consultar. No lo hago en GoHighLevel porque es muy bueno para el seguimiento de ventas, pero no para registrar cada gasto: sumaría trabajo administrativo y no sería confiable. Es un adelanto de lo que ya tengo programado para Blueprint: en lugar de esperar a que esté listo completo, la parte contable la podemos poner en marcha ya y probarla en beta con Sandra y Silvia.
+
 Quedo atento para revisarlo en una llamada.
 
 Saludos,
