@@ -49,6 +49,12 @@ td.neg{color:var(--acc)}
 .cmp .goal{position:absolute;top:-5px;bottom:-5px;width:4px;background:var(--acc);box-shadow:0 0 0 2px #fff}
 .cmp .fi{height:100%;background:var(--ink);border-radius:2px}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}.tw table{margin:0;min-width:100%}
+.mchart{position:relative;display:flex;gap:4px;margin:16px 0 6px}
+.mchart .mz{position:absolute;left:0;right:0;height:1px;background:var(--ink)}
+.mc{position:relative;flex:1;height:100%}
+.mc .mb{position:absolute;left:12%;right:12%;background:var(--ink);border-radius:1px}
+.mc .mb.neg{background:var(--acc)}
+.mc span{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:11px;color:var(--soft)}
 .note{background:var(--beige);border-left:3px solid var(--acc);padding:12px 14px;margin:14px 0;font-size:15px}
 .wf{margin:12px 0}
 .wf .r{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;gap:10px}
@@ -84,11 +90,48 @@ footer img{width:28px;height:auto;flex:none}
 <tr><td>% de la facturación neta</td><td>20,1%</td><td>15,4%</td></tr>
 </table></div>
 <p class="muted">«Pagado» es lo que salió del banco. «Pagando lo que debemos» suma las comisiones internas de dinero ya cobrado ($42.740) y la parte 2026 de Juan Londoño. Las facturas sin cobrar ($162.336 sin ITBMS) no se cuentan en ninguna de las dos. La utilidad contable de Elmer y Nelly es $550.638 porque cuenta lo facturado, no lo cobrado, y no incluye lo que debemos.</p>
-<p>Caja al 15 de diciembre: $328.734. Después de pagar lo que ya le corresponde a Juan Londoño ($131.383) y las comisiones internas de dinero cobrado ($42.740) quedan <b>$154.611</b>, antes de tarjeta, ITBMS, impuesto sobre la renta y planilla de diciembre.</p>
+<h3>Caja: del banco al 31 de diciembre</h3>
+<div class="tw"><table>
+<tr><th>Concepto</th><th>USD</th></tr>
+<tr><td>Caja al 15 de diciembre (Elmer)</td><td>$328.734</td></tr>
+<tr><td>(−) Juan Londoño, lo ya exigible (2025, 2026 y sin fecha)</td><td>−$131.383</td></tr>
+<tr><td>(−) Comisiones internas de dinero ya cobrado</td><td>−$42.740</td></tr>
+<tr class="t"><td>Después de pagar lo que debemos</td><td>$154.611</td></tr>
+<tr><td>(−) Segunda quincena de diciembre sin tarjeta (estimado)</td><td>−$21.440</td></tr>
+<tr><td>(−) Tarjeta, consumos sin pagar (estimado)</td><td>−$30.621</td></tr>
+<tr><td>(−) ITBMS de diciembre (estimado)</td><td>−$25.357</td></tr>
+<tr class="t"><td>Caja estimada al 31 de diciembre</td><td>$77.193</td></tr>
+<tr><td>Si a Juan Londoño se le paga todo al primer pago</td><td>$14.696</td></tr>
+</table></div>
+<p class="muted">Estimaciones al ritmo de gasto del año: medio mes de gasto sin tarjeta, un estado de cuenta y medio de tarjeta, y 7% de lo facturado en diciembre. No incluye el impuesto sobre la renta de 2026 (25%: entre $72.000 y $138.000 menos lo pagado como estimada) ni los $173.700 por cobrar.</p>
 </section>
 
 <section>
-<p class="k">2 · Brokers externos</p>
+<p class="k">2 · Salud financiera</p>
+<h2>Rentable en el año, irregular mes a mes</h2>
+<div class="tw"><table>
+<tr><th>Mes</th><th>Fact. neta</th><th>Comisiones</th><th>Gasto</th><th>Resultado</th></tr>
+<tr><td>Ene</td><td>$80.185</td><td>$58.945</td><td>$40.849</td><td class=neg>−$19.609</td></tr><tr><td>Feb</td><td>$117.085</td><td>$15.262</td><td>$45.484</td><td>$56.338</td></tr><tr><td>Mar</td><td>$180.722</td><td>$72.160</td><td>$80.974</td><td>$27.588</td></tr><tr><td>Abr</td><td>$353.274</td><td>$159.120</td><td>$62.598</td><td>$131.556</td></tr><tr><td>May</td><td>$253.945</td><td>$111.709</td><td>$43.842</td><td>$98.394</td></tr><tr><td>Jun</td><td>$46.988</td><td>$53.226</td><td>$49.027</td><td class=neg>−$55.265</td></tr><tr><td>Jul</td><td>$76.418</td><td>$32.082</td><td>$110.091</td><td class=neg>−$65.754</td></tr><tr><td>Ago</td><td>$115.893</td><td>$51.477</td><td>$73.024</td><td class=neg>−$8.608</td></tr><tr><td>Sep</td><td>$179.128</td><td>$73.809</td><td>$95.634</td><td>$9.684</td></tr><tr><td>Oct</td><td>$87.268</td><td>$84.178</td><td>$35.363</td><td class=neg>−$32.273</td></tr><tr><td>Nov</td><td>$252.128</td><td>$45.285</td><td>$57.730</td><td>$149.114</td></tr><tr><td>Dic (al 15)</td><td>$350.180</td><td>$25.062</td><td>$33.278</td><td>$291.840</td></tr>
+</table></div>
+<p class="muted">Según el mes en que lo registró la contabilidad; no incluye depreciación ni los pagos de dirección comercial por fuera de comisiones. La tarjeta se registra cuando se paga el estado de cuenta.</p>
+<div class="tw"><table>
+<tr><th>Indicador</th><th>2026</th><th>Cómo se calcula</th></tr>
+<tr><td>Gasto fijo al mes</td><td>$63.723</td><td>Gasto operativo y depreciación entre 11,5 meses</td></tr>
+<tr><td>Comisión interna sobre la facturación neta</td><td>45,5%</td><td>Tasa de contrato (control de Sandra)</td></tr>
+<tr><td>Punto de equilibrio al año</td><td>$1.344.607</td><td>Gasto fijo ÷ (1 − comisión interna)</td></tr>
+<tr><td>Punto de equilibrio al mes</td><td>$116.922</td><td></td></tr>
+<tr><td>Margen de seguridad</td><td>28,2%</td><td>1 − equilibrio ÷ facturación neta pagando lo que debemos</td></tr>
+<tr><td>Meses con pérdida</td><td>5 de 12</td><td>Ene, Jun, Jul, Ago, Oct</td></tr>
+</table></div>
+<ul class="b">
+<li>El año deja utilidad, pero 5 meses dieron pérdida porque los cobros llegan a saltos. El riesgo no es de rentabilidad sino de caja.</li>
+<li>Recomiendo tener una reserva de tres meses de gasto fijo (unos $191.000) antes de repartir utilidades.</li>
+<li>Concentración: Luz Adriana firmó 38% de las ventas internas; Ébano es 90% de lo que nos deben; Costa del Este es 37% de la cartera firmada y todavía no se factura; 71% de las ventas pasan por un broker externo; 32% del gasto no tiene detalle.</li>
+</ul>
+</section>
+
+<section>
+<p class="k">3 · Brokers externos</p>
 <h2>71% de las ventas pasan por un tercero</h2>
 <p class="muted">Ventas que siguen en pie y ventas caídas en 2026 según el archivo de ventas de Sandra (% caídas = caídas sobre todo lo firmado); pagado según Elmer. Jaime Jaramillo e Invierte en Inmuebles son la misma empresa.</p>
 <div class="tw"><table>
@@ -106,7 +149,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">3 · Vendedores internos</p>
+<p class="k">4 · Vendedores internos</p>
 <h2>Luz Adriana hace 38% de las ventas</h2>
 <p class="muted">Ventas compartidas cuentan como media venta. Comisión firmada: lo que le corresponde a Dproperty de las ventas de 2026. Pagado: libros de Elmer. % caídas: 2025 y 2026 juntos.</p>
 <div class="tw"><table>
@@ -123,7 +166,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">4 · Alianzas que funcionan</p>
+<p class="k">5 · Alianzas que funcionan</p>
 <h2>Lo que importa es con quién se trabaja, no si se trabaja en pareja</h2>
 <p class="muted">Archivo de ventas de Sandra, 2025 y 2026 juntos: 545 negocios, 17,1% de caídas en promedio. Con pocos negocios los porcentajes se mueven mucho: tómalos como señal, no como prueba.</p>
 <div class="tw"><table>
@@ -136,7 +179,8 @@ footer img{width:28px;height:auto;flex:none}
 <h3>Parejas de vendedores internos (10 o más negocios)</h3>
 <div class="tw"><table><tr><th>Pareja</th><th>Negocios</th><th>% caídas</th></tr><tr><td>Fernando + Juan Diego</td><td>17</td><td>11,8%</td></tr><tr><td>Luz Adriana + Martín</td><td>14</td><td>21,4%</td></tr></table></div>
 <h3>Vendedor interno + broker externo (9 o más negocios)</h3>
-<div class="tw"><table><tr><th>Combinación</th><th>Negocios</th><th>Caídas</th><th>% caídas</th></tr><tr><td>Luz Adriana + Invierte en Inmuebles</td><td>56</td><td>7</td><td>12,5%</td></tr><tr><td>Fernando + Juana Solórzano</td><td>37</td><td>2</td><td>5,4%</td></tr><tr><td>Luz Adriana + Juan Londoño</td><td>28</td><td>7</td><td class=neg>25,0%</td></tr><tr><td>Martín + Invierte en Inmuebles</td><td>27</td><td>3</td><td>11,1%</td></tr><tr><td>Luz Adriana + Diego Apraez</td><td>24</td><td>4</td><td>16,7%</td></tr><tr><td>Fernando + Juan Londoño</td><td>22</td><td>2</td><td>9,1%</td></tr><tr><td>Fernando + Luciano Ángel</td><td>14</td><td>1</td><td>7,1%</td></tr><tr><td>Juan Diego + Juan Londoño</td><td>14</td><td>1</td><td>7,1%</td></tr><tr><td>Julián + Juan Londoño</td><td>13</td><td>1</td><td>7,7%</td></tr><tr><td>Ernesto + Juan Londoño</td><td>9</td><td>3</td><td class=neg>33,3%</td></tr><tr><td>Luz Adriana + Luciano Ángel</td><td>9</td><td>0</td><td>0,0%</td></tr></table></div>
+<div class="tw"><table><tr><th>Combinación</th><th>Negocios</th><th>Caídas</th><th>% caídas</th><th>Rango probable (95%)</th></tr><tr><td>Luz Adriana + Invierte en Inmuebles</td><td>56</td><td>7</td><td>12,5%</td><td>6% a 24%</td></tr><tr><td>Fernando + Juana Solórzano</td><td>37</td><td>2</td><td>5,4%</td><td>1% a 18%</td></tr><tr><td>Luz Adriana + Juan Londoño</td><td>28</td><td>7</td><td class=neg>25,0%</td><td>13% a 43%</td></tr><tr><td>Martín + Invierte en Inmuebles</td><td>27</td><td>3</td><td>11,1%</td><td>4% a 28%</td></tr><tr><td>Luz Adriana + Diego Apraez</td><td>24</td><td>4</td><td>16,7%</td><td>7% a 36%</td></tr><tr><td>Fernando + Juan Londoño</td><td>22</td><td>2</td><td>9,1%</td><td>3% a 28%</td></tr><tr><td>Fernando + Luciano Ángel</td><td>14</td><td>1</td><td>7,1%</td><td>1% a 31%</td></tr><tr><td>Juan Diego + Juan Londoño</td><td>14</td><td>1</td><td>7,1%</td><td>1% a 31%</td></tr><tr><td>Julián + Juan Londoño</td><td>13</td><td>1</td><td>7,7%</td><td>1% a 33%</td></tr><tr><td>Ernesto + Juan Londoño</td><td>9</td><td>3</td><td class=neg>33,3%</td><td>12% a 65%</td></tr><tr><td>Luz Adriana + Luciano Ángel</td><td>9</td><td>0</td><td>0,0%</td><td>0% a 30%</td></tr></table></div>
+<p class="muted">Rango probable: intervalo de Wilson al 95%. Si el rango se cruza con el promedio (17,1%), la diferencia puede ser suerte.</p>
 <ul class="b">
 <li>La mejor alianza con volumen: <b>Fernando con Juana Solórzano</b>, 37 negocios y 5,4% de caídas.</li>
 <li>Con Juan Londoño el resultado depende del vendedor: con Fernando, Juan Diego y Julián se cae menos de 10%; con Luz Adriana 25% y con Ernesto 33%. El seguimiento del vendedor parece pesar más que el broker.</li>
@@ -145,7 +189,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">5 · Gastos</p>
+<p class="k">6 · Gastos</p>
 <h2>$727.895, 38% de la facturación neta</h2>
 <div class="tw"><table><tr><th>Línea</th><th>2026</th><th>% del gasto</th><th>% fact. neta</th></tr><tr><td>Tarjeta de la dirección comercial (sin detalle)</td><td>$234.765</td><td>32,3%</td><td>12,2%</td></tr><tr><td>Viajes de trabajo</td><td>$98.441</td><td>13,5%</td><td>5,1%</td></tr><tr><td>Agencias, diseño e impresos</td><td>$79.453</td><td>10,9%</td><td>4,1%</td></tr><tr><td>Equipo de apoyo (nómina)</td><td>$72.689</td><td>10,0%</td><td>3,8%</td></tr><tr><td>Ferias fuera de Panamá</td><td>$50.271</td><td>6,9%</td><td>2,6%</td></tr><tr><td>Comidas con clientes</td><td>$45.214</td><td>6,2%</td><td>2,3%</td></tr><tr><td>Eventos con inversionistas en Panamá</td><td>$44.168</td><td>6,1%</td><td>2,3%</td></tr><tr><td>Oficina (arriendo y servicios)</td><td>$36.710</td><td>5,0%</td><td>1,9%</td></tr><tr><td>Contador, abogados, banco y programas</td><td>$23.806</td><td>3,3%</td><td>1,2%</td></tr><tr><td>Café y comida de oficina</td><td>$15.293</td><td>2,1%</td><td>0,8%</td></tr><tr><td>Gastos menores</td><td>$14.643</td><td>2,0%</td><td>0,8%</td></tr><tr><td>Publicidad digital y portales</td><td>$12.442</td><td>1,7%</td><td>0,6%</td></tr><tr class="t"><td>Total gasto operativo</td><td>$727.895</td><td>100%</td><td>37,7%</td></tr></table></div>
 <ul class="b">
@@ -156,7 +200,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">6 · Dónde recortar</p>
+<p class="k">7 · Dónde recortar</p>
 <h2>Recomendación para el presupuesto 2027</h2>
 <p>Viajamos demasiado y vamos a muchos eventos, y no podemos demostrar lo que devuelven. Ferias como Corferias y el Salón Inmobiliario son caras y no siempre traen ventas inmediatas ni medibles. Mi recomendación:</p>
 <div class="tw"><table><tr><th>Línea</th><th>2026</th><th>Recorte</th><th>Ahorro al año</th></tr><tr><td>Viajes de trabajo</td><td>$98.441</td><td>30%</td><td>$30.886</td></tr><tr><td>Agencias, diseño e impresos</td><td>$79.453</td><td>37%</td><td>$30.745</td></tr><tr><td>Comidas con clientes</td><td>$45.214</td><td>30%</td><td>$14.186</td></tr><tr><td>Ferias fuera de Panamá</td><td>$50.271</td><td>20%</td><td>$10.515</td></tr><tr><td>Eventos con inversionistas en Panamá</td><td>$44.168</td><td>20%</td><td>$9.239</td></tr><tr><td>Café y comida de oficina</td><td>$15.293</td><td>30%</td><td>$4.798</td></tr><tr><td>Gastos menores</td><td>$14.643</td><td>30%</td><td>$4.594</td></tr><tr class="t"><td>Total</td><td></td><td></td><td>$104.964</td></tr></table></div>
@@ -170,7 +214,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">7 · Retorno de los eventos</p>
+<p class="k">8 · Retorno de los eventos</p>
 <h2>En 2026 no se puede medir</h2>
 <ul class="b">
 <li>Un cliente que conocimos en un viaje en enero puede comprar en diciembre. Sin registrar de dónde viene cada cliente, no hay forma de saber qué viaje, feria o broker trajo cada venta.</li>
@@ -180,7 +224,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">8 · Calidad de los datos</p>
+<p class="k">9 · Calidad de los datos</p>
 <h2>Cuatro archivos, cuatro versiones</h2>
 <div class="tw"><table>
 <tr><th>Comparación (enero a abril 2026)</th><th>Silvia</th><th>Contabilidad</th></tr>

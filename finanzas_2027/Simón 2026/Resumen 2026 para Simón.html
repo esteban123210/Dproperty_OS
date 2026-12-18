@@ -49,6 +49,12 @@ td.neg{color:var(--acc)}
 .cmp .goal{position:absolute;top:-5px;bottom:-5px;width:4px;background:var(--acc);box-shadow:0 0 0 2px #fff}
 .cmp .fi{height:100%;background:var(--ink);border-radius:2px}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}.tw table{margin:0;min-width:100%}
+.mchart{position:relative;display:flex;gap:4px;margin:16px 0 6px}
+.mchart .mz{position:absolute;left:0;right:0;height:1px;background:var(--ink)}
+.mc{position:relative;flex:1;height:100%}
+.mc .mb{position:absolute;left:12%;right:12%;background:var(--ink);border-radius:1px}
+.mc .mb.neg{background:var(--acc)}
+.mc span{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:11px;color:var(--soft)}
 .note{background:var(--beige);border-left:3px solid var(--acc);padding:12px 14px;margin:14px 0;font-size:15px}
 .wf{margin:12px 0}
 .wf .r{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;gap:10px}
@@ -72,19 +78,48 @@ footer img{width:28px;height:auto;flex:none}
 <div class="tiles">
 <div class="tile"><b>$2,43 M</b><small>Ingresos cobrados: lo que nos pagaron las constructoras, sin ITBMS</small></div>
 <div class="tile"><b>$1,93 M</b><small>Facturación neta: lo que queda después de pagar a los brokers externos</small></div>
-<div class="tile dark"><b>$388.302</b><small>Utilidad antes de impuestos: 20,1% de la facturación neta, con lo que ya salió del banco</small></div>
-<div class="tile"><b>$288.322</b><small>Utilidad si pagamos hoy todo lo que debemos: 15,4%</small></div>
+<div class="tile dark"><b>$288.322</b><small>Utilidad antes de impuestos, pagando todo lo que debemos: 15,4% de la facturación neta</small></div>
+<div class="tile"><b>≈ $77.000</b><small>Caja estimada al 31 de diciembre, después de pagar lo que debemos y antes del impuesto de renta</small></div>
 </div>
 <ul class="b">
 <li>Llegamos al 15% de utilidad que pides, pero muy justo: pagando lo que debemos quedamos en <b>15,4%</b>.</li>
 <li>Los gastos se comieron <b>38%</b> de la facturación neta. Tu modelo dice 20%: casi el doble.</li>
 <li>Cerramos en 15% porque en 2026 no hubo dirección administrativa y porque las comisiones internas quedaron por debajo de lo que plantea tu modelo.</li>
 <li>De cada $100 que nos pagaron, <b>$20</b> se fueron a brokers externos.</li>
+<li>La caja cuadra con la idea de que nos quedan unos $50.000: estimo entre <b>$15.000</b> y <b>$77.000</b> al cierre, según cómo le paguemos a Juan Londoño. Falta el impuesto sobre la renta (ver notas).</li>
 </ul>
 </section>
 
 <section>
-<p class="k">1 · Lo que pagamos a quienes venden</p>
+<p class="k">1 · Salud financiera</p>
+<h2>Rentable en el año, irregular mes a mes</h2>
+<h3>Tres cifras de utilidad, una sola historia</h3>
+<div class="wf">
+<div class="r"><span>Utilidad contable (Elmer y Nelly: cuenta lo facturado)</span><span>$550.638</span></div>
+<div class="r"><span>(−) Facturas de 2026 que no se han cobrado</span><span>−$162.336</span></div>
+<div class="r t"><span>Utilidad con lo que ya salió del banco · 20,1%</span><span>$388.302</span></div>
+<div class="r"><span>(−) Juan Londoño, su parte de lo cobrado en 2026</span><span>−$57.240</span></div>
+<div class="r"><span>(−) Comisiones internas de dinero ya cobrado</span><span>−$42.740</span></div>
+<div class="r t"><span>Utilidad pagando todo lo que debemos · 15,4%</span><span>$288.322</span></div>
+</div>
+<p class="muted">Para compararnos con tu modelo uso la última: es la más prudente.</p>
+<h3>Resultado de cada mes</h3>
+<div class="mchart" style="height:192px"><div class="mz" style="top:139px"></div><div class="mc"><div class="mb neg" style="top:139px;height:9px"></div><span>Ene</span></div><div class="mc"><div class="mb" style="top:112px;height:27px"></div><span>Feb</span></div><div class="mc"><div class="mb" style="top:126px;height:13px"></div><span>Mar</span></div><div class="mc"><div class="mb" style="top:76px;height:63px"></div><span>Abr</span></div><div class="mc"><div class="mb" style="top:92px;height:47px"></div><span>May</span></div><div class="mc"><div class="mb neg" style="top:139px;height:26px"></div><span>Jun</span></div><div class="mc"><div class="mb neg" style="top:139px;height:31px"></div><span>Jul</span></div><div class="mc"><div class="mb neg" style="top:139px;height:4px"></div><span>Ago</span></div><div class="mc"><div class="mb" style="top:134px;height:5px"></div><span>Sep</span></div><div class="mc"><div class="mb neg" style="top:139px;height:15px"></div><span>Oct</span></div><div class="mc"><div class="mb" style="top:68px;height:71px"></div><span>Nov</span></div><div class="mc"><div class="mb" style="top:0px;height:139px"></div><span>Dic</span></div></div>
+<p class="muted">Facturación neta menos comisiones y gasto operativo, en el mes en que lo registró la contabilidad. En rojo, los meses con pérdida. Diciembre va hasta el 15.</p>
+<div class="tiles">
+<div class="tile"><b>5 de 12</b><small>meses con pérdida: ene, jun, jul, ago, oct</small></div>
+<div class="tile"><b>$63.700</b><small>gasto fijo al mes (gasto operativo y depreciación)</small></div>
+<div class="tile"><b>$1,34 M</b><small>punto de equilibrio: facturación neta al año para no perder dinero</small></div>
+<div class="tile dark"><b>28%</b><small>margen de seguridad: lo que podía caer la facturación neta antes de perder dinero</small></div>
+</div>
+<ul class="b">
+<li>Con 45,5% de comisión interna, cada mes necesitamos unos <b>$117.000</b> de facturación neta solo para cubrir el gasto. Los cobros llegan a saltos y la caja tiene que aguantar los meses flojos.</li>
+<li>Dependemos de pocos: Luz Adriana firmó 38% de las ventas internas, Ébano es 90% de lo que nos deben, y Costa del Este es 37% de la cartera firmada (todavía sin facturar).</li>
+</ul>
+</section>
+
+<section>
+<p class="k">2 · Lo que pagamos a quienes venden</p>
 <h2>54% de lo que cobramos se fue en comisiones</h2>
 <p class="muted">Como parte de los $2,43 M de ingresos cobrados.</p>
 <div class="bars">
@@ -99,7 +134,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">2 · Cómo se repartió la facturación neta</p>
+<p class="k">3 · Cómo se repartió la facturación neta</p>
 <h2>$1,93 M después de brokers externos</h2>
 <div class="stack"><div style="width:36.14%;background:#111111" title="Comisiones internas (vendedores)"></div><div style="width:5.79%;background:#8C8C8C" title="Dirección comercial"></div><div style="width:37.95%;background:#9A4A3C" title="Gastos"></div><div style="width:20.11%;background:#BDB6A9" title="Utilidad antes de impuestos"></div></div>
 <div class="leg"><div><i style="background:#111111"></i>Comisiones internas (vendedores)</div><div class="r">$697.907</div><div class="r"><b>36,1%</b></div><div><i style="background:#8C8C8C"></i>Dirección comercial</div><div class="r">$111.859</div><div class="r"><b>5,8%</b></div><div><i style="background:#D8D2C6"></i>Dirección administrativa</div><div class="r">$0</div><div class="r"><b>0,0%</b></div><div><i style="background:#9A4A3C"></i>Gastos</div><div class="r">$732.811</div><div class="r"><b>38,0%</b></div><div><i style="background:#BDB6A9"></i>Utilidad antes de impuestos</div><div class="r">$388.302</div><div class="r"><b>20,1%</b></div></div>
@@ -107,7 +142,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">3 · Comparado con tu modelo</p>
+<p class="k">4 · Comparado con tu modelo</p>
 <h2>Gastos al doble; utilidad en la meta</h2>
 <div class="cmp"><div class="row"><div class="nm"><span>Comisiones internas (vendedores)</span><b>36,1% <span class="muted">· meta 45%</span></b></div><div class="tr"><div class="fi" style="width:72.3%;"></div><div class="goal" style="left:90.0%"></div></div></div><div class="row"><div class="nm"><span>Dirección comercial</span><b>5,8% <span class="muted">· meta 10%</span></b></div><div class="tr"><div class="fi" style="width:11.6%;"></div><div class="goal" style="left:20.0%"></div></div></div><div class="row"><div class="nm"><span>Dirección administrativa</span><b>0,0% <span class="muted">· meta 10%</span></b></div><div class="tr"><div class="fi" style="width:0.0%;"></div><div class="goal" style="left:20.0%"></div></div></div><div class="row"><div class="nm"><span>Gastos</span><b>38,0% <span class="muted">· meta 20%</span></b></div><div class="tr"><div class="fi" style="width:75.9%;"></div><div class="goal" style="left:40.0%"></div></div></div><div class="row"><div class="nm"><span>Utilidad antes de impuestos</span><b>20,1% <span class="muted">· meta 15%</span></b></div><div class="tr"><div class="fi" style="width:40.2%;"></div><div class="goal" style="left:30.0%"></div></div></div></div>
 <p class="muted">Barra negra: 2026 con lo que ya salió del banco. Línea roja: tu modelo.</p>
@@ -124,7 +159,7 @@ footer img{width:28px;height:auto;flex:none}
 </section>
 
 <section>
-<p class="k">4 · Gastos</p>
+<p class="k">6 · Gastos</p>
 <h2>$727.895 de gasto operativo</h2>
 <p class="muted">Mayor de Nelly al 15 de diciembre. Aparte, $4.916 de depreciación del vehículo.</p>
 <div class="tiles"><div class="tile dark"><b>$234.765</b><small>Tarjeta de la dirección comercial (sin detalle) · 32%</small></div><div class="tile"><b>$98.441</b><small>Viajes de trabajo · 14%</small></div><div class="tile"><b>$79.453</b><small>Agencias, diseño e impresos · 11%</small></div><div class="tile"><b>$72.689</b><small>Equipo de apoyo (nómina) · 10%</small></div></div>
@@ -139,18 +174,23 @@ footer img{width:28px;height:auto;flex:none}
 
 <section>
 <p class="k">Notas</p>
-<h2>Lo que todavía debemos</h2>
-<p class="muted">De la caja que tenemos en el banco todavía hay que pagar esto:</p>
+<h2>Lo que todavía debemos y la caja al cierre</h2>
+<p class="muted">De la caja que tenemos en el banco todavía hay que pagar esto. Las tres últimas líneas son estimaciones mías al ritmo del año.</p>
 <div class="wf">
 <div class="r"><span>Caja al 15 de diciembre</span><span>$328.734</span></div>
 <div class="r"><span>Juan Londoño: lo que ya le corresponde (ventas cobradas en 2025 y 2026, y pagos sin fecha)</span><span>−$131.383</span></div>
 <div class="r"><span>Comisiones internas de dinero ya cobrado</span><span>−$42.740</span></div>
-<div class="r t"><span>Queda después de pagar</span><span>$154.611</span></div>
+<div class="r t"><span>Queda después de pagar lo que debemos</span><span>$154.611</span></div>
+<div class="r"><span>Segunda quincena de diciembre sin tarjeta (planilla, arriendo, proveedores)</span><span>−$21.440</span></div>
+<div class="r"><span>Tarjeta: consumos que todavía no se pagan</span><span>−$30.621</span></div>
+<div class="r"><span>ITBMS de las facturas de diciembre, se paga en enero</span><span>−$25.357</span></div>
+<div class="r t"><span>Caja estimada al 31 de diciembre</span><span>$77.193</span></div>
 </div>
 <ul class="b">
-<li>Si el acuerdo con Juan Londoño es pagarle toda su comisión con el primer pago de la constructora, lo exigible sube a $193.880.</li>
+<li>Si el acuerdo con Juan Londoño es pagarle toda su comisión con el primer pago de la constructora, lo exigible sube a $193.880 y la caja al cierre baja a unos <b>$14.696</b>. Los $50.000 que teníamos en mente están entre las dos cifras.</li>
 <li>La utilidad baja de $388.302 a $288.322 por la parte que corresponde a 2026: Juan Londoño $57.240 y comisiones internas $42.740.</li>
-<li>Todavía falta restar cosas que no están en los archivos: saldo de la tarjeta, ITBMS por pagar, impuesto sobre la renta de 2026 y la planilla de la segunda quincena de diciembre. En el archivo de Silvia también hay $56.240 de comisiones a brokers que no han pasado factura (enero a abril); hay que confirmar si ya se pagaron.</li>
+<li><b>Falta el impuesto sobre la renta de 2026:</b> 25% de la utilidad, entre $72.000 y $138.000 según la base, menos lo que ya se haya pagado como estimada. Se paga en 2027 y la caja de cierre no alcanza sola: hay que cubrirlo con lo que nos deben y con los cobros del primer trimestre.</li>
+<li>Las estimaciones se reemplazan con el balance al 31 de diciembre que le voy a pedir a Elmer. En el archivo de Silvia también hay $56.240 de comisiones a brokers que no han pasado factura (enero a abril); hay que confirmar si ya se pagaron.</li>
 </ul>
 
 <h2 style="margin-top:26px">Lo que nos deben</h2>
