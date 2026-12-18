@@ -14,7 +14,7 @@ Lo más importante:
 - La utilidad antes de impuestos, pagando todo lo que debemos, es $288.322 (15,4%): llegamos al 15%, pero justo. Con lo que ya salió del banco es $388.302 y en la contabilidad $550.638; en el resumen explico la diferencia.
 - Los gastos fueron 38% de la facturación neta, casi el doble del 20% de tu modelo. La línea más grande es la tarjeta de la dirección comercial ($234.765), sin detalle.
 - Pagamos 20,5% de lo que cobramos a brokers externos y 33,4% a brokers internos.
-- Caja: de los $328.734 en el banco hay que pagar $131.383 a Juan Londoño, $42.740 en comisiones internas y lo que falta de diciembre (planilla, tarjeta e ITBMS). Estimo que al 31 de diciembre quedan entre $15.000 y $77.000, según cómo le paguemos a Juan Londoño: cuadra con los $50.000 que teníamos en mente. Falta el impuesto sobre la renta de 2026, que se cubre con lo que nos deben y los cobros de enero a marzo.
+- Caja: de los $328.734 en el banco hay que pagar $131.383 a Juan Londoño, $42.740 en comisiones internas y lo que falta de diciembre (planilla, tarjeta e ITBMS). Estimo que al 31 de diciembre quedan unos $46.000 (entre $15.000 y $77.000, según cómo le paguemos a Juan Londoño): cuadra con los $50.000 que teníamos en mente. Falta el impuesto sobre la renta de 2026, que se cubre con lo que nos deben y los cobros de enero a marzo.
 - El año fue rentable pero irregular: 5 de los 12 meses dieron pérdida. El riesgo está en la caja, no en la rentabilidad.
 
 Te soy honesto con los datos: los formatos de Nelly, Elmer, Sandra y Silvia no cuadran entre sí, muchos gastos no tienen una explicación clara y de nuestro lado tampoco llevamos un control perfecto. Por eso las cifras son una estimación sobre los números reales de la contabilidad.
