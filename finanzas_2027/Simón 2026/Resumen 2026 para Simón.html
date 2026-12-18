@@ -62,6 +62,43 @@ td.neg{color:var(--acc)}
 .wf .r{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;gap:10px}
 .wf .r.t{font-weight:700;border-bottom:2px solid var(--ink)}
 .wf .r span:last-child{white-space:nowrap}
+.wfc{margin:14px 0}
+.wr{margin:8px 0}
+.wl{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:3px}
+.wl b{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:400}
+.wr.tot .wl,.wr.tot .wl b{font-weight:700}
+.wt{position:relative;height:14px;background:var(--beige);border-radius:2px}
+.wb{position:absolute;top:0;bottom:0;border-radius:2px;min-width:2px}
+.wb.tot{background:var(--ink)}.wb.neg{background:var(--sand)}.wb.acc{background:var(--acc)}
+.rng{position:relative;height:104px;margin:22px 0 10px}
+.rng .tk{position:absolute;left:0;right:0;top:30px;height:10px;background:var(--beige);border-radius:2px}
+.rng .bd{position:absolute;top:30px;height:10px;background:var(--sand);border-radius:2px}
+.rng .dt{position:absolute;top:35px;width:16px;height:16px;border-radius:50%;background:var(--ink);transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+.rng .rf{position:absolute;top:18px;height:34px;width:3px;background:var(--acc);transform:translateX(-50%)}
+.rng .rl{position:absolute;top:0;font-size:12px;color:var(--acc);transform:translateX(-50%);white-space:nowrap}
+.rng .lb{position:absolute;top:50px;font-size:12px;color:var(--soft);white-space:nowrap;line-height:1.25;text-align:center;transform:translateX(-50%)}
+.rng .lb.l{transform:none}.rng .lb.r{transform:translateX(-100%)}
+.rng .lb b{color:var(--ink);display:block;font-variant-numeric:tabular-nums}
+.iv{margin:12px 0}
+.iv .nm{font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.iv .nm b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.iv .tr{position:relative;background:var(--beige);height:12px;margin-top:4px;border-radius:2px}
+.iv .band{position:absolute;top:0;bottom:0;background:var(--sand);border-radius:2px}
+.iv .dot{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--ink);transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+.iv .dot.hi{background:var(--acc)}
+.iv .avg{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--acc)}
+.dual{margin:10px 0}
+.dual .nm{font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.dual .nm b{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:400}
+.dual .tr{position:relative;background:var(--beige);height:14px;margin-top:3px;border-radius:2px}
+.dual .a{position:absolute;left:0;top:0;bottom:0;background:var(--sand);border-radius:2px}
+.dual .b{position:absolute;left:0;top:3px;bottom:3px;background:var(--ink);border-radius:2px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--soft);margin:8px 0}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.lg i.ln{width:3px;height:14px;border-radius:0}
+.stack div+div{border-left:2px solid #fff}
+details{margin:10px 0}details summary{cursor:pointer;color:var(--soft);font-size:14px}
+@media print{details{display:none}}
 footer{padding:24px 0;color:var(--soft);font-size:13px;display:flex;gap:12px;align-items:flex-start}
 footer img{width:28px;height:auto;flex:none}
 @media (max-width:520px){table{font-size:13px}th,td{padding:6px 4px}}
@@ -191,7 +228,8 @@ footer img{width:28px;height:auto;flex:none}
 <p class="muted">Mayor de Nelly al 15 de diciembre. Aparte, $4.916 de depreciación del vehículo.</p>
 <div class="tiles"><div class="tile dark"><b>$234.765</b><small>Tarjeta de la dirección comercial (sin detalle) · 32%</small></div><div class="tile"><b>$98.441</b><small>Viajes de trabajo · 14%</small></div><div class="tile"><b>$79.453</b><small>Agencias, diseño e impresos · 11%</small></div><div class="tile"><b>$72.689</b><small>Equipo de apoyo (nómina) · 10%</small></div></div>
 <h3>Todas las líneas</h3>
-<div class="bars"><div class="bar"><div class="lab"><span>Tarjeta de la dirección comercial (sin detalle)</span><span>$234.765</span></div><div class="tr"><div class="fi acc" style="width:100.0%"></div></div></div><div class="bar"><div class="lab"><span>Viajes de trabajo</span><span>$98.441</span></div><div class="tr"><div class="fi " style="width:41.9%"></div></div></div><div class="bar"><div class="lab"><span>Agencias, diseño e impresos</span><span>$79.453</span></div><div class="tr"><div class="fi " style="width:33.8%"></div></div></div><div class="bar"><div class="lab"><span>Equipo de apoyo (nómina)</span><span>$72.689</span></div><div class="tr"><div class="fi " style="width:31.0%"></div></div></div><div class="bar"><div class="lab"><span>Ferias fuera de Panamá</span><span>$50.271</span></div><div class="tr"><div class="fi " style="width:21.4%"></div></div></div><div class="bar"><div class="lab"><span>Comidas con clientes</span><span>$45.214</span></div><div class="tr"><div class="fi s" style="width:19.3%"></div></div></div><div class="bar"><div class="lab"><span>Eventos con inversionistas en Panamá</span><span>$44.168</span></div><div class="tr"><div class="fi s" style="width:18.8%"></div></div></div><div class="bar"><div class="lab"><span>Oficina (arriendo y servicios)</span><span>$36.710</span></div><div class="tr"><div class="fi s" style="width:15.6%"></div></div></div><div class="bar"><div class="lab"><span>Contador, abogados, banco y programas</span><span>$23.806</span></div><div class="tr"><div class="fi s" style="width:10.1%"></div></div></div><div class="bar"><div class="lab"><span>Café y comida de oficina</span><span>$15.293</span></div><div class="tr"><div class="fi s" style="width:6.5%"></div></div></div><div class="bar"><div class="lab"><span>Gastos menores</span><span>$14.643</span></div><div class="tr"><div class="fi s" style="width:6.2%"></div></div></div><div class="bar"><div class="lab"><span>Publicidad digital y portales</span><span>$12.442</span></div><div class="tr"><div class="fi s" style="width:5.3%"></div></div></div></div>
+<p class="muted">En rojo, la tarjeta sin detalle. En negro, viajes, ferias, eventos y comidas con clientes.</p>
+<div class="bars"><div class="bar"><div class="lab"><span>Tarjeta de la dirección comercial (sin detalle)</span><span>$234.765</span></div><div class="tr"><div class="fi acc" style="width:100.0%"></div></div></div><div class="bar"><div class="lab"><span>Viajes de trabajo</span><span>$98.441</span></div><div class="tr"><div class="fi " style="width:41.9%"></div></div></div><div class="bar"><div class="lab"><span>Agencias, diseño e impresos</span><span>$79.453</span></div><div class="tr"><div class="fi s" style="width:33.8%"></div></div></div><div class="bar"><div class="lab"><span>Equipo de apoyo (nómina)</span><span>$72.689</span></div><div class="tr"><div class="fi s" style="width:31.0%"></div></div></div><div class="bar"><div class="lab"><span>Ferias fuera de Panamá</span><span>$50.271</span></div><div class="tr"><div class="fi " style="width:21.4%"></div></div></div><div class="bar"><div class="lab"><span>Comidas con clientes</span><span>$45.214</span></div><div class="tr"><div class="fi " style="width:19.3%"></div></div></div><div class="bar"><div class="lab"><span>Eventos con inversionistas en Panamá</span><span>$44.168</span></div><div class="tr"><div class="fi " style="width:18.8%"></div></div></div><div class="bar"><div class="lab"><span>Oficina (arriendo y servicios)</span><span>$36.710</span></div><div class="tr"><div class="fi s" style="width:15.6%"></div></div></div><div class="bar"><div class="lab"><span>Contador, abogados, banco y programas</span><span>$23.806</span></div><div class="tr"><div class="fi s" style="width:10.1%"></div></div></div><div class="bar"><div class="lab"><span>Café y comida de oficina</span><span>$15.293</span></div><div class="tr"><div class="fi s" style="width:6.5%"></div></div></div><div class="bar"><div class="lab"><span>Gastos menores</span><span>$14.643</span></div><div class="tr"><div class="fi s" style="width:6.2%"></div></div></div><div class="bar"><div class="lab"><span>Publicidad digital y portales</span><span>$12.442</span></div><div class="tr"><div class="fi s" style="width:5.3%"></div></div></div></div>
 <ul class="b">
 <li>La tarjeta de la dirección comercial es la línea más grande: <b>$234.765</b>, 32% de todo el gasto, y no tiene detalle de en qué se fue.</li>
 <li>Viajes, ferias y eventos con inversionistas suman <b>$192.880</b> (26%). No podemos saber qué ventas trajeron.</li>
@@ -204,18 +242,10 @@ footer img{width:28px;height:auto;flex:none}
 <p class="k">Notas</p>
 <h2>Lo que todavía debemos y la caja al cierre</h2>
 <p class="muted">De la caja que tenemos en el banco todavía hay que pagar esto. Las tres últimas líneas son estimaciones al ritmo del año.</p>
-<div class="wf">
-<div class="r"><span>Caja al 15 de diciembre</span><span>$328.734</span></div>
-<div class="r"><span>Juan Londoño: lo que ya le corresponde (ventas cobradas en 2025 y 2026, y pagos sin fecha)</span><span>−$131.383</span></div>
-<div class="r"><span>Comisiones internas de dinero ya cobrado</span><span>−$42.740</span></div>
-<div class="r t"><span>Queda después de pagar lo que debemos</span><span>$154.611</span></div>
-<div class="r"><span>Segunda quincena de diciembre sin tarjeta (planilla, arriendo, proveedores)</span><span>−$21.440</span></div>
-<div class="r"><span>Tarjeta: consumos que todavía no se pagan</span><span>−$30.621</span></div>
-<div class="r"><span>ITBMS de las facturas de diciembre, se paga en enero</span><span>−$25.357</span></div>
-<div class="r t"><span>Caja estimada al 31 de diciembre</span><span>$77.193</span></div>
-<div class="r"><span>Si a Juan Londoño se le paga toda su comisión al primer pago</span><span>$14.696</span></div>
-<div class="r t"><span>Punto medio: cifra central para conversar</span><span>$45.944</span></div>
-</div>
+<div class="wfc"><div class="wr tot" title="Caja al 15 de diciembre: $328.734"><div class="wl"><span>Caja al 15 de diciembre</span><b>$328.734</b></div><div class="wt"><div class="wb tot" style="left:0.00%;width:100.00%"></div></div></div><div class="wr" title="Juan Londoño: lo que ya le corresponde: −$131.383"><div class="wl"><span>Juan Londoño: lo que ya le corresponde</span><b>−$131.383</b></div><div class="wt"><div class="wb neg" style="left:60.03%;width:39.97%"></div></div></div><div class="wr" title="Comisiones internas de dinero ya cobrado: −$42.740"><div class="wl"><span>Comisiones internas de dinero ya cobrado</span><b>−$42.740</b></div><div class="wt"><div class="wb neg" style="left:47.03%;width:13.00%"></div></div></div><div class="wr tot" title="Queda después de pagar lo que debemos: $154.611"><div class="wl"><span>Queda después de pagar lo que debemos</span><b>$154.611</b></div><div class="wt"><div class="wb tot" style="left:0.00%;width:47.03%"></div></div></div><div class="wr" title="Segunda quincena de diciembre (planilla, arriendo, proveedores): −$21.440"><div class="wl"><span>Segunda quincena de diciembre (planilla, arriendo, proveedores)</span><b>−$21.440</b></div><div class="wt"><div class="wb neg" style="left:40.51%;width:6.52%"></div></div></div><div class="wr" title="Tarjeta: consumos que todavía no se pagan: −$30.621"><div class="wl"><span>Tarjeta: consumos que todavía no se pagan</span><b>−$30.621</b></div><div class="wt"><div class="wb neg" style="left:31.20%;width:9.31%"></div></div></div><div class="wr" title="ITBMS de las facturas de diciembre: −$25.357"><div class="wl"><span>ITBMS de las facturas de diciembre</span><b>−$25.357</b></div><div class="wt"><div class="wb neg" style="left:23.48%;width:7.71%"></div></div></div><div class="wr tot" title="Caja estimada al 31 de diciembre: $77.193"><div class="wl"><span>Caja estimada al 31 de diciembre</span><b>$77.193</b></div><div class="wt"><div class="wb acc" style="left:0.00%;width:23.48%"></div></div></div></div>
+<h3>Dónde puede quedar la caja frente a los $50.000</h3>
+<div class="rng"><div class="tk"></div><div class="bd" style="left:16.33%;width:69.44%"></div><div class="rf" style="left:55.56%"></div><div class="rl" style="left:55.56%">Referencia $50.000</div><div class="dt" style="left:51.05%" title="Punto medio $45.944"></div><div class="lb" style="left:16.33%"><b>$14.696</b>Juan Londoño<br>pagado todo</div><div class="lb" style="left:51.05%;top:58px"><b>$45.944</b>punto medio</div><div class="lb r" style="left:85.77%"><b>$77.193</b>estimado</div></div>
+<p class="muted">El extremo bajo es si a Juan Londoño se le paga toda su comisión con el primer pago de la constructora. El punto central, $45.944, es la cifra para conversar.</p>
 <ul class="b">
 <li>Si el acuerdo con Juan Londoño es pagarle toda su comisión con el primer pago de la constructora, lo exigible sube a $193.880. El punto medio, unos $46.000, está muy cerca de los $50.000 de referencia; el número exacto depende de lo que se acuerde con Juan Londoño y del saldo real de la tarjeta.</li>
 <li>La utilidad baja de $388.302 a $288.322 por la parte que corresponde a 2026: Juan Londoño $57.240 y comisiones internas $42.740.</li>
@@ -225,7 +255,8 @@ footer img{width:28px;height:auto;flex:none}
 
 <h2 style="margin-top:26px">Lo que nos deben</h2>
 <p class="muted">No se incluye en el análisis porque es dinero que no ha entrado. Sirve como punto de partida para 2027.</p>
-<div class="tw"><table><tr><th>Proyecto o cliente</th><th>Con ITBMS</th></tr><tr><td>Ébano</td><td>$155.710</td></tr><tr><td>Victor Marín</td><td>$9.630</td></tr><tr><td>Santa María</td><td>$5.906</td></tr><tr><td>Citrino</td><td>$2.461</td></tr><tr class="t"><td>Total por cobrar al 15/12</td><td>$173.700</td></tr></table></div>
+<div class="bars"><div class="bar"><div class="lab"><span>Ébano</span><span>$155.710</span></div><div class="tr"><div class="fi acc" style="width:100.0%"></div></div></div><div class="bar"><div class="lab"><span>Victor Marín</span><span>$9.630</span></div><div class="tr"><div class="fi s" style="width:6.2%"></div></div></div><div class="bar"><div class="lab"><span>Santa María</span><span>$5.906</span></div><div class="tr"><div class="fi s" style="width:3.8%"></div></div></div><div class="bar"><div class="lab"><span>Citrino</span><span>$2.461</span></div><div class="tr"><div class="fi s" style="width:1.6%"></div></div></div></div>
+<p><b>Total por cobrar al 15/12: $173.700</b></p>
 <p class="muted">Montos por cliente redondeados como vienen en el reporte de antigüedad de cartera de Elmer; el total es el de su reporte.</p>
 
 <h2 style="margin-top:26px">Cómo arrancamos 2027</h2>
@@ -237,7 +268,10 @@ footer img{width:28px;height:auto;flex:none}
 <li>Primer trimestre de 2027: <b>$130.374</b> con fecha de cobro, más <b>$103.615</b> atrasados de 2026 que hay que gestionar en enero. Total $233.989.</li>
 <li>La comisión tarda en llegar: el primer 50% llega a los 2,6 meses de la firma (mediana) y el resto cuando el comprador completa el 10%, a los 15,6 meses.</li>
 </ul>
-<div class="tw"><table><tr><th>Cartera firmada por cobrar</th><th>USD</th><th>%</th></tr><tr><td>Costa del Este (CDE)</td><td>$984.048</td><td>37%</td></tr><tr><td>Nayamara</td><td>$405.010</td><td>15%</td></tr><tr><td>Skyparc</td><td>$386.704</td><td>15%</td></tr><tr><td>TR33</td><td>$230.808</td><td>9%</td></tr><tr><td>Boreal</td><td>$218.966</td><td>8%</td></tr><tr><td>Mova</td><td>$132.478</td><td>5%</td></tr><tr><td>Otros proyectos</td><td>$266.407</td><td>10%</td></tr><tr class="t"><td>Total</td><td>$2.624.421</td><td>100%</td></tr></table></div>
+<h3>Lo que entró en 2026 frente a lo ya firmado para 2027</h3>
+<div class="dual"><div class="nm"><span>Facturación neta cobrada en 2026</span><b>$1.930.878</b></div><div class="tr"><div class="b" style="top:0;bottom:0;width:100%;background:#8C8C8C"></div></div></div><div class="dual"><div class="nm"><span><b>Ya firmado, esperado en 2027 · 84,2%</b></span><b>$1.626.641</b></div><div class="stack" style="height:14px;margin:3px 0 0;width:84.24%"><div style="width:39.29%;background:#111111" title="Con fecha y atrasados de 2026: $639.091"></div><div style="width:37.34%;background:#9A4A3C" title="Costa del Este y TR33: $607.428"></div><div style="width:23.37%;background:#BDB6A9" title="Sin fecha de cobro (la mitad): $380.122"></div></div></div><div class="leg" style="margin-top:12px"><div><i style="background:#111111"></i>Con fecha y atrasados de 2026</div><div class="r">$639.091</div><div class="r"><b>39%</b></div><div><i style="background:#9A4A3C"></i>Costa del Este y TR33</div><div class="r">$607.428</div><div class="r"><b>37%</b></div><div><i style="background:#BDB6A9"></i>Sin fecha de cobro (la mitad)</div><div class="r">$380.122</div><div class="r"><b>23%</b></div></div>
+<h3>Cartera firmada por cobrar: $2.624.421</h3>
+<div class="bars"><div class="bar"><div class="lab"><span>Costa del Este (CDE) · 37%</span><span>$984.048</span></div><div class="tr"><div class="fi " style="width:100.0%"></div></div></div><div class="bar"><div class="lab"><span>Nayamara · 15%</span><span>$405.010</span></div><div class="tr"><div class="fi s" style="width:41.2%"></div></div></div><div class="bar"><div class="lab"><span>Skyparc · 15%</span><span>$386.704</span></div><div class="tr"><div class="fi s" style="width:39.3%"></div></div></div><div class="bar"><div class="lab"><span>TR33 · 9%</span><span>$230.808</span></div><div class="tr"><div class="fi s" style="width:23.5%"></div></div></div><div class="bar"><div class="lab"><span>Boreal · 8%</span><span>$218.966</span></div><div class="tr"><div class="fi s" style="width:22.3%"></div></div></div><div class="bar"><div class="lab"><span>Mova · 5%</span><span>$132.478</span></div><div class="tr"><div class="fi s" style="width:13.5%"></div></div></div><div class="bar"><div class="lab"><span>Otros proyectos · 10%</span><span>$266.407</span></div><div class="tr"><div class="fi s" style="width:27.1%"></div></div></div></div>
 </section>
 
 <section>
