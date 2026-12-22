@@ -35,7 +35,11 @@ Además falta confirmar tres cosas que pueden bajarla más:
 2. $56.240 de comisiones a brokers que no han pasado factura (enero a abril, archivo de Silvia). Hay que confirmar si ya se pagaron.
 3. El impuesto sobre la renta de 2026.
 
-Sobre los $308.000 que ves: con los mismos libros cortados al 15 de diciembre la utilidad da $550.638. Revisé cada total contra los archivos de Elmer y el mayor de Nelly y cuadran. La diferencia está en las comisiones de noviembre y diciembre: al 15/12 estaban registradas en 27% y 10% de lo facturado en esos meses, contra 60% de enero a octubre. A ese ritmo faltaban unos $270.000 de comisiones y brokers, del mismo orden que la diferencia de $242.000 con tus $308.000. Tu cifra es un corte posterior, con parte de esas comisiones ya registradas.
+Sobre los $308.000 que ves: con los mismos libros cortados al 15 de diciembre la utilidad da $550.638. Revisé cada total contra los archivos de Elmer y el mayor de Nelly y cuadran. La diferencia con tu cifra es de $242.638, y el 10% de dirección administrativa sobre lo cobrado ($242.773) la explica casi exacta: $550.638 − $242.773 = $307.865. ¿Tu cifra descuenta esa dirección administrativa? Si es así, no hay diferencia en los libros: yo la dejé en $0 porque en 2026 no se pagó ni se registró.
+
+Hay un segundo efecto: las comisiones de noviembre y diciembre se registran con atraso. Al 15/12 estaban en 27% y 10% de lo facturado en esos meses, contra 60% de enero a octubre, y en el semanal de Silvia la semana del 16/12 aprueba un lote de 32 ventas. Esas comisiones bajan la utilidad por debajo de las dos cifras.
+
+Te adjunto los gráficos con las cuatro fuentes (Elmer, Nelly, Silvia y Sandra), las explicaciones que probé contra tus $308.000 y la caja contra lo que falta pagar.
 
 Eso confirma tu punto sobre los costos no registrados: mi cifra de $162.000 ya incluye las comisiones internas de todo lo cobrado y todo lo de Juan Londoño, pero no las comisiones a otros brokers externos sobre lo cobrado en noviembre y diciembre. Con eso la utilidad baja más.
 
