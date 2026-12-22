@@ -27,13 +27,15 @@ Lo que no incluye y hay que restar:
 | (−) Consumos de tarjeta que todavía no se pagan (estimado) | −30.621 |
 | = Utilidad con todo lo conocido, antes de impuestos | ≈ 162.000 |
 
+Te reenvío el resumen, el informe y el Excel actualizados con esta cifra.
+
 Además falta confirmar tres cosas que pueden bajarla más:
 
-1. Comisiones a brokers externos sobre lo cobrado en diciembre. En los libros al 15/12 solo hay $12.057 de brokers en diciembre sobre $362.237 cobrados en el mes.
+1. Comisiones a brokers externos sobre lo cobrado en noviembre y diciembre (ver abajo). En diciembre, al 15/12, solo hay $12.057 de brokers sobre $362.237 cobrados.
 2. $56.240 de comisiones a brokers que no han pasado factura (enero a abril, archivo de Silvia). Hay que confirmar si ya se pagaron.
 3. El impuesto sobre la renta de 2026.
 
-Sobre los $308.000 que ves: con los mismos libros cortados al 15 de diciembre la utilidad da $550.638. Revisé cada total contra los archivos de Elmer y el mayor de Nelly y cuadran. La diferencia está en las comisiones de noviembre y diciembre: al 15/12 estaban registradas en 27% y 10% de lo facturado en esos meses, contra 60% de enero a octubre. A ese ritmo faltaban unos $270.000 de comisiones y brokers, que es casi exactamente la diferencia con tus $308.000. Tu cifra es un corte posterior, con parte de esas comisiones ya registradas.
+Sobre los $308.000 que ves: con los mismos libros cortados al 15 de diciembre la utilidad da $550.638. Revisé cada total contra los archivos de Elmer y el mayor de Nelly y cuadran. La diferencia está en las comisiones de noviembre y diciembre: al 15/12 estaban registradas en 27% y 10% de lo facturado en esos meses, contra 60% de enero a octubre. A ese ritmo faltaban unos $270.000 de comisiones y brokers, del mismo orden que la diferencia de $242.000 con tus $308.000. Tu cifra es un corte posterior, con parte de esas comisiones ya registradas.
 
 Eso confirma tu punto sobre los costos no registrados: mi cifra de $162.000 ya incluye las comisiones internas de todo lo cobrado y todo lo de Juan Londoño, pero no las comisiones a otros brokers externos sobre lo cobrado en noviembre y diciembre. Con eso la utilidad baja más.
 
