@@ -11,12 +11,12 @@ Adjunto el resumen financiero de 2026, preparado con la información de Elmer y 
 Lo más importante:
 
 - Cobramos $2,43 M y, después de pagar a los brokers externos, nos quedaron $1,93 M de facturación neta.
-- La utilidad antes de impuestos, pagando todo lo que debemos, es $288.322 (15,4%): se alcanza el 15%, con poco margen. Con lo que ya salió del banco es $388.302 y en la contabilidad $550.638; el resumen explica la diferencia.
-- Los gastos fueron 38% de la facturación neta, casi el doble del 20% del modelo. La línea más grande es la tarjeta de la dirección comercial ($234.765), sin detalle.
+- La utilidad antes de impuestos, con todo lo que se debe (incluido todo lo de Juan Londoño) y lo que falta de diciembre, es $162.117 (9,0%): por debajo del 15% del modelo. Con lo que ya salió del banco es $388.302 y en la contabilidad al 15 de diciembre $550.638; el resumen explica la diferencia.
+- Los gastos, con lo que falta de diciembre, fueron 44% de la facturación neta, más del doble del 20% del modelo. La línea más grande es la tarjeta de la dirección comercial ($234.765), sin detalle.
 - Pagamos 20,5% de lo que cobramos a brokers externos y 33,4% a brokers internos.
-- Caja: de los $328.734 en el banco hay que pagar $131.383 a Juan Londoño, $42.740 en comisiones internas y lo que falta de diciembre (planilla, tarjeta e ITBMS). Al 31 de diciembre se estiman unos $46.000 (entre $15.000 y $77.000, según la forma de pago a Juan Londoño). Falta el impuesto sobre la renta de 2026, que se cubre con lo que nos deben y los cobros de enero a marzo.
-- El año fue rentable pero irregular: 5 de los 12 meses dieron pérdida. El riesgo está en la caja, no en la rentabilidad.
-- Una alerta: de cada $100 que cobramos, los brokers externos se llevaron $22,8 y a la empresa le quedaron $11,9 de utilidad. Ellos cobran sobre la comisión completa, antes de todos nuestros gastos. La propuesta es revisar el acuerdo con los brokers que solo traen clientes; el informe explica cómo.
+- Caja: de los $328.734 en el banco hay que pagar $131.383 a Juan Londoño, $42.740 en comisiones internas y lo que falta de diciembre (planilla, tarjeta e ITBMS). Al 31 de diciembre se estiman unos $46.000 (entre $15.000 y $77.000, según la forma de pago a Juan Londoño). Falta el impuesto sobre la renta de 2026 (unos $81.000), que se cubre con lo que nos deben y los cobros de enero a marzo.
+- El año fue rentable pero con poco margen e irregular: 5 de los 12 meses dieron pérdida.
+- Una alerta: de cada $100 que cobramos, los brokers externos se llevaron $25,9 y a la empresa le quedaron $6,7 de utilidad. Ellos cobran sobre la comisión completa, antes de todos nuestros gastos. La propuesta es revisar el acuerdo con los brokers que solo traen clientes; el informe explica cómo.
 - Gastos: se recomienda recortar principalmente en viajes y eventos. El monto y las líneas quedan por definir.
 - Arrancamos 2027 con ventaja: de lo ya firmado (incluidos Costa del Este y TR33, descontando unas 20 ventas que no lleguen a firmar) esperamos cobrar unos $1,63 M en 2027, 84% de la facturación neta de 2026.
 

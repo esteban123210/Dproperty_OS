@@ -33,7 +33,9 @@ Además falta confirmar tres cosas que pueden bajarla más:
 2. $56.240 de comisiones a brokers que no han pasado factura (enero a abril, archivo de Silvia). Hay que confirmar si ya se pagaron.
 3. El impuesto sobre la renta de 2026.
 
-Sobre los $308.000 que ves: mi corte es al 15 de diciembre, cuando los libros daban $550.638 de utilidad. La diferencia probablemente son movimientos registrados después del 15 (sobre todo comisiones y pagos a brokers de lo cobrado en diciembre). ¿Me dices a qué fecha es el reporte que estás viendo? Ya le pedí a Elmer el balance al 31 de diciembre. Con eso cerramos una sola cifra y la alineamos con la contabilidad.
+Sobre los $308.000 que ves: con los mismos libros cortados al 15 de diciembre la utilidad da $550.638. Revisé cada total contra los archivos de Elmer y el mayor de Nelly y cuadran. La diferencia está en las comisiones de noviembre y diciembre: al 15/12 estaban registradas en 27% y 10% de lo facturado en esos meses, contra 60% de enero a octubre. A ese ritmo faltaban unos $270.000 de comisiones y brokers, que es casi exactamente la diferencia con tus $308.000. Tu cifra es un corte posterior, con parte de esas comisiones ya registradas.
+
+Eso confirma tu punto sobre los costos no registrados: mi cifra de $162.000 ya incluye las comisiones internas de todo lo cobrado y todo lo de Juan Londoño, pero no las comisiones a otros brokers externos sobre lo cobrado en noviembre y diciembre. Con eso la utilidad baja más.
 
 Sobre los gastos: de acuerdo. $750.000 al año no se justifica, y el origen es no haber tenido presupuesto, control ni seguimiento. Es mi prioridad para 2027:
 
