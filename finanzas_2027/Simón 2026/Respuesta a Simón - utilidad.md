@@ -2,32 +2,27 @@ Asunto: RE: Resumen financiero 2026 de Dproperty
 
 Hola Simón,
 
-Te muestro de dónde saqué cada número, para que lo compares con lo que tú tienes. Todo es con corte al 15 de diciembre.
+Ya comparé tu reporte de Power BI con mis archivos y encontré la diferencia: es la fecha de corte. Yo trabajé con los archivos de Elmer y Nelly al 15 de diciembre y tu reporte es del 22. Tu cifra está más completa que la mía.
 
-1. Utilidad según los libros: $550.638
+Con mis archivos, la utilidad en libros daba $550.638. Para llegar a la tuya:
 
-- Ingresos: $2.590.070. Excel de Elmer «Ingresos 2026»: columna H (crédito, $2.980.004) menos columna I (débito, sobre todo notas de crédito, $389.934).
-- Menos comisiones internas: $782.314. Excel de Elmer «Comisiones Vendedores internos y Brokers 2026», hoja Vendedores Internos, columna H.
-- Menos brokers externos: $496.855. El mismo Excel, hoja Brokers, columna H.
-- Menos gastos: $760.262. Excel de Nelly «Mayor analítico al 15.12.2026», columna I (cargo/abono), sumando todas las cuentas.
+- Ingresos nuevos: suman $23.064.
+- Comisiones nuevas a vendedores y brokers (cuenta 503002): restan $210.033.
+- Servicios profesionales (cuenta 602999): restan $52.464.
+- Otros gastos pequeños: restan $3.857.
+- Resultado: $307.348, que son tus $308.000.
 
-2. De ahí a los $288.322 que te mencioné
+Los $288.000 que te mencioné salían de restarle a los $550.638 las facturas sin cobrar ($162.336), la parte de Juan Londoño de 2026 ($57.240) y las comisiones internas que calculé como pendientes ($42.740). Que quedaran cerca de tu cifra es casualidad: son dos cálculos distintos, y el mío se quedó corto en comisiones.
 
-- Menos facturas sin cobrar: $162.336. Excel de Elmer «Antigüedad de cuentas por cobrar», columnas H a L: $173.700, que sin ITBMS son $162.336. Casi todo es de Ébano.
-- Menos Juan Londoño: $57.240. Es su parte de lo cobrado en 2026, calculada con el control de comisiones de Sandra.
-- Menos comisiones internas que faltan por pagar: $42.740. Este número no está en ningún archivo, es un cálculo mío:
-  Lo cobrado ($2.427.733), menos brokers externos ($496.855) y Juan Londoño ($57.240), da $1.873.638.
-  Según el control de Sandra, de eso les corresponde en promedio 45,5% a los vendedores y a la dirección comercial: $852.505.
-  Ya se pagaron $809.765: $782.314 en comisiones y $27.451 que Nelly registró en la cuenta 602999.
-  La diferencia son los $42.740.
+Tomemos entonces tus $307.348 como base. A eso le falta, como dices:
 
-3. Lo que le faltaba a esa cifra
+- Juan Londoño: $131.383, calculado con el control de Sandra.
+- Gastos que faltan de diciembre: unos $21.000. Puede que una parte ya esté en tu reporte.
+- Tarjeta pendiente: unos $31.000.
+- Con eso quedamos en unos $124.000, antes de los costos de Ébano y de impuestos.
+- Ébano: si sus comisiones siguen el promedio del año, faltarían unos $120.000. En ese caso cerraríamos el año cerca de cero. Es una estimación y hay que confirmarla con Sandra.
 
-Tienes razón en que no estaba completa. Falta restar lo de Juan Londoño de 2025 y sin fecha de cobro ($74.143), los gastos que faltan de diciembre ($21.440) y la tarjeta pendiente ($30.621). Estos dos últimos son estimados. Queda en unos $162.000 antes de impuestos, y puede bajar más, porque faltan comisiones de brokers externos de noviembre y diciembre que no están registradas.
-
-También encontré $8.080 en comisiones de Latitud 27-B que Nelly pasó a la cuenta de comisiones en marzo y que no aparecen en el archivo de Elmer. Hay que confirmarlo con ellos.
-
-Con estos archivos no llego a tus $308.000. ¿Me compartes el reporte que estás viendo y su fecha de corte? Así confirmamos si estamos trabajando con lo mismo y vemos dónde está la diferencia. Si es otro reporte, puede ser que ya tenga pagos o comisiones que no estaban en los míos: en el archivo que recibí, la última comisión registrada es del 10 de diciembre.
+Hay algo que quiero revisar con Nelly: la cuenta 602999 subió $52.464 en una semana, cuando en todo el año llevaba $102.840. Necesito ver qué se registró ahí.
 
 Sobre los gastos, estoy de acuerdo contigo: estamos dejando mucho dinero en la mesa. Viajes, ferias, eventos y comidas suman unos $253.000, cerca de un tercio del gasto. A eso se suman $235.000 de la tarjeta de la dirección comercial que no tienen detalle, y muchos pagos pequeños que podríamos aprovechar mejor. Hoy también es muy difícil distinguir qué es una inversión y qué es solo un gasto.
 
@@ -35,7 +30,7 @@ Para no volver a enterarnos a fin de año, creé una skill de Claude para que Si
 
 La idea es ver también qué viajes y eventos terminan en ventas. Así, si hay que gastar, ponemos el dinero donde da resultado y no donde creemos que es importante sin datos que lo respalden.
 
-Quedo atento a tu reporte y, si te parece, lo revisamos juntos en una llamada.
+Si te parece, lo revisamos juntos en una llamada.
 
 Saludos,
 Esteban
